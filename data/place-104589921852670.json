@@ -7,18 +7,18 @@
   "name": "Secure the Checkpoint [BETA]",
   "creatorName": "The Evil Mafia",
   "creatorType": "Group",
-  "playing": 59,
-  "visits": 17411533,
-  "favorites": 83065,
+  "playing": 64,
+  "visits": 17411771,
+  "favorites": 83066,
   "likes": 15206,
   "dislikes": 2795,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-79fa305abf08dff9661a5ab89125022c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/104589921852670",
-  "fetchedAtUtc": "2026-11-28 21:08:45",
+  "fetchedAtUtc": "2026-11-28 21:39:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-28 21:08:45",
-    "updatedAtTs": 1795900125,
+    "updatedAt": "2026-11-28 21:39:15",
+    "updatedAtTs": 1795901955,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795900125,
-        59
+        1795901955,
+        64
       ],
       "peak7d": [
         1795890551,
@@ -323,6 +323,10 @@
         [
           1795900125,
           59
+        ],
+        [
+          1795901955,
+          64
         ]
       ]
     }
