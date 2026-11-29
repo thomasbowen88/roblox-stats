@@ -7,18 +7,18 @@
   "name": "Fix My Phone! [🦃TABLETS]",
   "creatorName": "Doubloons",
   "creatorType": "Group",
-  "playing": 132,
-  "visits": 13372338,
-  "favorites": 384956,
+  "playing": 149,
+  "visits": 13372395,
+  "favorites": 384955,
   "likes": 15866,
   "dislikes": 1634,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-cf00e410b178ec253165345ec0884ea9/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/139165770588984",
-  "fetchedAtUtc": "2026-11-29 21:09:12",
+  "fetchedAtUtc": "2026-11-29 21:14:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 21:09:12",
-    "updatedAtTs": 1795986552,
+    "updatedAt": "2026-11-29 21:14:11",
+    "updatedAtTs": 1795986851,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795986552,
-        132
+        1795986851,
+        149
       ],
       "peak7d": [
         1795879755,
@@ -455,6 +455,10 @@
         [
           1795986552,
           132
+        ],
+        [
+          1795986851,
+          149
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "Build and Kill Zombies",
   "creatorName": "Zombie Car Crusher",
   "creatorType": "Group",
-  "playing": 303,
-  "visits": 64336891,
-  "favorites": 1341544,
+  "playing": 291,
+  "visits": 64336988,
+  "favorites": 1341547,
   "likes": 296919,
   "dislikes": 6235,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0ad14f70a46067cd8f517e749fdcbee1/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/105011592530400",
-  "fetchedAtUtc": "2026-11-29 21:09:12",
+  "fetchedAtUtc": "2026-11-29 21:14:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 21:09:12",
-    "updatedAtTs": 1795986552,
+    "updatedAt": "2026-11-29 21:14:11",
+    "updatedAtTs": 1795986851,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795986552,
-        303
+        1795986851,
+        291
       ],
       "peak7d": [
         1795784348,
@@ -455,6 +455,10 @@
         [
           1795986552,
           303
+        ],
+        [
+          1795986851,
+          291
         ]
       ]
     }

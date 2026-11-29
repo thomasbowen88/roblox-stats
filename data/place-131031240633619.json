@@ -7,18 +7,18 @@
   "name": "Rintama High",
   "creatorName": "o7 Delinquent Café",
   "creatorType": "Group",
-  "playing": 300,
-  "visits": 14011614,
-  "favorites": 107043,
+  "playing": 291,
+  "visits": 14011711,
+  "favorites": 107044,
   "likes": 28241,
   "dislikes": 2821,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f6704b93195cc559864fabe5a77ea379/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/131031240633619",
-  "fetchedAtUtc": "2026-11-29 21:09:12",
+  "fetchedAtUtc": "2026-11-29 21:14:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 21:09:12",
-    "updatedAtTs": 1795986552,
+    "updatedAt": "2026-11-29 21:14:11",
+    "updatedAtTs": 1795986851,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795986552,
-        300
+        1795986851,
+        291
       ],
       "peak7d": [
         1795794241,
@@ -455,6 +455,10 @@
         [
           1795986552,
           300
+        ],
+        [
+          1795986851,
+          291
         ]
       ]
     }
