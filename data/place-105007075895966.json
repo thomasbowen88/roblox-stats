@@ -7,18 +7,18 @@
   "name": "Survive the Backrooms",
   "creatorName": "Cozy Campfires",
   "creatorType": "Group",
-  "playing": 16,
-  "visits": 14403572,
-  "favorites": 94061,
+  "playing": 12,
+  "visits": 14403614,
+  "favorites": 94062,
   "likes": 31388,
   "dislikes": 2630,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-631b56bda1e63b0252ceef2276878f2b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/105007075895966",
-  "fetchedAtUtc": "2026-11-29 22:28:56",
+  "fetchedAtUtc": "2026-11-29 22:58:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 22:28:56",
-    "updatedAtTs": 1795991336,
+    "updatedAt": "2026-11-29 22:58:59",
+    "updatedAtTs": 1795993139,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795991336,
-        16
+        1795993139,
+        12
       ],
       "peak7d": [
         1795855762,
@@ -475,6 +475,10 @@
         [
           1795991336,
           16
+        ],
+        [
+          1795993139,
+          12
         ]
       ]
     }
