@@ -7,18 +7,18 @@
   "name": "[TAG] Meow Madness",
   "creatorName": "Battle Bacon Development",
   "creatorType": "Group",
-  "playing": 153,
-  "visits": 9207658,
-  "favorites": 165943,
+  "playing": 144,
+  "visits": 9207744,
+  "favorites": 165945,
   "likes": 26583,
   "dislikes": 2520,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ccfc7bbbf83880376bea1c05236f3a4a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/85659091508300",
-  "fetchedAtUtc": "2026-11-29 22:23:48",
+  "fetchedAtUtc": "2026-11-29 22:28:56",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 22:23:48",
-    "updatedAtTs": 1795991028,
+    "updatedAt": "2026-11-29 22:28:56",
+    "updatedAtTs": 1795991336,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795991028,
-        153
+        1795991336,
+        144
       ],
       "peak7d": [
         1795915445,
@@ -471,6 +471,10 @@
         [
           1795991028,
           153
+        ],
+        [
+          1795991336,
+          144
         ]
       ]
     }
