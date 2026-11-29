@@ -7,18 +7,18 @@
   "name": "My Dino Park!",
   "creatorName": "Dino Community.",
   "creatorType": "Group",
-  "playing": 319,
-  "visits": 27627437,
-  "favorites": 1230961,
-  "likes": 62218,
+  "playing": 350,
+  "visits": 27627875,
+  "favorites": 1230996,
+  "likes": 62220,
   "dislikes": 2984,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-59b193eb884ade5547f7facf83746e75/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/80701570784699",
-  "fetchedAtUtc": "2026-11-29 10:29:06",
+  "fetchedAtUtc": "2026-11-29 10:44:04",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 10:29:06",
-    "updatedAtTs": 1795948146,
+    "updatedAt": "2026-11-29 10:44:04",
+    "updatedAtTs": 1795949044,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795948146,
-        319
+        1795949044,
+        350
       ],
       "peak7d": [
         1795870779,
@@ -403,6 +403,10 @@
         [
           1795948146,
           319
+        ],
+        [
+          1795949044,
+          350
         ]
       ]
     }
