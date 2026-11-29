@@ -7,18 +7,18 @@
   "name": "Bugmon[RELEASE] ",
   "creatorName": "Bugmon",
   "creatorType": "Group",
-  "playing": 42,
-  "visits": 2470852,
-  "favorites": 136205,
+  "playing": 32,
+  "visits": 2470939,
+  "favorites": 136207,
   "likes": 52684,
   "dislikes": 1963,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-047b12c3245c90cb4765d68c70aaaadc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/137257954174128",
-  "fetchedAtUtc": "2026-11-29 19:59:01",
+  "fetchedAtUtc": "2026-11-29 20:29:16",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 19:59:01",
-    "updatedAtTs": 1795982341,
+    "updatedAt": "2026-11-29 20:29:16",
+    "updatedAtTs": 1795984156,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795982341,
-        42
+        1795984156,
+        32
       ],
       "peak7d": [
         1795801732,
@@ -443,6 +443,10 @@
         [
           1795982341,
           42
+        ],
+        [
+          1795984156,
+          32
         ]
       ]
     }
