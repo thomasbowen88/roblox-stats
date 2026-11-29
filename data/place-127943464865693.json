@@ -7,18 +7,18 @@
   "name": "Bloxrooms ",
   "creatorName": "Bloxrooms Corporation",
   "creatorType": "Group",
-  "playing": 77,
-  "visits": 3700110,
-  "favorites": 84020,
-  "likes": 16188,
-  "dislikes": 3718,
+  "playing": 56,
+  "visits": 3700639,
+  "favorites": 84025,
+  "likes": 16190,
+  "dislikes": 3717,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-dbab906b6ac40d946d02bc0faeeed74b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/127943464865693",
-  "fetchedAtUtc": "2026-11-29 02:54:00",
+  "fetchedAtUtc": "2026-11-29 04:23:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29 02:54:00",
-    "updatedAtTs": 1795920840,
+    "updatedAt": "2026-11-29 04:23:59",
+    "updatedAtTs": 1795926239,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1795920840,
-        77
+        1795926239,
+        56
       ],
       "peak7d": [
         1795896855,
@@ -343,6 +343,10 @@
         [
           1795920840,
           77
+        ],
+        [
+          1795926239,
+          56
         ]
       ]
     }
