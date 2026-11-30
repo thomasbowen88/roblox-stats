@@ -7,18 +7,18 @@
   "name": "Blox Fruits",
   "creatorName": "Gamer Robot Inc",
   "creatorType": "Group",
-  "playing": 188377,
-  "visits": 65729963176,
-  "favorites": 20324768,
-  "likes": 12920875,
-  "dislikes": 1075704,
+  "playing": 188232,
+  "visits": 65730068685,
+  "favorites": 20324826,
+  "likes": 12920920,
+  "dislikes": 1075702,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/2753915549",
-  "fetchedAtUtc": "2026-11-30 07:24:08",
+  "fetchedAtUtc": "2026-11-30 07:38:49",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30 07:24:08",
-    "updatedAtTs": 1796023448,
+    "updatedAt": "2026-11-30 07:38:49",
+    "updatedAtTs": 1796024329,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796023448,
-        188377
+        1796024329,
+        188232
       ],
       "peak7d": [
         1795875543,
@@ -551,6 +551,10 @@
         [
           1796023448,
           188377
+        ],
+        [
+          1796024329,
+          188232
         ]
       ]
     }
