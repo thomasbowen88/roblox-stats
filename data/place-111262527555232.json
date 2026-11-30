@@ -7,18 +7,18 @@
   "name": "Huss Rooms | [Locust]",
   "creatorName": "Survive Clark Community",
   "creatorType": "Group",
-  "playing": 600,
-  "visits": 28532180,
-  "favorites": 85551,
+  "playing": 601,
+  "visits": 28533038,
+  "favorites": 85557,
   "likes": 23942,
   "dislikes": 4535,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f819fb38f839880550add5eedb5c0632/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/111262527555232",
-  "fetchedAtUtc": "2026-11-30 19:19:06",
+  "fetchedAtUtc": "2026-11-30 19:29:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30 19:19:06",
-    "updatedAtTs": 1796066346,
+    "updatedAt": "2026-11-30 19:29:19",
+    "updatedAtTs": 1796066959,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796066346,
-        600
+        1796066959,
+        601
       ],
       "peak7d": [
         1795980561,
@@ -631,6 +631,10 @@
         [
           1796066346,
           600
+        ],
+        [
+          1796066959,
+          601
         ]
       ]
     }
