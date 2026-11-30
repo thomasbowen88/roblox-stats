@@ -7,18 +7,18 @@
   "name": "[Update] 10x Spear Brainrots!",
   "creatorName": "Appnori",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 2457816,
+  "playing": 0,
+  "visits": 2457817,
   "favorites": 72262,
   "likes": 4340,
   "dislikes": 668,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-58b333e8e5d7c8d6d5941f6a9d51b42c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/138852322666942",
-  "fetchedAtUtc": "2026-11-30 09:09:19",
+  "fetchedAtUtc": "2026-11-30 09:23:55",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30 09:09:19",
-    "updatedAtTs": 1796029759,
+    "updatedAt": "2026-11-30 09:23:55",
+    "updatedAtTs": 1796030635,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796029759,
-        1
+        1796030635,
+        0
       ],
       "peak7d": [
         1795945744,
@@ -571,6 +571,10 @@
         [
           1796029759,
           1
+        ],
+        [
+          1796030635,
+          0
         ]
       ]
     }
