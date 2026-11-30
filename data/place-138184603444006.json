@@ -7,18 +7,18 @@
   "name": "Rust Blaster",
   "creatorName": "Zucchini Studios",
   "creatorType": "Group",
-  "playing": 27,
-  "visits": 1807405,
-  "favorites": 33150,
+  "playing": 28,
+  "visits": 1807440,
+  "favorites": 33151,
   "likes": 3369,
   "dislikes": 1308,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-b2c936ed57240a5c8e274b8ac6d3495c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/138184603444006",
-  "fetchedAtUtc": "2026-11-30 17:54:07",
+  "fetchedAtUtc": "2026-11-30 18:14:18",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30 17:54:07",
-    "updatedAtTs": 1796061247,
+    "updatedAt": "2026-11-30 18:14:18",
+    "updatedAtTs": 1796062458,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796061247,
-        27
+        1796062458,
+        28
       ],
       "peak7d": [
         1795811930,
@@ -619,6 +619,10 @@
         [
           1796061247,
           27
+        ],
+        [
+          1796062458,
+          28
         ]
       ]
     }
