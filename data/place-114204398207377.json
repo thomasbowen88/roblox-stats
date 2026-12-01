@@ -7,18 +7,18 @@
   "name": "[UPDATE] Survive Zombie Arena",
   "creatorName": "Nectarforge Studios",
   "creatorType": "Group",
-  "playing": 1089,
-  "visits": 773612078,
-  "favorites": 711756,
-  "likes": 449922,
+  "playing": 875,
+  "visits": 773622220,
+  "favorites": 711757,
+  "likes": 449929,
   "dislikes": 21913,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-82a7e5a6081005ede37316e79d5f2c46/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/114204398207377",
-  "fetchedAtUtc": "2026-12-01 18:39:09",
+  "fetchedAtUtc": "2026-12-01 20:39:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01 18:39:09",
-    "updatedAtTs": 1796150349,
+    "updatedAt": "2026-12-01 20:39:11",
+    "updatedAtTs": 1796157551,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796150349,
-        1089
+        1796157551,
+        875
       ],
       "peak7d": [
         1795937051,
@@ -723,6 +723,10 @@
         [
           1796150349,
           1089
+        ],
+        [
+          1796157551,
+          875
         ]
       ]
     }
