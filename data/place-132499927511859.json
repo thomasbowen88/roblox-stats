@@ -7,18 +7,18 @@
   "name": "Nebulous",
   "creatorName": "latent//state",
   "creatorType": "Group",
-  "playing": 108,
-  "visits": 5633348,
-  "favorites": 79969,
+  "playing": 101,
+  "visits": 5633607,
+  "favorites": 79968,
   "likes": 28663,
-  "dislikes": 4060,
+  "dislikes": 4062,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-cd88931f2d63a336141db4fe928a1c4e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/132499927511859",
-  "fetchedAtUtc": "2026-12-01 17:44:15",
+  "fetchedAtUtc": "2026-12-01 18:39:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01 17:44:15",
-    "updatedAtTs": 1796147055,
+    "updatedAt": "2026-12-01 18:39:09",
+    "updatedAtTs": 1796150349,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796147055,
-        108
+        1796150349,
+        101
       ],
       "peak7d": [
         1795810452,
@@ -719,6 +719,10 @@
         [
           1796147055,
           108
+        ],
+        [
+          1796150349,
+          101
         ]
       ]
     }
