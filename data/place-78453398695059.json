@@ -7,18 +7,18 @@
   "name": "THRESHOLD [ANOMALY UPD]",
   "creatorName": "Reskioat",
   "creatorType": "User",
-  "playing": 694,
-  "visits": 42695087,
-  "favorites": 354595,
-  "likes": 303796,
-  "dislikes": 10613,
+  "playing": 757,
+  "visits": 42699059,
+  "favorites": 354618,
+  "likes": 303808,
+  "dislikes": 10614,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-707b5d9f944e886eca3611ef317f247b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/78453398695059",
-  "fetchedAtUtc": "2026-11-30 23:49:17",
+  "fetchedAtUtc": "2026-12-01 00:49:03",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30 23:49:17",
-    "updatedAtTs": 1796082557,
+    "updatedAt": "2026-12-01 00:49:03",
+    "updatedAtTs": 1796086143,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796082557,
-        694
+        1796086143,
+        757
       ],
       "peak7d": [
         1795926239,
@@ -655,6 +655,10 @@
         [
           1796082557,
           694
+        ],
+        [
+          1796086143,
+          757
         ]
       ]
     }
