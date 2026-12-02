@@ -272,7 +272,7 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}.dialog-he
 #backgroundEffectsPanel .bgfx-status{margin:7px 0 0;color:var(--muted);font-size:11px;line-height:1.3;min-height:14px}
 @media(max-width:1180px),(orientation:portrait){#backgroundEffectsPanel .bgfx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}#backgroundEffectsPanel .bgfx-field{max-width:none}}
 @media(max-width:600px){#backgroundEffectsPanel .bgfx-grid{grid-template-columns:1fr}}
-
+.brand-lockup img{content:url("https://static1.gamerantimages.com/assets/images/gr-logo-full-colored-light.svg")}body.light .brand-lockup img{content:url("https://static1.gamerantimages.com/assets/images/gr-logo-full-colored-dark.svg")}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -281,7 +281,7 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}.dialog-he
 </head>
 <body>
 <div class="app">
-<header><div class="brand"><div class="brand-lockup"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Game_Rant_new_logo.svg" alt="Game Rant"><div class="brand-subtitle" aria-label="Markup"><span>M</span><span>A</span><span>R</span><span>K</span><span>U</span><span>P</span></div></div></div><button id="undoBtn">Undo</button><button id="redoBtn">Redo</button><button id="deleteBtn">Delete</button><button id="newProjectBtn">New</button><button id="saveProjectBtn">Save</button><button id="loadProjectBtn">Load</button><button id="settingsBtn">Settings</button><div class="spacer"></div><div id="status" class="status">Canvas: 1920 × 1080.</div><button id="exportBtn" class="primary">Export</button></header>
+<header><div class="brand"><div class="brand-lockup"><img src="https://static1.gamerantimages.com/assets/images/gr-logo-full-colored-dark.svg" alt="Game Rant"><div class="brand-subtitle" aria-label="Markup"><span>M</span><span>A</span><span>R</span><span>K</span><span>U</span><span>P</span></div></div></div><button id="undoBtn">Undo</button><button id="redoBtn">Redo</button><button id="deleteBtn">Delete</button><button id="newProjectBtn">New</button><button id="saveProjectBtn">Save</button><button id="loadProjectBtn">Load</button><button id="settingsBtn">Settings</button><div class="spacer"></div><div id="status" class="status">Canvas: 1920 × 1080.</div><button id="exportBtn" class="primary">Export</button></header>
 <aside class="sidebar left">
 <div class="panel-tabs" role="tablist" aria-label="Tool categories"><button id="backgroundPanelBtn" class="active" aria-label="Background" title="Background">▧</button><button id="markupPanelBtn" aria-label="Markup" title="Markup">✎</button><button id="overlayPanelBtn" aria-label="Overlays" title="Overlays">◫</button><button id="templatesPanelBtn" aria-label="Templates" title="Templates">▦</button></div>
 <div class="tool-shell">
