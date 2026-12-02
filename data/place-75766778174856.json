@@ -7,18 +7,18 @@
   "name": "[UPD12] Tower Incremental",
   "creatorName": "Lucky CStudios",
   "creatorType": "Group",
-  "playing": 79,
-  "visits": 7460566,
-  "favorites": 73026,
+  "playing": 86,
+  "visits": 7460807,
+  "favorites": 73025,
   "likes": 11902,
   "dislikes": 1522,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-40bbaf6d9a41e8081cb761d1a074fba5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/75766778174856",
-  "fetchedAtUtc": "2026-12-02 10:14:16",
+  "fetchedAtUtc": "2026-12-02 11:24:17",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 10:14:16",
-    "updatedAtTs": 1796206456,
+    "updatedAt": "2026-12-02 11:24:17",
+    "updatedAtTs": 1796210657,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796206456,
-        79
+        1796210657,
+        86
       ],
       "peak7d": [
         1795810452,
@@ -787,6 +787,10 @@
         [
           1796206456,
           79
+        ],
+        [
+          1796210657,
+          86
         ]
       ]
     }
