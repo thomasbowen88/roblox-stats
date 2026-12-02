@@ -7,18 +7,18 @@
   "name": "Case Simulator RNG",
   "creatorName": "games by cool people",
   "creatorType": "Group",
-  "playing": 1150,
-  "visits": 16470860,
+  "playing": 1105,
+  "visits": 16471415,
   "favorites": 207474,
-  "likes": 131474,
+  "likes": 131475,
   "dislikes": 4518,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d0bf6db0f82acf159e9ed430dcdb14f4/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/125906853713277",
-  "fetchedAtUtc": "2026-12-02 02:29:19",
+  "fetchedAtUtc": "2026-12-02 02:39:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 02:29:19",
-    "updatedAtTs": 1796178559,
+    "updatedAt": "2026-12-02 02:39:00",
+    "updatedAtTs": 1796179140,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796178559,
-        1150
+        1796179140,
+        1105
       ],
       "peak7d": [
         1795890551,
@@ -747,6 +747,10 @@
         [
           1796178559,
           1150
+        ],
+        [
+          1796179140,
+          1105
         ]
       ]
     }

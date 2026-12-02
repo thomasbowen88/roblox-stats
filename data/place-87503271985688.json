@@ -7,18 +7,18 @@
   "name": "PLINKY PLONKY",
   "creatorName": "Plinky Community",
   "creatorType": "Group",
-  "playing": 485,
-  "visits": 2072572,
-  "favorites": 10380,
+  "playing": 498,
+  "visits": 2072760,
+  "favorites": 10381,
   "likes": 2569,
   "dislikes": 613,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-df11733fb1e392e963fea4dab08b3567/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/87503271985688",
-  "fetchedAtUtc": "2026-12-02 02:29:19",
+  "fetchedAtUtc": "2026-12-02 02:39:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 02:29:19",
-    "updatedAtTs": 1796178559,
+    "updatedAt": "2026-12-02 02:39:00",
+    "updatedAtTs": 1796179140,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796178559,
-        485
+        1796179140,
+        498
       ],
       "peak7d": [
         1795906740,
@@ -747,6 +747,10 @@
         [
           1796178559,
           485
+        ],
+        [
+          1796179140,
+          498
         ]
       ]
     }

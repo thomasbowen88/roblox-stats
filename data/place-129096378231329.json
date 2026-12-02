@@ -7,18 +7,18 @@
   "name": "Build and Defend Your Raft",
   "creatorName": "Raft Pirates",
   "creatorType": "Group",
-  "playing": 288,
-  "visits": 21575757,
-  "favorites": 64196,
+  "playing": 298,
+  "visits": 21575923,
+  "favorites": 64197,
   "likes": 49672,
   "dislikes": 2817,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f8efb6323aa99b1ede96ed9cfd907af1/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/129096378231329",
-  "fetchedAtUtc": "2026-12-02 02:29:19",
+  "fetchedAtUtc": "2026-12-02 02:39:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 02:29:19",
-    "updatedAtTs": 1796178559,
+    "updatedAt": "2026-12-02 02:39:00",
+    "updatedAtTs": 1796179140,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796178559,
-        288
+        1796179140,
+        298
       ],
       "peak7d": [
         1795938238,
@@ -747,6 +747,10 @@
         [
           1796178559,
           288
+        ],
+        [
+          1796179140,
+          298
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "Rogue Piece: Rebirth",
   "creatorName": "Vox's House",
   "creatorType": "Group",
-  "playing": 119,
-  "visits": 51937003,
-  "favorites": 54381,
+  "playing": 129,
+  "visits": 51937052,
+  "favorites": 54380,
   "likes": 89970,
   "dislikes": 5386,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f65927f595d54b0765778b7e0b4771cc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/84988808589910",
-  "fetchedAtUtc": "2026-12-02 02:29:19",
+  "fetchedAtUtc": "2026-12-02 02:39:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 02:29:19",
-    "updatedAtTs": 1796178559,
+    "updatedAt": "2026-12-02 02:39:00",
+    "updatedAtTs": 1796179140,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796178559,
-        119
+        1796179140,
+        129
       ],
       "peak7d": [
         1795974836,
@@ -747,6 +747,10 @@
         [
           1796178559,
           119
+        ],
+        [
+          1796179140,
+          129
         ]
       ]
     }
