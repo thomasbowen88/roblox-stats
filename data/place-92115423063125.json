@@ -7,18 +7,18 @@
   "name": "Choose An Ability",
   "creatorName": "Goofy Games_",
   "creatorType": "Group",
-  "playing": 25,
-  "visits": 18458436,
-  "favorites": 31529,
+  "playing": 22,
+  "visits": 18458443,
+  "favorites": 31530,
   "likes": 29548,
   "dislikes": 5573,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7f5a7e4bbf40eee001cc463c18c21999/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/92115423063125",
-  "fetchedAtUtc": "2026-12-02 17:54:02",
+  "fetchedAtUtc": "2026-12-02 17:58:47",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 17:54:02",
-    "updatedAtTs": 1796234042,
+    "updatedAt": "2026-12-02 17:58:47",
+    "updatedAtTs": 1796234327,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796234042,
-        25
+        1796234327,
+        22
       ],
       "peak7d": [
         1795920840,
@@ -811,6 +811,10 @@
         [
           1796234042,
           25
+        ],
+        [
+          1796234327,
+          22
         ]
       ]
     }
