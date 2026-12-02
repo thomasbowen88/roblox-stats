@@ -7,18 +7,18 @@
   "name": "[REVAMP] Bloxrooms ",
   "creatorName": "Bloxrooms Corporation",
   "creatorType": "Group",
-  "playing": 78,
-  "visits": 3720643,
-  "favorites": 84196,
-  "likes": 16253,
-  "dislikes": 3741,
+  "playing": 90,
+  "visits": 3721650,
+  "favorites": 84200,
+  "likes": 16254,
+  "dislikes": 3740,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-31906b433bf983f200069ae6613e96f5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/127943464865693",
-  "fetchedAtUtc": "2026-12-02 20:29:20",
+  "fetchedAtUtc": "2026-12-02 22:28:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02 20:29:20",
-    "updatedAtTs": 1796243360,
+    "updatedAt": "2026-12-02 22:28:59",
+    "updatedAtTs": 1796250539,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796243360,
-        78
+        1796250539,
+        90
       ],
       "peak7d": [
         1795896855,
@@ -831,6 +831,10 @@
         [
           1796243360,
           78
+        ],
+        [
+          1796250539,
+          90
         ]
       ]
     }
