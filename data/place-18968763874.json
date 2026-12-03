@@ -7,18 +7,18 @@
   "name": "A Niche Barista Game",
   "creatorName": "TCCreate",
   "creatorType": "Group",
-  "playing": 59,
-  "visits": 36615133,
-  "favorites": 366754,
+  "playing": 45,
+  "visits": 36615251,
+  "favorites": 366752,
   "likes": 95180,
   "dislikes": 3025,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-4f756fd858d2e01a481377dea4b4e44e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/18968763874",
-  "fetchedAtUtc": "2026-12-03 15:44:05",
+  "fetchedAtUtc": "2026-12-03 15:59:31",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03 15:44:05",
-    "updatedAtTs": 1796312645,
+    "updatedAt": "2026-12-03 15:59:31",
+    "updatedAtTs": 1796313571,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796312645,
-        59
+        1796313571,
+        45
       ],
       "peak7d": [
         1795926239,
@@ -887,6 +887,10 @@
         [
           1796312645,
           59
+        ],
+        [
+          1796313571,
+          45
         ]
       ]
     }
