@@ -7,18 +7,18 @@
   "name": "Mini Emergency",
   "creatorName": "Emergency ASAP",
   "creatorType": "Group",
-  "playing": 45,
-  "visits": 6140772,
-  "favorites": 21484,
-  "likes": 4308,
+  "playing": 42,
+  "visits": 6140941,
+  "favorites": 21485,
+  "likes": 4309,
   "dislikes": 822,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e04d92100cc902123d0240d251dd65a8/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/72540294758218",
-  "fetchedAtUtc": "2026-12-03 08:14:12",
+  "fetchedAtUtc": "2026-12-03 08:49:06",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03 08:14:12",
-    "updatedAtTs": 1796285652,
+    "updatedAt": "2026-12-03 08:49:06",
+    "updatedAtTs": 1796287746,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796285652,
-        45
+        1796287746,
+        42
       ],
       "peak7d": [
         1795875543,
@@ -859,6 +859,10 @@
         [
           1796285652,
           45
+        ],
+        [
+          1796287746,
+          42
         ]
       ]
     }
