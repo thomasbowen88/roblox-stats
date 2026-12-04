@@ -7,18 +7,18 @@
   "name": "[CARDS] Anomaly Cafe ",
   "creatorName": "Anomaly Cafe",
   "creatorType": "Group",
-  "playing": 595,
-  "visits": 31620439,
-  "favorites": 288105,
-  "likes": 64107,
+  "playing": 550,
+  "visits": 31622657,
+  "favorites": 288112,
+  "likes": 64108,
   "dislikes": 3622,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a0e96a5b5f33f2778a3756a29e8c8a20/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/121781732399469",
-  "fetchedAtUtc": "2026-12-04 07:54:15",
+  "fetchedAtUtc": "2026-12-04 09:09:02",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04 07:54:15",
-    "updatedAtTs": 1796370855,
+    "updatedAt": "2026-12-04 09:09:02",
+    "updatedAtTs": 1796375342,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796370855,
-        595
+        1796375342,
+        550
       ],
       "peak7d": [
         1795887834,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795769049,
-          880
-        ],
         [
           1795771739,
           907
@@ -851,6 +847,10 @@
         [
           1796370855,
           595
+        ],
+        [
+          1796375342,
+          550
         ]
       ]
     }
