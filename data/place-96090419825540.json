@@ -7,18 +7,18 @@
   "name": "🎃 [HALLOWEEN + REVAMP] Incremental Piece",
   "creatorName": "Incremental Piece",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 529683,
+  "playing": 0,
+  "visits": 529686,
   "favorites": 4194,
   "likes": 7968,
   "dislikes": 542,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-4a52bca30a293731da555e7ebe51c188/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/96090419825540",
-  "fetchedAtUtc": "2026-12-04 09:44:21",
+  "fetchedAtUtc": "2026-12-04 10:29:07",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04 09:44:21",
-    "updatedAtTs": 1796377461,
+    "updatedAt": "2026-12-04 10:29:07",
+    "updatedAtTs": 1796380147,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796377461,
-        1
+        1796380147,
+        0
       ],
       "peak7d": [
         1795810452,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795773524,
-          0
-        ],
         [
           1795775942,
           1
@@ -847,6 +843,10 @@
         [
           1796377461,
           1
+        ],
+        [
+          1796380147,
+          0
         ]
       ]
     }
