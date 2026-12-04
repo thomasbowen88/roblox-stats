@@ -7,18 +7,18 @@
   "name": "🐟 Bomb Fishing!",
   "creatorName": "Fishing Adventure",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 10234894,
+  "playing": 0,
+  "visits": 10234911,
   "favorites": 20100,
   "likes": 13221,
   "dislikes": 1044,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-5003688cfa291ea944f2aa1ea2bf4552/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/118677256126351",
-  "fetchedAtUtc": "2026-12-04 05:29:19",
+  "fetchedAtUtc": "2026-12-04 07:09:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04 05:29:19",
-    "updatedAtTs": 1796362159,
+    "updatedAt": "2026-12-04 07:09:15",
+    "updatedAtTs": 1796368155,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796362159,
-        1
+        1796368155,
+        0
       ],
       "peak7d": [
         1795775942,
@@ -36,22 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795759448,
-          2
-        ],
-        [
-          1795761847,
-          3
-        ],
-        [
-          1795762144,
-          3
-        ],
-        [
-          1795762732,
-          4
-        ],
         [
           1795769049,
           3
@@ -859,6 +843,10 @@
         [
           1796362159,
           1
+        ],
+        [
+          1796368155,
+          0
         ]
       ]
     }

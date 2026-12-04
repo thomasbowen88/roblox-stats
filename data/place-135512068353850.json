@@ -7,18 +7,18 @@
   "name": "Lowball 💰",
   "creatorName": "Meta Made",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 2469046,
+  "playing": 1,
+  "visits": 2469063,
   "favorites": 10266,
   "likes": 3796,
   "dislikes": 1031,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-6e688a6eb7a6ba3e65e41515ef931e45/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/135512068353850",
-  "fetchedAtUtc": "2026-12-04 05:29:19",
+  "fetchedAtUtc": "2026-12-04 07:09:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04 05:29:19",
-    "updatedAtTs": 1796362159,
+    "updatedAt": "2026-12-04 07:09:15",
+    "updatedAtTs": 1796368155,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796362159,
-        0
+        1796368155,
+        1
       ],
       "peak7d": [
         1795824845,
@@ -36,22 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795759448,
-          0
-        ],
-        [
-          1795761847,
-          1
-        ],
-        [
-          1795762144,
-          0
-        ],
-        [
-          1795762732,
-          0
-        ],
         [
           1795769049,
           0
@@ -859,6 +843,10 @@
         [
           1796362159,
           0
+        ],
+        [
+          1796368155,
+          1
         ]
       ]
     }

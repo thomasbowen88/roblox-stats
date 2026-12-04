@@ -7,18 +7,18 @@
   "name": "Harp Isles [BETA LAUNCH]",
   "creatorName": "Harp Atelier",
   "creatorType": "Group",
-  "playing": 2,
-  "visits": 1482949,
-  "favorites": 27070,
+  "playing": 0,
+  "visits": 1482975,
+  "favorites": 27069,
   "likes": 12020,
   "dislikes": 1660,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-2b3d7f2454942cc892aaf8ccfcc15061/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/133683576647756",
-  "fetchedAtUtc": "2026-12-04 05:29:19",
+  "fetchedAtUtc": "2026-12-04 07:09:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04 05:29:19",
-    "updatedAtTs": 1796362159,
+    "updatedAt": "2026-12-04 07:09:15",
+    "updatedAtTs": 1796368155,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796362159,
-        2
+        1796368155,
+        0
       ],
       "peak7d": [
         1795962244,
@@ -36,22 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795759448,
-          0
-        ],
-        [
-          1795761847,
-          3
-        ],
-        [
-          1795762144,
-          3
-        ],
-        [
-          1795762732,
-          4
-        ],
         [
           1795769049,
           1
@@ -859,6 +843,10 @@
         [
           1796362159,
           2
+        ],
+        [
+          1796368155,
+          0
         ]
       ]
     }
