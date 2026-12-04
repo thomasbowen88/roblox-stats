@@ -7,18 +7,18 @@
   "name": "[⚽] Beatball",
   "creatorName": "Lucentum Games",
   "creatorType": "Group",
-  "playing": 85,
-  "visits": 125088145,
-  "favorites": 384665,
-  "likes": 30799,
+  "playing": 125,
+  "visits": 125088541,
+  "favorites": 384666,
+  "likes": 30800,
   "dislikes": 10636,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bb64e3c07462fefe25f601ea928c9d2e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/105452889569708",
-  "fetchedAtUtc": "2026-12-04 09:09:02",
+  "fetchedAtUtc": "2026-12-04 09:44:21",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04 09:09:02",
-    "updatedAtTs": 1796375342,
+    "updatedAt": "2026-12-04 09:44:21",
+    "updatedAtTs": 1796377461,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796375342,
-        85
+        1796377461,
+        125
       ],
       "peak7d": [
         1795824845,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795771739,
-          121
-        ],
-        [
-          1795772034,
-          118
-        ],
         [
           1795773524,
           115
@@ -851,6 +843,10 @@
         [
           1796375342,
           85
+        ],
+        [
+          1796377461,
+          125
         ]
       ]
     }
