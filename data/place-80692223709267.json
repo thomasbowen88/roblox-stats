@@ -7,18 +7,18 @@
   "name": "Free UGC Obby (AFK or Play)",
   "creatorName": "Nectar Creations",
   "creatorType": "Group",
-  "playing": 472,
-  "visits": 117302264,
-  "favorites": 11991112,
-  "likes": 776838,
+  "playing": 429,
+  "visits": 117303932,
+  "favorites": 11991301,
+  "likes": 776845,
   "dislikes": 45767,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c6416095ad4b2e98ed0579fc9ebc536f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/80692223709267",
-  "fetchedAtUtc": "2026-12-05 16:09:08",
+  "fetchedAtUtc": "2026-12-05 16:39:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 16:09:08",
-    "updatedAtTs": 1796486948,
+    "updatedAt": "2026-12-05 16:39:00",
+    "updatedAtTs": 1796488740,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796486948,
-        472
+        1796488740,
+        429
       ],
       "peak7d": [
         1796471951,
@@ -815,6 +815,10 @@
         [
           1796486948,
           472
+        ],
+        [
+          1796488740,
+          429
         ]
       ]
     }
