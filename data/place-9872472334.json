@@ -7,18 +7,18 @@
   "name": "Evade",
   "creatorName": "Hexagon Development Community",
   "creatorType": "Group",
-  "playing": 59079,
-  "visits": 9573417609,
-  "favorites": 9257000,
-  "likes": 3331956,
-  "dislikes": 216244,
+  "playing": 60757,
+  "visits": 9573499673,
+  "favorites": 9257297,
+  "likes": 3331978,
+  "dislikes": 216243,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bf95a86e5f5e37bf61a5f33401e95deb/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/9872472334",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        59079
+        1796471951,
+        60757
       ],
       "peak7d": [
-        1795870779,
-        60354
+        1796471951,
+        60757
       ]
     },
     "series": {
@@ -803,6 +803,10 @@
         [
           1796471051,
           59079
+        ],
+        [
+          1796471951,
+          60757
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "Bee Swarm Simulator",
   "creatorName": "Onett",
   "creatorType": "User",
-  "playing": 65090,
-  "visits": 4736821165,
-  "favorites": 6599520,
-  "likes": 3069845,
-  "dislikes": 140303,
+  "playing": 65330,
+  "visits": 4736874391,
+  "favorites": 6599538,
+  "likes": 3069857,
+  "dislikes": 140304,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-179d98906814942ca4c9ba6e09930d71/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/1537690962",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        65090
+        1796471951,
+        65330
       ],
       "peak7d": [
-        1796471051,
-        65090
+        1796471951,
+        65330
       ]
     },
     "series": {
@@ -803,6 +803,10 @@
         [
           1796471051,
           65090
+        ],
+        [
+          1796471951,
+          65330
         ]
       ]
     }

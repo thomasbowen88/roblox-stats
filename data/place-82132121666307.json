@@ -7,18 +7,18 @@
   "name": "Drop a Fruit",
   "creatorName": "Together Studios",
   "creatorType": "Group",
-  "playing": 309,
-  "visits": 4972488,
-  "favorites": 80506,
+  "playing": 265,
+  "visits": 4972768,
+  "favorites": 80514,
   "likes": 20336,
   "dislikes": 1154,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-519fa67318cbda3d4a73c4f7dcd3770a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/82132121666307",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        309
+        1796471951,
+        265
       ],
       "peak7d": [
         1796451543,
@@ -803,6 +803,10 @@
         [
           1796471051,
           309
+        ],
+        [
+          1796471951,
+          265
         ]
       ]
     }

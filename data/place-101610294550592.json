@@ -7,18 +7,18 @@
   "name": "Night At The Infirmary (Anomaly)",
   "creatorName": "A.D. Games",
   "creatorType": "Group",
-  "playing": 322,
-  "visits": 49496182,
-  "favorites": 491381,
+  "playing": 290,
+  "visits": 49496496,
+  "favorites": 491383,
   "likes": 48523,
   "dislikes": 5560,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-6a1d24c8807d1285d97f1f193b6afa45/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/101610294550592",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        322
+        1796471951,
+        290
       ],
       "peak7d": [
         1795985940,
@@ -803,6 +803,10 @@
         [
           1796471051,
           322
+        ],
+        [
+          1796471951,
+          290
         ]
       ]
     }

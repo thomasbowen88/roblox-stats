@@ -7,18 +7,18 @@
   "name": "[UPD 2] Uma Fighters - [ALPHA]",
   "creatorName": "Umaniacs",
   "creatorType": "Group",
-  "playing": 33,
-  "visits": 3877375,
+  "playing": 30,
+  "visits": 3877399,
   "favorites": 63747,
   "likes": 33373,
   "dislikes": 2788,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-fea4bf26924c845ab7b56ac8e9a50c6b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/77032800566065",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        33
+        1796471951,
+        30
       ],
       "peak7d": [
         1795997660,
@@ -803,6 +803,10 @@
         [
           1796471051,
           33
+        ],
+        [
+          1796471951,
+          30
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "Raids: Night Tide",
   "creatorName": "Prime of a Lime",
   "creatorType": "Group",
-  "playing": 45,
-  "visits": 7580655,
-  "favorites": 150431,
+  "playing": 48,
+  "visits": 7580794,
+  "favorites": 150430,
   "likes": 28643,
   "dislikes": 3436,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-9babef49dfc67fada8ef4e80e401d54d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/96430285140968",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        45
+        1796471951,
+        48
       ],
       "peak7d": [
         1795875543,
@@ -803,6 +803,10 @@
         [
           1796471051,
           45
+        ],
+        [
+          1796471951,
+          48
         ]
       ]
     }

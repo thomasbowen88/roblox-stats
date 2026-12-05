@@ -7,18 +7,18 @@
   "name": "Untitled Slayer",
   "creatorName": "MortelCraft",
   "creatorType": "User",
-  "playing": 40,
-  "visits": 3912648,
-  "favorites": 23329,
+  "playing": 50,
+  "visits": 3912699,
+  "favorites": 23330,
   "likes": 28357,
   "dislikes": 1562,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-eb1a845b6919994ecee96c04ced0eefd/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/131576522724952",
-  "fetchedAtUtc": "2026-12-05 11:44:11",
+  "fetchedAtUtc": "2026-12-05 11:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 11:44:11",
-    "updatedAtTs": 1796471051,
+    "updatedAt": "2026-12-05 11:59:11",
+    "updatedAtTs": 1796471951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796471051,
-        40
+        1796471951,
+        50
       ],
       "peak7d": [
         1795887834,
@@ -803,6 +803,10 @@
         [
           1796471051,
           40
+        ],
+        [
+          1796471951,
+          50
         ]
       ]
     }
