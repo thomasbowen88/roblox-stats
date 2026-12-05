@@ -4,21 +4,21 @@
   "placeId": "121781732399469",
   "rootPlaceId": "121781732399469",
   "universeId": "10439568447",
-  "name": "[CARDS] Anomaly Cafe ",
+  "name": "[CURSED +2X] Anomaly Cafe ",
   "creatorName": "Anomaly Cafe",
   "creatorType": "Group",
-  "playing": 1321,
-  "visits": 31712377,
-  "favorites": 288399,
-  "likes": 64207,
+  "playing": 3104,
+  "visits": 31721722,
+  "favorites": 288406,
+  "likes": 64210,
   "dislikes": 3629,
-  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-80bfdc2a24461b26ef2c487fba76dcc8/512/512/Image/Png/noFilter",
+  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-3f99206a614bb4ec9d132fb57fb9ec4c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/121781732399469",
-  "fetchedAtUtc": "2026-12-05 14:24:11",
+  "fetchedAtUtc": "2026-12-05 14:59:01",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:24:11",
-    "updatedAtTs": 1796480651,
+    "updatedAt": "2026-12-05 14:59:01",
+    "updatedAtTs": 1796482741,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1796480651,
-        1321
+        1796482741,
+        3104
       ],
       "peak7d": [
-        1795887834,
-        3006
+        1796482741,
+        3104
       ]
     },
     "series": {
@@ -811,6 +811,10 @@
         [
           1796480651,
           1321
+        ],
+        [
+          1796482741,
+          3104
         ]
       ]
     }
