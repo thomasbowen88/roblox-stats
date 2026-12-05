@@ -7,18 +7,18 @@
   "name": "Murder Mystery 2",
   "creatorName": "Nikilis",
   "creatorType": "User",
-  "playing": 163682,
-  "visits": 32588297888,
-  "favorites": 25009546,
-  "likes": 11005933,
-  "dislikes": 1117535,
+  "playing": 150210,
+  "visits": 32588968638,
+  "favorites": 25009862,
+  "likes": 11006086,
+  "dislikes": 1117557,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/142823291",
-  "fetchedAtUtc": "2026-12-05 03:09:18",
+  "fetchedAtUtc": "2026-12-05 03:54:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 03:09:18",
-    "updatedAtTs": 1796440158,
+    "updatedAt": "2026-12-05 03:54:00",
+    "updatedAtTs": 1796442840,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796440158,
-        163682
+        1796442840,
+        150210
       ],
       "peak7d": [
         1795974836,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795836251,
-          161788
-        ],
         [
           1795840145,
           139904
@@ -831,6 +827,10 @@
         [
           1796440158,
           163682
+        ],
+        [
+          1796442840,
+          150210
         ]
       ]
     }

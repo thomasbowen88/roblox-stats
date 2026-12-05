@@ -7,18 +7,18 @@
   "name": "Four Square",
   "creatorName": "Four Square Fans",
   "creatorType": "Group",
-  "playing": 32,
-  "visits": 4985723,
-  "favorites": 204267,
-  "likes": 52942,
+  "playing": 45,
+  "visits": 4985932,
+  "favorites": 204280,
+  "likes": 52943,
   "dislikes": 2885,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a8f97241a509a2b5073b508bd38482f5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/113235664220283",
-  "fetchedAtUtc": "2026-12-05 03:09:18",
+  "fetchedAtUtc": "2026-12-05 03:54:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 03:09:18",
-    "updatedAtTs": 1796440158,
+    "updatedAt": "2026-12-05 03:54:00",
+    "updatedAtTs": 1796442840,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1796440158,
-        32
+        1796442840,
+        45
       ],
       "peak7d": [
-        1795926527,
-        39
+        1796442840,
+        45
       ]
     },
     "series": {
       "players": [
-        [
-          1795836251,
-          25
-        ],
         [
           1795840145,
           13
@@ -831,6 +827,10 @@
         [
           1796440158,
           32
+        ],
+        [
+          1796442840,
+          45
         ]
       ]
     }

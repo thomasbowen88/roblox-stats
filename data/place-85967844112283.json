@@ -7,18 +7,18 @@
   "name": "[PETS] Last Stop",
   "creatorName": "The Hidden Route",
   "creatorType": "Group",
-  "playing": 2571,
-  "visits": 53338133,
-  "favorites": 480678,
-  "likes": 229289,
+  "playing": 2563,
+  "visits": 53346109,
+  "favorites": 480719,
+  "likes": 229305,
   "dislikes": 7116,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-cbbe11fe73cd21bca773b75c11952368/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/85967844112283",
-  "fetchedAtUtc": "2026-12-05 03:09:18",
+  "fetchedAtUtc": "2026-12-05 03:54:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 03:09:18",
-    "updatedAtTs": 1796440158,
+    "updatedAt": "2026-12-05 03:54:00",
+    "updatedAtTs": 1796442840,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796440158,
-        2571
+        1796442840,
+        2563
       ],
       "peak7d": [
         1795933729,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795836251,
-          3109
-        ],
         [
           1795840145,
           3326
@@ -831,6 +827,10 @@
         [
           1796440158,
           2571
+        ],
+        [
+          1796442840,
+          2563
         ]
       ]
     }
