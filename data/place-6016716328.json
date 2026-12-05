@@ -7,18 +7,18 @@
   "name": "[RAIDS] Beyond Nen",
   "creatorName": "Beyond Nen",
   "creatorType": "Group",
-  "playing": 954,
-  "visits": 7109316,
-  "favorites": 163216,
-  "likes": 96776,
-  "dislikes": 6157,
+  "playing": 1150,
+  "visits": 7111214,
+  "favorites": 163238,
+  "likes": 96789,
+  "dislikes": 6158,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-3ccfaf50a300ab5f2e0e2119a8367a85/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/6016716328",
-  "fetchedAtUtc": "2026-12-05 10:09:16",
+  "fetchedAtUtc": "2026-12-05 10:59:17",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 10:09:16",
-    "updatedAtTs": 1796465356,
+    "updatedAt": "2026-12-05 10:59:17",
+    "updatedAtTs": 1796468357,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796465356,
-        954
+        1796468357,
+        1150
       ],
       "peak7d": [
         1796010553,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795861446,
-          2468
-        ],
         [
           1795870779,
           2774
@@ -795,6 +791,10 @@
         [
           1796465356,
           954
+        ],
+        [
+          1796468357,
+          1150
         ]
       ]
     }

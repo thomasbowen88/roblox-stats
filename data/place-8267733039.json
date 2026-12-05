@@ -7,18 +7,18 @@
   "name": "SPECTER",
   "creatorName": "Lithium Labs",
   "creatorType": "Group",
-  "playing": 580,
-  "visits": 241673946,
-  "favorites": 899973,
-  "likes": 253818,
-  "dislikes": 12423,
+  "playing": 675,
+  "visits": 241678419,
+  "favorites": 899994,
+  "likes": 253820,
+  "dislikes": 12424,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-dddff5c4d6e14be54efd37e1a01838fa/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/8267733039",
-  "fetchedAtUtc": "2026-12-05 10:09:16",
+  "fetchedAtUtc": "2026-12-05 10:59:17",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 10:09:16",
-    "updatedAtTs": 1796465356,
+    "updatedAt": "2026-12-05 10:59:17",
+    "updatedAtTs": 1796468357,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796465356,
-        580
+        1796468357,
+        675
       ],
       "peak7d": [
         1795980561,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795861446,
-          423
-        ],
         [
           1795870779,
           510
@@ -795,6 +791,10 @@
         [
           1796465356,
           580
+        ],
+        [
+          1796468357,
+          675
         ]
       ]
     }

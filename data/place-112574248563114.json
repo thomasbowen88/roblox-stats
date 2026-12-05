@@ -7,18 +7,18 @@
   "name": "Secure The Hospital",
   "creatorName": "The guigui's",
   "creatorType": "Group",
-  "playing": 79,
-  "visits": 4764407,
-  "favorites": 16099,
-  "likes": 1881,
+  "playing": 85,
+  "visits": 4764757,
+  "favorites": 16100,
+  "likes": 1883,
   "dislikes": 669,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d468a84978f1f3a55b7250395ed09351/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/112574248563114",
-  "fetchedAtUtc": "2026-12-05 10:09:16",
+  "fetchedAtUtc": "2026-12-05 10:59:17",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 10:09:16",
-    "updatedAtTs": 1796465356,
+    "updatedAt": "2026-12-05 10:59:17",
+    "updatedAtTs": 1796468357,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796465356,
-        79
+        1796468357,
+        85
       ],
       "peak7d": [
         1795879755,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795861446,
-          100
-        ],
         [
           1795870779,
           96
@@ -795,6 +791,10 @@
         [
           1796465356,
           79
+        ],
+        [
+          1796468357,
+          85
         ]
       ]
     }
