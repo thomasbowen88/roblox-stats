@@ -7,18 +7,18 @@
   "name": "Clover Adventure",
   "creatorName": "AQ Verse",
   "creatorType": "Group",
-  "playing": 833,
-  "visits": 2256587,
-  "favorites": 86886,
-  "likes": 17881,
+  "playing": 836,
+  "visits": 2256890,
+  "favorites": 86895,
+  "likes": 17882,
   "dislikes": 853,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c73a19105128047f7f4eae54c02654d7/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/92745266343715",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796480041,
-        833
+        1796480651,
+        836
       ],
       "peak7d": [
         1795974836,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          1245
-        ],
         [
           1795879755,
           1290
@@ -811,6 +807,10 @@
         [
           1796480041,
           833
+        ],
+        [
+          1796480651,
+          836
         ]
       ]
     }

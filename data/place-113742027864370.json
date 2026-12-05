@@ -7,18 +7,18 @@
   "name": "Cut a Rock",
   "creatorName": "Duality Works",
   "creatorType": "Group",
-  "playing": 1629,
-  "visits": 25695137,
-  "favorites": 67982,
+  "playing": 1516,
+  "visits": 25696318,
+  "favorites": 67981,
   "likes": 32803,
-  "dislikes": 2007,
+  "dislikes": 2008,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-31eb2b90ba222509869be9f5d5951552/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/113742027864370",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796480041,
-        1629
+        1796480651,
+        1516
       ],
       "peak7d": [
         1795886059,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          4310
-        ],
         [
           1795879755,
           3939
@@ -811,6 +807,10 @@
         [
           1796480041,
           1629
+        ],
+        [
+          1796480651,
+          1516
         ]
       ]
     }

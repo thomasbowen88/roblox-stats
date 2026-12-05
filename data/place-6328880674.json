@@ -8,17 +8,17 @@
   "creatorName": "ULTRA works",
   "creatorType": "Group",
   "playing": 48,
-  "visits": 32232515,
-  "favorites": 171129,
-  "likes": 37109,
+  "visits": 32232578,
+  "favorites": 171130,
+  "likes": 37110,
   "dislikes": 7411,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-3c333226665d4c8fc578206b782f486f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/6328880674",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1796480041,
+        1796480651,
         48
       ],
       "peak7d": [
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          30
-        ],
         [
           1795879755,
           43
@@ -810,6 +806,10 @@
         ],
         [
           1796480041,
+          48
+        ],
+        [
+          1796480651,
           48
         ]
       ]

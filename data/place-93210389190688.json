@@ -8,17 +8,17 @@
   "creatorName": "M3 Industries.",
   "creatorType": "Group",
   "playing": 1,
-  "visits": 756290,
+  "visits": 756291,
   "favorites": 18328,
   "likes": 3460,
   "dislikes": 572,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a7890d42a28a8ca541cb652a989d629b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/93210389190688",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1796480041,
+        1796480651,
         1
       ],
       "peak7d": [
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          0
-        ],
         [
           1795879755,
           4
@@ -810,6 +806,10 @@
         ],
         [
           1796480041,
+          1
+        ],
+        [
+          1796480651,
           1
         ]
       ]

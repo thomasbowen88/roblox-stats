@@ -8,17 +8,17 @@
   "creatorName": "Happy Goof Games!",
   "creatorType": "Group",
   "playing": 49,
-  "visits": 14831798,
+  "visits": 14831818,
   "favorites": 50286,
   "likes": 23029,
   "dislikes": 2280,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f1e73176d654ceca014f27f387ed4eda/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122951224417794",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1796480041,
+        1796480651,
         49
       ],
       "peak7d": [
-        1795875543,
-        74
+        1795880331,
+        64
       ]
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          74
-        ],
         [
           1795879755,
           58
@@ -810,6 +806,10 @@
         ],
         [
           1796480041,
+          49
+        ],
+        [
+          1796480651,
           49
         ]
       ]

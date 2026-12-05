@@ -7,18 +7,18 @@
   "name": "BreakDoor",
   "creatorName": "GhostTribe",
   "creatorType": "Group",
-  "playing": 1258,
-  "visits": 81910215,
-  "favorites": 192696,
+  "playing": 1228,
+  "visits": 81911308,
+  "favorites": 192699,
   "likes": 130547,
-  "dislikes": 16587,
+  "dislikes": 16588,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d3bc45e04903e31f9a7c702d1a47ce5c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/119004860768199",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796480041,
-        1258
+        1796480651,
+        1228
       ],
       "peak7d": [
         1795886059,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          1750
-        ],
         [
           1795879755,
           1773
@@ -811,6 +807,10 @@
         [
           1796480041,
           1258
+        ],
+        [
+          1796480651,
+          1228
         ]
       ]
     }

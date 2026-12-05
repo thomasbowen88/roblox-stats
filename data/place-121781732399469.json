@@ -7,18 +7,18 @@
   "name": "[CARDS] Anomaly Cafe ",
   "creatorName": "Anomaly Cafe",
   "creatorType": "Group",
-  "playing": 1254,
-  "visits": 31711571,
-  "favorites": 288395,
-  "likes": 64206,
+  "playing": 1321,
+  "visits": 31712377,
+  "favorites": 288399,
+  "likes": 64207,
   "dislikes": 3629,
-  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-1a63e39b6b6bfddde34210680e9c68ea/512/512/Image/Png/noFilter",
+  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-80bfdc2a24461b26ef2c487fba76dcc8/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/121781732399469",
-  "fetchedAtUtc": "2026-12-05 14:14:01",
+  "fetchedAtUtc": "2026-12-05 14:24:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 14:14:01",
-    "updatedAtTs": 1796480041,
+    "updatedAt": "2026-12-05 14:24:11",
+    "updatedAtTs": 1796480651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796480041,
-        1254
+        1796480651,
+        1321
       ],
       "peak7d": [
         1795887834,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795875543,
-          1575
-        ],
         [
           1795879755,
           2987
@@ -811,6 +807,10 @@
         [
           1796480041,
           1254
+        ],
+        [
+          1796480651,
+          1321
         ]
       ]
     }
