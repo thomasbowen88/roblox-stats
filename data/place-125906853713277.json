@@ -7,18 +7,18 @@
   "name": "[ADMIN ABUSE] Case Simulator RNG ",
   "creatorName": "games by cool people",
   "creatorType": "Group",
-  "playing": 2264,
-  "visits": 16773981,
-  "favorites": 207733,
-  "likes": 131629,
-  "dislikes": 4544,
+  "playing": 1645,
+  "visits": 16782216,
+  "favorites": 207738,
+  "likes": 131633,
+  "dislikes": 4546,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-63bdf7c7ebcc7982825a1a7f6f4fbc31/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/125906853713277",
-  "fetchedAtUtc": "2026-12-05 18:08:59",
+  "fetchedAtUtc": "2026-12-05 19:28:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 18:08:59",
-    "updatedAtTs": 1796494139,
+    "updatedAt": "2026-12-05 19:28:59",
+    "updatedAtTs": 1796498939,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,24 +26,16 @@
     },
     "summary": {
       "current": [
-        1796494139,
-        2264
+        1796498939,
+        1645
       ],
       "peak7d": [
-        1795890551,
-        2663
+        1796494139,
+        2264
       ]
     },
     "series": {
       "players": [
-        [
-          1795890551,
-          2663
-        ],
-        [
-          1795892931,
-          2087
-        ],
         [
           1795896855,
           1654
@@ -811,6 +803,10 @@
         [
           1796494139,
           2264
+        ],
+        [
+          1796498939,
+          1645
         ]
       ]
     }
