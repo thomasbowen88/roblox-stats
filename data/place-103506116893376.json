@@ -7,18 +7,18 @@
   "name": "SCP: Anomaly Site",
   "creatorName": "Anomaly Arms",
   "creatorType": "Group",
-  "playing": 849,
-  "visits": 19312850,
-  "favorites": 40200,
+  "playing": 782,
+  "visits": 19316114,
+  "favorites": 40207,
   "likes": 10190,
   "dislikes": 3978,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-b2b37c37981585b34df57b170f6cd3a5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/103506116893376",
-  "fetchedAtUtc": "2026-12-05 13:24:08",
+  "fetchedAtUtc": "2026-12-05 14:14:01",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 13:24:08",
-    "updatedAtTs": 1796477048,
+    "updatedAt": "2026-12-05 14:14:01",
+    "updatedAtTs": 1796480041,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796477048,
-        849
+        1796480041,
+        782
       ],
       "peak7d": [
         1796477048,
@@ -807,6 +807,10 @@
         [
           1796477048,
           849
+        ],
+        [
+          1796480041,
+          782
         ]
       ]
     }
