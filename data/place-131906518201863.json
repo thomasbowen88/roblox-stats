@@ -7,18 +7,18 @@
   "name": "[☕] Own a Cafe",
   "creatorName": "Espresso Espresso",
   "creatorType": "Group",
-  "playing": 38,
-  "visits": 14871353,
-  "favorites": 108879,
+  "playing": 42,
+  "visits": 14871437,
+  "favorites": 108878,
   "likes": 107103,
   "dislikes": 3946,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-17becf0224be32a62afe2bd64fa4d7cc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/131906518201863",
-  "fetchedAtUtc": "2026-12-05 00:29:02",
+  "fetchedAtUtc": "2026-12-05 00:59:02",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05 00:29:02",
-    "updatedAtTs": 1796430542,
+    "updatedAt": "2026-12-05 00:59:02",
+    "updatedAtTs": 1796432342,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796430542,
-        38
+        1796432342,
+        42
       ],
       "peak7d": [
         1796395454,
@@ -823,6 +823,10 @@
         [
           1796430542,
           38
+        ],
+        [
+          1796432342,
+          42
         ]
       ]
     }
