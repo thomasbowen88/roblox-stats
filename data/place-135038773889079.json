@@ -7,18 +7,18 @@
   "name": "Clean the Squishies!",
   "creatorName": "SquishyDishy",
   "creatorType": "Group",
-  "playing": 571,
-  "visits": 94581533,
-  "favorites": 2550985,
+  "playing": 566,
+  "visits": 94582039,
+  "favorites": 2550997,
   "likes": 74452,
   "dislikes": 6648,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-49a7571edda42c73117593aedef4968d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/135038773889079",
-  "fetchedAtUtc": "2026-12-06 01:09:04",
+  "fetchedAtUtc": "2026-12-06 01:18:56",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 01:09:04",
-    "updatedAtTs": 1796519344,
+    "updatedAt": "2026-12-06 01:18:56",
+    "updatedAtTs": 1796519936,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796519344,
-        571
+        1796519936,
+        566
       ],
       "peak7d": [
         1795974836,
@@ -807,6 +807,10 @@
         [
           1796519344,
           571
+        ],
+        [
+          1796519936,
+          566
         ]
       ]
     }

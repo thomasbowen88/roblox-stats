@@ -7,18 +7,18 @@
   "name": "LOST ROOMS [VILLAGE]",
   "creatorName": "MorbidStudios",
   "creatorType": "Group",
-  "playing": 30,
-  "visits": 5663790,
-  "favorites": 112407,
+  "playing": 31,
+  "visits": 5663803,
+  "favorites": 112406,
   "likes": 12910,
   "dislikes": 1539,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-6dbe5f7abd333e2596d36e082343df7c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/117864491234172",
-  "fetchedAtUtc": "2026-12-06 01:09:04",
+  "fetchedAtUtc": "2026-12-06 01:18:56",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 01:09:04",
-    "updatedAtTs": 1796519344,
+    "updatedAt": "2026-12-06 01:18:56",
+    "updatedAtTs": 1796519936,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796519344,
-        30
+        1796519936,
+        31
       ],
       "peak7d": [
         1795915445,
@@ -807,6 +807,10 @@
         [
           1796519344,
           30
+        ],
+        [
+          1796519936,
+          31
         ]
       ]
     }

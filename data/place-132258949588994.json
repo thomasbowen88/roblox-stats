@@ -7,18 +7,18 @@
   "name": "[UPDATE 3] Omni Heroes",
   "creatorName": "Depi Studios",
   "creatorType": "Group",
-  "playing": 85,
-  "visits": 7252456,
-  "favorites": 244352,
+  "playing": 103,
+  "visits": 7252636,
+  "favorites": 244355,
   "likes": 4828,
   "dislikes": 698,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-5bf7f2ff2e57a7458e3ed2cf3373b338/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/132258949588994",
-  "fetchedAtUtc": "2026-12-06 01:09:04",
+  "fetchedAtUtc": "2026-12-06 01:18:56",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 01:09:04",
-    "updatedAtTs": 1796519344,
+    "updatedAt": "2026-12-06 01:18:56",
+    "updatedAtTs": 1796519936,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796519344,
-        85
+        1796519936,
+        103
       ],
       "peak7d": [
         1795960149,
@@ -807,6 +807,10 @@
         [
           1796519344,
           85
+        ],
+        [
+          1796519936,
+          103
         ]
       ]
     }
