@@ -7,18 +7,18 @@
   "name": "Rally Panic! [1-2 PLAYER]",
   "creatorName": "nonlethal studios",
   "creatorType": "Group",
-  "playing": 1125,
-  "visits": 38119248,
-  "favorites": 281014,
-  "likes": 15426,
-  "dislikes": 1694,
+  "playing": 1200,
+  "visits": 38150743,
+  "favorites": 281188,
+  "likes": 15455,
+  "dislikes": 1697,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0ec1a0bb48abce853116d8ed87e0ae3e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/138572313449154",
-  "fetchedAtUtc": "2026-12-06 17:59:11",
+  "fetchedAtUtc": "2026-12-06 20:19:18",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 17:59:11",
-    "updatedAtTs": 1796579951,
+    "updatedAt": "2026-12-06 20:19:18",
+    "updatedAtTs": 1796588358,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,24 +26,16 @@
     },
     "summary": {
       "current": [
-        1796579951,
-        1125
+        1796588358,
+        1200
       ],
       "peak7d": [
-        1795980561,
-        1688
+        1795984156,
+        1654
       ]
     },
     "series": {
       "players": [
-        [
-          1795980561,
-          1688
-        ],
-        [
-          1795982341,
-          1653
-        ],
         [
           1795984156,
           1654
@@ -803,6 +795,10 @@
         [
           1796579951,
           1125
+        ],
+        [
+          1796588358,
+          1200
         ]
       ]
     }
