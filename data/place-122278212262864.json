@@ -7,18 +7,18 @@
   "name": "Race for Eggs",
   "creatorName": "xFrozen x Dudes",
   "creatorType": "Group",
-  "playing": 299,
-  "visits": 31846123,
+  "playing": 270,
+  "visits": 31846364,
   "favorites": 111140,
-  "likes": 66828,
+  "likes": 66829,
   "dislikes": 1540,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-52daf4a604a73c91a312343322b7f997/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122278212262864",
-  "fetchedAtUtc": "2026-12-06 20:19:18",
+  "fetchedAtUtc": "2026-12-06 20:29:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 20:19:18",
-    "updatedAtTs": 1796588358,
+    "updatedAt": "2026-12-06 20:29:12",
+    "updatedAtTs": 1796588952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796588358,
-        299
+        1796588952,
+        270
       ],
       "peak7d": [
         1796488740,
@@ -799,6 +799,10 @@
         [
           1796588358,
           299
+        ],
+        [
+          1796588952,
+          270
         ]
       ]
     }
