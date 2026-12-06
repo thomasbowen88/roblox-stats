@@ -7,18 +7,18 @@
   "name": "Soccer Legend Incremental",
   "creatorName": "Become A Soccer Star",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 2335248,
+  "playing": 0,
+  "visits": 2335260,
   "favorites": 11027,
   "likes": 6348,
   "dislikes": 2019,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-95350a457c9e813f785752ca67537f7d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/93242680951851",
-  "fetchedAtUtc": "2026-12-06 06:54:08",
+  "fetchedAtUtc": "2026-12-06 08:08:56",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 06:54:08",
-    "updatedAtTs": 1796540048,
+    "updatedAt": "2026-12-06 08:08:56",
+    "updatedAtTs": 1796544536,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796540048,
-        1
+        1796544536,
+        0
       ],
       "peak7d": [
         1795962244,
@@ -36,18 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795937051,
-          0
-        ],
-        [
-          1795937324,
-          1
-        ],
-        [
-          1795938238,
-          0
-        ],
         [
           1795941539,
           0
@@ -811,6 +799,10 @@
         [
           1796540048,
           1
+        ],
+        [
+          1796544536,
+          0
         ]
       ]
     }
