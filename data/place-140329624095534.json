@@ -7,18 +7,18 @@
   "name": "Build a Bamboo Factory",
   "creatorName": "1ManShow Games",
   "creatorType": "Group",
-  "playing": 42,
-  "visits": 13561328,
-  "favorites": 644347,
+  "playing": 31,
+  "visits": 13561383,
+  "favorites": 644346,
   "likes": 77023,
   "dislikes": 1519,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8c954f3c7b37024ec949e3180418c7b6/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/140329624095534",
-  "fetchedAtUtc": "2026-12-06 04:29:01",
+  "fetchedAtUtc": "2026-12-06 04:53:51",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 04:29:01",
-    "updatedAtTs": 1796531341,
+    "updatedAt": "2026-12-06 04:53:51",
+    "updatedAtTs": 1796532831,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796531341,
-        42
+        1796532831,
+        31
       ],
       "peak7d": [
         1795964949,
@@ -811,6 +811,10 @@
         [
           1796531341,
           42
+        ],
+        [
+          1796532831,
+          31
         ]
       ]
     }
