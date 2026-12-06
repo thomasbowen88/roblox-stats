@@ -7,18 +7,18 @@
   "name": "[💨 ROLLING ANTI-LAG!] Corsa Legends [ALPHA]",
   "creatorName": "Cogito",
   "creatorType": "Group",
-  "playing": 1350,
-  "visits": 41842267,
-  "favorites": 762475,
-  "likes": 145844,
-  "dislikes": 4689,
+  "playing": 1276,
+  "visits": 41846485,
+  "favorites": 762524,
+  "likes": 145861,
+  "dislikes": 4692,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-20d29283c411ee5ecdda525c207172d2/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122720857080780",
-  "fetchedAtUtc": "2026-12-06 06:19:10",
+  "fetchedAtUtc": "2026-12-06 06:54:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 06:19:10",
-    "updatedAtTs": 1796537950,
+    "updatedAt": "2026-12-06 06:54:08",
+    "updatedAtTs": 1796540048,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796537950,
-        1350
+        1796540048,
+        1276
       ],
       "peak7d": [
         1795980561,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795933729,
-          1405
-        ],
         [
           1795937051,
           1250
@@ -811,6 +807,10 @@
         [
           1796537950,
           1350
+        ],
+        [
+          1796540048,
+          1276
         ]
       ]
     }
