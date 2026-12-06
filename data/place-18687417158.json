@@ -7,18 +7,18 @@
   "name": "Forsaken",
   "creatorName": "Forsaken Dev Team",
   "creatorType": "Group",
-  "playing": 58580,
-  "visits": 6017873669,
-  "favorites": 3333176,
-  "likes": 2445629,
-  "dislikes": 453788,
+  "playing": 58599,
+  "visits": 6018188974,
+  "favorites": 3333311,
+  "likes": 2445684,
+  "dislikes": 453813,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-612bff2d8e5d47bcea9e8bacbde8e45b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/18687417158",
-  "fetchedAtUtc": "2026-12-06 01:39:02",
+  "fetchedAtUtc": "2026-12-06 03:24:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 01:39:02",
-    "updatedAtTs": 1796521142,
+    "updatedAt": "2026-12-06 03:24:08",
+    "updatedAtTs": 1796527448,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,24 +26,16 @@
     },
     "summary": {
       "current": [
-        1796521142,
-        58580
+        1796527448,
+        58599
       ],
       "peak7d": [
-        1795918735,
-        74193
+        1795926239,
+        66518
       ]
     },
     "series": {
       "players": [
-        [
-          1795918735,
-          74193
-        ],
-        [
-          1795920840,
-          74123
-        ],
         [
           1795926239,
           66518
@@ -815,6 +807,10 @@
         [
           1796521142,
           58580
+        ],
+        [
+          1796527448,
+          58599
         ]
       ]
     }
