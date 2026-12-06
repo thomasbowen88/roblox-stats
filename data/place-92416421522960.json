@@ -7,18 +7,18 @@
   "name": "Slime RNG",
   "creatorName": "Stouts Studio",
   "creatorType": "Group",
-  "playing": 259,
-  "visits": 538215595,
-  "favorites": 3521665,
+  "playing": 242,
+  "visits": 538216222,
+  "favorites": 3521662,
   "likes": 814518,
   "dislikes": 20110,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-2f7978b674aeb4273e19ba6fa25bb846/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/92416421522960",
-  "fetchedAtUtc": "2026-12-06 15:09:01",
+  "fetchedAtUtc": "2026-12-06 15:39:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 15:09:01",
-    "updatedAtTs": 1796569741,
+    "updatedAt": "2026-12-06 15:39:09",
+    "updatedAtTs": 1796571549,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1796569741,
-        259
+        1796571549,
+        242
       ],
       "peak7d": [
-        1795964949,
-        282
+        1796470150,
+        281
       ]
     },
     "series": {
       "players": [
-        [
-          1795964949,
-          282
-        ],
         [
           1795974836,
           274
@@ -787,6 +783,10 @@
         [
           1796569741,
           259
+        ],
+        [
+          1796571549,
+          242
         ]
       ]
     }

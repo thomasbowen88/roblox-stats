@@ -7,18 +7,18 @@
   "name": "Stream A Cheese Pull!",
   "creatorName": "Cheesy Situation",
   "creatorType": "Group",
-  "playing": 255,
-  "visits": 40926499,
-  "favorites": 898418,
+  "playing": 243,
+  "visits": 40927231,
+  "favorites": 898425,
   "likes": 64559,
   "dislikes": 7527,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-01900924566324542efb32e91fefe08f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/124293095895786",
-  "fetchedAtUtc": "2026-12-06 15:09:01",
+  "fetchedAtUtc": "2026-12-06 15:39:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 15:09:01",
-    "updatedAtTs": 1796569741,
+    "updatedAt": "2026-12-06 15:39:09",
+    "updatedAtTs": 1796571549,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796569741,
-        255
+        1796571549,
+        243
       ],
       "peak7d": [
         1796532831,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795964949,
-          373
-        ],
         [
           1795974836,
           294
@@ -787,6 +783,10 @@
         [
           1796569741,
           255
+        ],
+        [
+          1796571549,
+          243
         ]
       ]
     }
