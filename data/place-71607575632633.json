@@ -7,18 +7,18 @@
   "name": "[UPD] Zone Defense RNG",
   "creatorName": "The Zoning Board",
   "creatorType": "Group",
-  "playing": 221,
-  "visits": 7810271,
-  "favorites": 33677,
+  "playing": 161,
+  "visits": 7811268,
+  "favorites": 33720,
   "likes": 6557,
   "dislikes": 1384,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7eee067faefe5a79d6cf9b427e4005cf/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/71607575632633",
-  "fetchedAtUtc": "2026-12-06 16:09:16",
+  "fetchedAtUtc": "2026-12-06 17:24:10",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 16:09:16",
-    "updatedAtTs": 1796573356,
+    "updatedAt": "2026-12-06 17:24:10",
+    "updatedAtTs": 1796577850,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796573356,
-        221
+        1796577850,
+        161
       ],
       "peak7d": [
         1796437731,
@@ -795,6 +795,10 @@
         [
           1796573356,
           221
+        ],
+        [
+          1796577850,
+          161
         ]
       ]
     }
