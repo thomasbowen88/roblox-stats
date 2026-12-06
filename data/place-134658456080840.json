@@ -7,18 +7,18 @@
   "name": "Zoo Escape!",
   "creatorName": "Da Zookeepers",
   "creatorType": "Group",
-  "playing": 69,
-  "visits": 6681418,
-  "favorites": 107804,
+  "playing": 79,
+  "visits": 6681537,
+  "favorites": 107807,
   "likes": 5722,
   "dislikes": 2663,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-b902760874e34696d4b1dba5e5f3f25b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/134658456080840",
-  "fetchedAtUtc": "2026-12-06 01:18:56",
+  "fetchedAtUtc": "2026-12-06 01:34:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 01:18:56",
-    "updatedAtTs": 1796519936,
+    "updatedAt": "2026-12-06 01:34:12",
+    "updatedAtTs": 1796520852,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796519936,
-        69
+        1796520852,
+        79
       ],
       "peak7d": [
         1795964949,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1795915445,
-          109
-        ],
         [
           1795918735,
           100
@@ -811,6 +807,10 @@
         [
           1796519936,
           69
+        ],
+        [
+          1796520852,
+          79
         ]
       ]
     }
