@@ -7,18 +7,18 @@
   "name": "Peroxide",
   "creatorName": "[Peroxide]",
   "creatorType": "Group",
-  "playing": 999,
-  "visits": 428674351,
-  "favorites": 876620,
+  "playing": 1037,
+  "visits": 428674801,
+  "favorites": 876621,
   "likes": 460625,
   "dislikes": 46375,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c6cb9a2737ab47ea4b802509680a2aa6/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/9096881148",
-  "fetchedAtUtc": "2026-12-06 13:19:06",
+  "fetchedAtUtc": "2026-12-06 13:29:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 13:19:06",
-    "updatedAtTs": 1796563146,
+    "updatedAt": "2026-12-06 13:29:23",
+    "updatedAtTs": 1796563763,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796563146,
-        999
+        1796563763,
+        1037
       ],
       "peak7d": [
         1795984156,
@@ -779,6 +779,10 @@
         [
           1796563146,
           999
+        ],
+        [
+          1796563763,
+          1037
         ]
       ]
     }
