@@ -7,18 +7,18 @@
   "name": "RUNAWAYS [beta]",
   "creatorName": "supercat games",
   "creatorType": "Group",
-  "playing": 6463,
-  "visits": 190673798,
-  "favorites": 790891,
-  "likes": 463726,
-  "dislikes": 18994,
+  "playing": 9961,
+  "visits": 190687074,
+  "favorites": 790930,
+  "likes": 463744,
+  "dislikes": 18996,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-85d4a8adefc81f4a4489f974ae94c778/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/118418618261207",
-  "fetchedAtUtc": "2026-12-06 17:38:52",
+  "fetchedAtUtc": "2026-12-06 17:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06 17:38:52",
-    "updatedAtTs": 1796578732,
+    "updatedAt": "2026-12-06 17:59:11",
+    "updatedAtTs": 1796579951,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1796578732,
-        6463
+        1796579951,
+        9961
       ],
       "peak7d": [
-        1795980561,
-        9199
+        1796579951,
+        9961
       ]
     },
     "series": {
       "players": [
-        [
-          1795974836,
-          7780
-        ],
         [
           1795980561,
           9199
@@ -803,6 +799,10 @@
         [
           1796578732,
           6463
+        ],
+        [
+          1796579951,
+          9961
         ]
       ]
     }
