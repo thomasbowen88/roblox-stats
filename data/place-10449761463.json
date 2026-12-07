@@ -7,18 +7,18 @@
   "name": "The Strongest Battlegrounds",
   "creatorName": "Yielding Arts",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 19775714622,
-  "favorites": 7881479,
-  "likes": 5397161,
-  "dislikes": 1049635,
+  "playing": 47184,
+  "visits": 19776128315,
+  "favorites": 7881674,
+  "likes": 5397229,
+  "dislikes": 1049661,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/10449761463",
-  "fetchedAtUtc": "2026-12-07 21:59:07",
+  "fetchedAtUtc": "2026-12-07 23:38:54",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 21:59:07",
-    "updatedAtTs": 1796680747,
+    "updatedAt": "2026-12-07 23:38:54",
+    "updatedAtTs": 1796686734,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796680747,
-        0
+        1796686734,
+        47184
       ],
       "peak7d": [
         1796480041,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796080124,
-          38259
-        ],
         [
           1796082557,
           39529
@@ -707,6 +703,10 @@
         [
           1796680747,
           0
+        ],
+        [
+          1796686734,
+          47184
         ]
       ]
     }
