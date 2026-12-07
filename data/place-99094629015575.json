@@ -7,18 +7,18 @@
   "name": "[STORY MODE] Pixel Blue Lock",
   "creatorName": "Pixel Blue Lock",
   "creatorType": "Group",
-  "playing": 2612,
-  "visits": 5008674,
-  "favorites": 25012,
-  "likes": 8249,
+  "playing": 2252,
+  "visits": 5022704,
+  "favorites": 25036,
+  "likes": 8271,
   "dislikes": 618,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ad4feb31befe3ef0e3a763ecbf080ac4/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/99094629015575",
-  "fetchedAtUtc": "2026-12-07 00:14:03",
+  "fetchedAtUtc": "2026-12-07 01:29:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 00:14:03",
-    "updatedAtTs": 1796602443,
+    "updatedAt": "2026-12-07 01:29:15",
+    "updatedAtTs": 1796606955,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,28 +26,16 @@
     },
     "summary": {
       "current": [
-        1796602443,
-        2612
+        1796606955,
+        2252
       ],
       "peak7d": [
-        1795997660,
-        3673
+        1796002726,
+        3001
       ]
     },
     "series": {
       "players": [
-        [
-          1795997660,
-          3673
-        ],
-        [
-          1795999149,
-          3405
-        ],
-        [
-          1795999427,
-          3348
-        ],
         [
           1796002726,
           3001
@@ -787,6 +775,10 @@
         [
           1796602443,
           2612
+        ],
+        [
+          1796606955,
+          2252
         ]
       ]
     }
