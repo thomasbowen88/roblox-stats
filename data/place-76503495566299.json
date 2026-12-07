@@ -7,18 +7,18 @@
   "name": "Steal a Chicken",
   "creatorName": "Kibrix Runner",
   "creatorType": "Group",
-  "playing": 35,
-  "visits": 22495516,
+  "playing": 29,
+  "visits": 22495647,
   "favorites": 33670,
   "likes": 32585,
   "dislikes": 1302,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-2a4513a5e805b2a91a2e6ee838dc70ba/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/76503495566299",
-  "fetchedAtUtc": "2026-12-07 15:19:07",
+  "fetchedAtUtc": "2026-12-07 16:14:07",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 15:19:07",
-    "updatedAtTs": 1796656747,
+    "updatedAt": "2026-12-07 16:14:07",
+    "updatedAtTs": 1796660047,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796656747,
-        35
+        1796660047,
+        29
       ],
       "peak7d": [
         1796471951,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796054050,
-          30
-        ],
-        [
-          1796054953,
-          35
-        ],
         [
           1796055855,
           40
@@ -727,6 +719,10 @@
         [
           1796656747,
           35
+        ],
+        [
+          1796660047,
+          29
         ]
       ]
     }
