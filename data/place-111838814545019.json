@@ -7,18 +7,18 @@
   "name": "[REVAMP] Morioh High",
   "creatorName": "Not A Stand Game",
   "creatorType": "Group",
-  "playing": 27,
-  "visits": 4206873,
-  "favorites": 41743,
+  "playing": 35,
+  "visits": 4206921,
+  "favorites": 41744,
   "likes": 56105,
   "dislikes": 2543,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c2bcc8070ca1e123cda3775903666d25/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/111838814545019",
-  "fetchedAtUtc": "2026-12-07 10:19:19",
+  "fetchedAtUtc": "2026-12-07 10:29:21",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 10:19:19",
-    "updatedAtTs": 1796638759,
+    "updatedAt": "2026-12-07 10:29:21",
+    "updatedAtTs": 1796639361,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796638759,
-        27
+        1796639361,
+        35
       ],
       "peak7d": [
         1796055855,
@@ -711,6 +711,10 @@
         [
           1796638759,
           27
+        ],
+        [
+          1796639361,
+          35
         ]
       ]
     }

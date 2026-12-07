@@ -7,18 +7,18 @@
   "name": "Ronopoly",
   "creatorName": "Late Shift Games",
   "creatorType": "Group",
-  "playing": 1000,
-  "visits": 85420915,
-  "favorites": 292402,
+  "playing": 981,
+  "visits": 85421561,
+  "favorites": 292403,
   "likes": 68064,
   "dislikes": 27857,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7bbefa40855a04939a8934f07d405542/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/6875747014",
-  "fetchedAtUtc": "2026-12-07 10:19:19",
+  "fetchedAtUtc": "2026-12-07 10:29:21",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 10:19:19",
-    "updatedAtTs": 1796638759,
+    "updatedAt": "2026-12-07 10:29:21",
+    "updatedAtTs": 1796639361,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796638759,
-        1000
+        1796639361,
+        981
       ],
       "peak7d": [
         1796572143,
@@ -711,6 +711,10 @@
         [
           1796638759,
           1000
+        ],
+        [
+          1796639361,
+          981
         ]
       ]
     }
