@@ -7,18 +7,18 @@
   "name": "+1 Stone Skipping",
   "creatorName": "Meow Labs",
   "creatorType": "Group",
-  "playing": 749,
-  "visits": 80512613,
-  "favorites": 2414935,
+  "playing": 751,
+  "visits": 80512843,
+  "favorites": 2414945,
   "likes": 103217,
   "dislikes": 3577,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-3d4a1afac5402d119f79808f92ae5801/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/111543903102439",
-  "fetchedAtUtc": "2026-12-07 11:09:12",
+  "fetchedAtUtc": "2026-12-07 11:14:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 11:09:12",
-    "updatedAtTs": 1796641752,
+    "updatedAt": "2026-12-07 11:14:09",
+    "updatedAtTs": 1796642049,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796641752,
-        749
+        1796642049,
+        751
       ],
       "peak7d": [
         1796494139,
@@ -719,6 +719,10 @@
         [
           1796641752,
           749
+        ],
+        [
+          1796642049,
+          751
         ]
       ]
     }
