@@ -7,18 +7,18 @@
   "name": "Evomon[🎃S4 StarUp]",
   "creatorName": "Evomon Devs",
   "creatorType": "Group",
-  "playing": 1366,
-  "visits": 163964240,
+  "playing": 1234,
+  "visits": 163968344,
   "favorites": 385907,
-  "likes": 315911,
-  "dislikes": 9317,
+  "likes": 315914,
+  "dislikes": 9318,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-46b8d81af149a2c19c8d698127f81b58/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/134381727982611",
-  "fetchedAtUtc": "2026-12-07 17:54:12",
+  "fetchedAtUtc": "2026-12-07 19:15:32",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 17:54:12",
-    "updatedAtTs": 1796666052,
+    "updatedAt": "2026-12-07 19:15:32",
+    "updatedAtTs": 1796670932,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796666052,
-        1366
+        1796670932,
+        1234
       ],
       "peak7d": [
         1796477048,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796062458,
-          1589
-        ],
-        [
-          1796064551,
-          1568
-        ],
         [
           1796066346,
           1488
@@ -723,6 +715,10 @@
         [
           1796666052,
           1366
+        ],
+        [
+          1796670932,
+          1234
         ]
       ]
     }
