@@ -7,18 +7,18 @@
   "name": "[STATS] CRAZY 8 Ball",
   "creatorName": "Lucky 8",
   "creatorType": "Group",
-  "playing": 6146,
-  "visits": 43363580,
-  "favorites": 849989,
-  "likes": 194189,
-  "dislikes": 3670,
+  "playing": 5917,
+  "visits": 43387191,
+  "favorites": 850317,
+  "likes": 194261,
+  "dislikes": 3671,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7031414c7bb4bc53119bda8c68c0f4c5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/107430170196919",
-  "fetchedAtUtc": "2026-12-07 17:19:18",
+  "fetchedAtUtc": "2026-12-07 17:54:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 17:19:18",
-    "updatedAtTs": 1796663958,
+    "updatedAt": "2026-12-07 17:54:12",
+    "updatedAtTs": 1796666052,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796663958,
-        6146
+        1796666052,
+        5917
       ],
       "peak7d": [
         1796527448,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796061247,
-          5385
-        ],
         [
           1796062458,
           5266
@@ -723,6 +719,10 @@
         [
           1796663958,
           6146
+        ],
+        [
+          1796666052,
+          5917
         ]
       ]
     }
