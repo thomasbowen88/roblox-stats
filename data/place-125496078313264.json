@@ -7,18 +7,18 @@
   "name": "2 PLAYER Evolution Tycoon 🛸",
   "creatorName": "Blackbox Tycoons",
   "creatorType": "Group",
-  "playing": 563,
-  "visits": 39093127,
+  "playing": 544,
+  "visits": 39093496,
   "favorites": 120035,
   "likes": 51937,
   "dislikes": 4263,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-511a4effe147d5ddb1b7e2f796612fbb/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/125496078313264",
-  "fetchedAtUtc": "2026-12-07 10:29:21",
+  "fetchedAtUtc": "2026-12-07 10:39:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 10:29:21",
-    "updatedAtTs": 1796639361,
+    "updatedAt": "2026-12-07 10:39:09",
+    "updatedAtTs": 1796639949,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796639361,
-        563
+        1796639949,
+        544
       ],
       "peak7d": [
         1796577850,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796035146,
-          644
-        ],
         [
           1796036049,
           645
@@ -715,6 +711,10 @@
         [
           1796639361,
           563
+        ],
+        [
+          1796639949,
+          544
         ]
       ]
     }

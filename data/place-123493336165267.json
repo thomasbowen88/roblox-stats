@@ -8,17 +8,17 @@
   "creatorName": "smash tape club",
   "creatorType": "Group",
   "playing": 150,
-  "visits": 38457056,
+  "visits": 38457229,
   "favorites": 123021,
   "likes": 69699,
   "dislikes": 3556,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-6bec7baef3a601e868b1562d848770ec/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/123493336165267",
-  "fetchedAtUtc": "2026-12-07 10:29:21",
+  "fetchedAtUtc": "2026-12-07 10:39:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07 10:29:21",
-    "updatedAtTs": 1796639361,
+    "updatedAt": "2026-12-07 10:39:09",
+    "updatedAtTs": 1796639949,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1796639361,
+        1796639949,
         150
       ],
       "peak7d": [
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796035146,
-          75
-        ],
         [
           1796036049,
           82
@@ -714,6 +710,10 @@
         ],
         [
           1796639361,
+          150
+        ],
+        [
+          1796639949,
           150
         ]
       ]
