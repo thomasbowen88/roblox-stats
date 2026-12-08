@@ -7,18 +7,18 @@
   "name": "Re:Aura",
   "creatorName": "c1z studio",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 6820527,
+  "playing": 1,
+  "visits": 6820531,
   "favorites": 29811,
   "likes": 19201,
   "dislikes": 3189,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e8c8c6309b065cd4607c282724641362/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/96576822368326",
-  "fetchedAtUtc": "2026-12-08 12:39:01",
+  "fetchedAtUtc": "2026-12-08 12:59:02",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 12:39:01",
-    "updatedAtTs": 1796733541,
+    "updatedAt": "2026-12-08 12:59:02",
+    "updatedAtTs": 1796734742,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796733541,
-        0
+        1796734742,
+        1
       ],
       "peak7d": [
         1796510346,
@@ -707,6 +707,10 @@
         [
           1796733541,
           0
+        ],
+        [
+          1796734742,
+          1
         ]
       ]
     }
