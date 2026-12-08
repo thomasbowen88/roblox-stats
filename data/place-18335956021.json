@@ -7,18 +7,18 @@
   "name": "Grand Blue",
   "creatorName": "Eternal Pose",
   "creatorType": "Group",
-  "playing": 255,
-  "visits": 11912269,
-  "favorites": 804676,
-  "likes": 279233,
+  "playing": 238,
+  "visits": 11912543,
+  "favorites": 804696,
+  "likes": 279234,
   "dislikes": 4946,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-df6b34577ca4bf6bd83a442e2c7e3930/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/18335956021",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796703555,
-        255
+        1796705639,
+        238
       ],
       "peak7d": [
         1796172848,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          344
-        ],
         [
           1796103534,
           337
@@ -699,6 +695,10 @@
         [
           1796703555,
           255
+        ],
+        [
+          1796705639,
+          238
         ]
       ]
     }

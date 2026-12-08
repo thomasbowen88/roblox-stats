@@ -7,18 +7,18 @@
   "name": "[2v2 MODE] Start Your Soccer Career!",
   "creatorName": "Start Soccer!",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 4747518,
-  "favorites": 41831,
+  "playing": 1,
+  "visits": 4747527,
+  "favorites": 41830,
   "likes": 29587,
   "dislikes": 1328,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-98ae609dd3add78efc4e83f0ed516f62/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/123618551531903",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796703555,
-        0
+        1796705639,
+        1
       ],
       "peak7d": [
         1796323454,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          3
-        ],
         [
           1796103534,
           6
@@ -699,6 +695,10 @@
         [
           1796703555,
           0
+        ],
+        [
+          1796705639,
+          1
         ]
       ]
     }

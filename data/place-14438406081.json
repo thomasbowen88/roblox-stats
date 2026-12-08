@@ -7,18 +7,18 @@
   "name": "Wanted",
   "creatorName": "DevvGames",
   "creatorType": "Group",
-  "playing": 3887,
-  "visits": 165798226,
-  "favorites": 676727,
-  "likes": 451706,
-  "dislikes": 15502,
+  "playing": 3851,
+  "visits": 165807496,
+  "favorites": 676751,
+  "likes": 451723,
+  "dislikes": 15506,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-9b60e2336f16930edb4e5c96b8868de0/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/14438406081",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796703555,
-        3887
+        1796705639,
+        3851
       ],
       "peak7d": [
         1796486948,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          3965
-        ],
         [
           1796103534,
           4006
@@ -699,6 +695,10 @@
         [
           1796703555,
           3887
+        ],
+        [
+          1796705639,
+          3851
         ]
       ]
     }

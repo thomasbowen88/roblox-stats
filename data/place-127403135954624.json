@@ -9,16 +9,16 @@
   "creatorType": "Group",
   "playing": 0,
   "visits": 78669385,
-  "favorites": 132186,
+  "favorites": 132192,
   "likes": 83865,
   "dislikes": 6771,
   "thumbnailUrl": "https://t5.rbxcdn.com/180DAY-26de3a6f3be928df6691f27dc32575c9",
   "robloxUrl": "https://www.roblox.com/games/127403135954624",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1796703555,
+        1796705639,
         0
       ],
       "peak7d": [
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          5774
-        ],
         [
           1796103534,
           4644
@@ -698,6 +694,10 @@
         ],
         [
           1796703555,
+          0
+        ],
+        [
+          1796705639,
           0
         ]
       ]

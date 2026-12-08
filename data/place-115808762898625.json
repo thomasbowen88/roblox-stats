@@ -7,18 +7,18 @@
   "name": "[⚡ UPD 11.0] Anime Battle RNG",
   "creatorName": "Workers Affiliates VVIP",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 5263010,
-  "favorites": 12136,
+  "playing": 3,
+  "visits": 5263014,
+  "favorites": 12137,
   "likes": 22334,
-  "dislikes": 586,
+  "dislikes": 587,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-dd173ef9181c0a599f8b3e87e6833fff/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/115808762898625",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1796703555,
-        0
+        1796705639,
+        3
       ],
       "peak7d": [
-        1796138653,
-        2
+        1796705639,
+        3
       ]
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          0
-        ],
         [
           1796103534,
           0
@@ -699,6 +695,10 @@
         [
           1796703555,
           0
+        ],
+        [
+          1796705639,
+          3
         ]
       ]
     }

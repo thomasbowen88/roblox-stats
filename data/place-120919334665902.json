@@ -7,18 +7,18 @@
   "name": "Caramel",
   "creatorName": "Play Caramel",
   "creatorType": "Group",
-  "playing": 1345,
-  "visits": 2610962,
-  "favorites": 217951,
-  "likes": 21735,
+  "playing": 1249,
+  "visits": 2613670,
+  "favorites": 218321,
+  "likes": 21760,
   "dislikes": 1106,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c53829c39df469dbd4d0c0d5b21967a6/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/120919334665902",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796703555,
-        1345
+        1796705639,
+        1249
       ],
       "peak7d": [
         1796702056,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          497
-        ],
         [
           1796103534,
           428
@@ -699,6 +695,10 @@
         [
           1796703555,
           1345
+        ],
+        [
+          1796705639,
+          1249
         ]
       ]
     }

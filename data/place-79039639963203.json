@@ -8,17 +8,17 @@
   "creatorName": "SimpleSim",
   "creatorType": "Group",
   "playing": 95,
-  "visits": 22125726,
-  "favorites": 522779,
+  "visits": 22126031,
+  "favorites": 522795,
   "likes": 10784,
   "dislikes": 1319,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-803b5ccaae11507af5a5e607a4786cdc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/79039639963203",
-  "fetchedAtUtc": "2026-12-08 04:19:15",
+  "fetchedAtUtc": "2026-12-08 04:53:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 04:19:15",
-    "updatedAtTs": 1796703555,
+    "updatedAt": "2026-12-08 04:53:59",
+    "updatedAtTs": 1796705639,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1796703555,
+        1796705639,
         95
       ],
       "peak7d": [
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796099941,
-          164
-        ],
         [
           1796103534,
           159
@@ -698,6 +694,10 @@
         ],
         [
           1796703555,
+          95
+        ],
+        [
+          1796705639,
           95
         ]
       ]
