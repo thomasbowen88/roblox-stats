@@ -7,18 +7,18 @@
   "name": "Ghost Driver",
   "creatorName": "Tilted Vehicles",
   "creatorType": "Group",
-  "playing": 6129,
-  "visits": 148927092,
-  "favorites": 1083536,
-  "likes": 593986,
-  "dislikes": 17158,
+  "playing": 5853,
+  "visits": 148936302,
+  "favorites": 1083566,
+  "likes": 593995,
+  "dislikes": 17161,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-296ca3e3b0f09a79349caf8b092c5ce1/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/137228775845999",
-  "fetchedAtUtc": "2026-12-08 03:34:16",
+  "fetchedAtUtc": "2026-12-08 03:54:16",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 03:34:16",
-    "updatedAtTs": 1796700856,
+    "updatedAt": "2026-12-08 03:54:16",
+    "updatedAtTs": 1796702056,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796700856,
-        6129
+        1796702056,
+        5853
       ],
       "peak7d": [
         1796578732,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796096959,
-          4311
-        ],
         [
           1796099941,
           4118
@@ -695,6 +691,10 @@
         [
           1796700856,
           6129
+        ],
+        [
+          1796702056,
+          5853
         ]
       ]
     }

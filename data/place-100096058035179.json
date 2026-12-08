@@ -7,18 +7,18 @@
   "name": "[UPDATE] KEN",
   "creatorName": "MS: KEN",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 1654551,
+  "playing": 1,
+  "visits": 1654552,
   "favorites": 7931,
   "likes": 8972,
   "dislikes": 575,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7e26d924ba83da21ed4e440b7fc51946/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/100096058035179",
-  "fetchedAtUtc": "2026-12-08 03:34:16",
+  "fetchedAtUtc": "2026-12-08 03:54:16",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 03:34:16",
-    "updatedAtTs": 1796700856,
+    "updatedAt": "2026-12-08 03:54:16",
+    "updatedAtTs": 1796702056,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796700856,
-        0
+        1796702056,
+        1
       ],
       "peak7d": [
         1796127560,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796096959,
-          3
-        ],
         [
           1796099941,
           2
@@ -695,6 +691,10 @@
         [
           1796700856,
           0
+        ],
+        [
+          1796702056,
+          1
         ]
       ]
     }
