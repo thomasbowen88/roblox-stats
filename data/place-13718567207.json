@@ -7,18 +7,18 @@
   "name": "Wonderland",
   "creatorName": "ScaryPlay",
   "creatorType": "Group",
-  "playing": 42,
-  "visits": 38997242,
-  "favorites": 396664,
+  "playing": 39,
+  "visits": 38997258,
+  "favorites": 396663,
   "likes": 205842,
   "dislikes": 29160,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-eae5301fd6a542b6f0c3d717af776b7d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/13718567207",
-  "fetchedAtUtc": "2026-12-08 13:08:57",
+  "fetchedAtUtc": "2026-12-08 13:14:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 13:08:57",
-    "updatedAtTs": 1796735337,
+    "updatedAt": "2026-12-08 13:14:13",
+    "updatedAtTs": 1796735653,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796735337,
-        42
+        1796735653,
+        39
       ],
       "peak7d": [
         1796498939,
@@ -715,6 +715,10 @@
         [
           1796735337,
           42
+        ],
+        [
+          1796735653,
+          39
         ]
       ]
     }

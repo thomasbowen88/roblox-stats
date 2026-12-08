@@ -7,18 +7,18 @@
   "name": "[🎄] Beatball",
   "creatorName": "Lucentum Games",
   "creatorType": "Group",
-  "playing": 620,
-  "visits": 125801068,
-  "favorites": 385889,
+  "playing": 643,
+  "visits": 125801355,
+  "favorites": 385890,
   "likes": 31099,
   "dislikes": 10697,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c3b7b8017167117f75a60b991c375a3b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/105452889569708",
-  "fetchedAtUtc": "2026-12-08 13:08:57",
+  "fetchedAtUtc": "2026-12-08 13:14:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 13:08:57",
-    "updatedAtTs": 1796735337,
+    "updatedAt": "2026-12-08 13:14:13",
+    "updatedAtTs": 1796735653,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796735337,
-        620
+        1796735653,
+        643
       ],
       "peak7d": [
         1796505536,
@@ -715,6 +715,10 @@
         [
           1796735337,
           620
+        ],
+        [
+          1796735653,
+          643
         ]
       ]
     }
