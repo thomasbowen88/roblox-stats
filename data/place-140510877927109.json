@@ -7,18 +7,18 @@
   "name": "Pixel Basketball",
   "creatorName": "Pixel:Games",
   "creatorType": "Group",
-  "playing": 42,
-  "visits": 4326424,
-  "favorites": 33512,
+  "playing": 50,
+  "visits": 4327817,
+  "favorites": 33509,
   "likes": 35609,
   "dislikes": 1373,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-dcb5e803e785d2c6008a97b65fdad7cb/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/140510877927109",
-  "fetchedAtUtc": "2026-12-08 15:59:15",
+  "fetchedAtUtc": "2026-12-08 20:39:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08 15:59:15",
-    "updatedAtTs": 1796745555,
+    "updatedAt": "2026-12-08 20:39:09",
+    "updatedAtTs": 1796762349,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796745555,
-        42
+        1796762349,
+        50
       ],
       "peak7d": [
         1796265848,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796147055,
-          99
-        ],
-        [
-          1796150349,
-          80
-        ],
         [
           1796157551,
           100
@@ -727,6 +719,10 @@
         [
           1796745555,
           42
+        ],
+        [
+          1796762349,
+          50
         ]
       ]
     }
