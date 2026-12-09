@@ -7,18 +7,18 @@
   "name": "Battle Piece",
   "creatorName": "Studio Multiverse",
   "creatorType": "Group",
-  "playing": 0,
+  "playing": 1,
   "visits": 1434740,
   "favorites": 14143,
   "likes": 45024,
   "dislikes": 958,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-740f3144fb93a43f0db024c0572c5236/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/98662768290911",
-  "fetchedAtUtc": "2026-12-09 18:19:19",
+  "fetchedAtUtc": "2026-12-09 18:29:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09 18:19:19",
-    "updatedAtTs": 1796840359,
+    "updatedAt": "2026-12-09 18:29:15",
+    "updatedAtTs": 1796840955,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796840359,
-        0
+        1796840955,
+        1
       ],
       "peak7d": [
         1796566447,
@@ -695,6 +695,10 @@
         [
           1796840359,
           0
+        ],
+        [
+          1796840955,
+          1
         ]
       ]
     }

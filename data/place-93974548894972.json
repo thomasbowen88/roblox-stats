@@ -7,18 +7,18 @@
   "name": "Voxel Heroes",
   "creatorName": "Visually Synced",
   "creatorType": "Group",
-  "playing": 565,
-  "visits": 6557429,
+  "playing": 530,
+  "visits": 6557861,
   "favorites": 35638,
   "likes": 17371,
-  "dislikes": 951,
+  "dislikes": 952,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8db0b097939237ec83b0fd171ffd6a16/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/93974548894972",
-  "fetchedAtUtc": "2026-12-09 18:19:19",
+  "fetchedAtUtc": "2026-12-09 18:29:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09 18:19:19",
-    "updatedAtTs": 1796840359,
+    "updatedAt": "2026-12-09 18:29:15",
+    "updatedAtTs": 1796840955,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796840359,
-        565
+        1796840955,
+        530
       ],
       "peak7d": [
         1796571549,
@@ -695,6 +695,10 @@
         [
           1796840359,
           565
+        ],
+        [
+          1796840955,
+          530
         ]
       ]
     }

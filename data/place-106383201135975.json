@@ -7,18 +7,18 @@
   "name": "Jump To Steal An Egg",
   "creatorName": "Together for Animals",
   "creatorType": "Group",
-  "playing": 201,
-  "visits": 34001926,
-  "favorites": 749000,
+  "playing": 176,
+  "visits": 34002086,
+  "favorites": 749001,
   "likes": 25401,
   "dislikes": 2171,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e0892e5f07941da5a04b4283a0ed0ddf/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/106383201135975",
-  "fetchedAtUtc": "2026-12-09 18:19:19",
+  "fetchedAtUtc": "2026-12-09 18:29:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09 18:19:19",
-    "updatedAtTs": 1796840359,
+    "updatedAt": "2026-12-09 18:29:15",
+    "updatedAtTs": 1796840955,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796840359,
-        201
+        1796840955,
+        176
       ],
       "peak7d": [
         1796571549,
@@ -695,6 +695,10 @@
         [
           1796840359,
           201
+        ],
+        [
+          1796840955,
+          176
         ]
       ]
     }
