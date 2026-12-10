@@ -7,18 +7,18 @@
   "name": "FIFA Super Soccer",
   "creatorName": "Play! Football",
   "creatorType": "Group",
-  "playing": 2376,
-  "visits": 1645397191,
-  "favorites": 1159686,
-  "likes": 475474,
-  "dislikes": 110609,
+  "playing": 2404,
+  "visits": 1645417823,
+  "favorites": 1159283,
+  "likes": 475480,
+  "dislikes": 110610,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-5135eb28825f2e85235fd439ffd54ec0/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/12177325772",
-  "fetchedAtUtc": "2026-12-10 05:19:06",
+  "fetchedAtUtc": "2026-12-10 06:54:03",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 05:19:06",
-    "updatedAtTs": 1796879946,
+    "updatedAt": "2026-12-10 06:54:03",
+    "updatedAtTs": 1796885643,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796879946,
-        2376
+        1796885643,
+        2404
       ],
       "peak7d": [
         1796321953,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796275431,
-          4596
-        ],
         [
           1796282936,
           4644
@@ -703,6 +699,10 @@
         [
           1796879946,
           2376
+        ],
+        [
+          1796885643,
+          2404
         ]
       ]
     }
