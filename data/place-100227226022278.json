@@ -7,18 +7,18 @@
   "name": "Survive The Swarm",
   "creatorName": "FAKT",
   "creatorType": "Group",
-  "playing": 123,
-  "visits": 21953322,
-  "favorites": 196069,
+  "playing": 118,
+  "visits": 21953440,
+  "favorites": 196067,
   "likes": 43019,
   "dislikes": 1572,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-456f1d1bcf30330940c6a7e64d92d1ea/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/100227226022278",
-  "fetchedAtUtc": "2026-12-10 20:19:21",
+  "fetchedAtUtc": "2026-12-10 20:29:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 20:19:21",
-    "updatedAtTs": 1796933961,
+    "updatedAt": "2026-12-10 20:29:12",
+    "updatedAtTs": 1796934552,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796933961,
-        123
+        1796934552,
+        118
       ],
       "peak7d": [
         1796514853,
@@ -707,6 +707,10 @@
         [
           1796933961,
           123
+        ],
+        [
+          1796934552,
+          118
         ]
       ]
     }
