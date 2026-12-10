@@ -7,18 +7,18 @@
   "name": "[🎄Event]  Last Stop",
   "creatorName": "The Hidden Route",
   "creatorType": "Group",
-  "playing": 1284,
-  "visits": 54608339,
-  "favorites": 486851,
-  "likes": 231616,
-  "dislikes": 7255,
+  "playing": 1190,
+  "visits": 54617120,
+  "favorites": 486923,
+  "likes": 231639,
+  "dislikes": 7258,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-336c1eec7339c331b4ff1efa0286b88d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/85967844112283",
-  "fetchedAtUtc": "2026-12-10 21:09:17",
+  "fetchedAtUtc": "2026-12-10 22:39:14",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 21:09:17",
-    "updatedAtTs": 1796936957,
+    "updatedAt": "2026-12-10 22:39:14",
+    "updatedAtTs": 1796942354,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796936957,
-        1284
+        1796942354,
+        1190
       ],
       "peak7d": [
         1796486050,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796334549,
-          1220
-        ],
         [
           1796349582,
           1431
@@ -715,6 +711,10 @@
         [
           1796936957,
           1284
+        ],
+        [
+          1796942354,
+          1190
         ]
       ]
     }
