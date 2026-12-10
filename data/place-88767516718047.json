@@ -7,18 +7,18 @@
   "name": "Escooter Life",
   "creatorName": "Escooter Life",
   "creatorType": "Group",
-  "playing": 42,
-  "visits": 11425713,
+  "playing": 54,
+  "visits": 11425828,
   "favorites": 18335,
   "likes": 4821,
   "dislikes": 686,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-42d4cfb4372fa222f12ff7a8a94192ae/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/88767516718047",
-  "fetchedAtUtc": "2026-12-10 11:29:10",
+  "fetchedAtUtc": "2026-12-10 11:44:14",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 11:29:10",
-    "updatedAtTs": 1796902150,
+    "updatedAt": "2026-12-10 11:44:14",
+    "updatedAtTs": 1796903054,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796902150,
-        42
+        1796903054,
+        54
       ],
       "peak7d": [
         1796408955,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796297947,
-          76
-        ],
         [
           1796298555,
           75
@@ -711,6 +707,10 @@
         [
           1796902150,
           42
+        ],
+        [
+          1796903054,
+          54
         ]
       ]
     }
