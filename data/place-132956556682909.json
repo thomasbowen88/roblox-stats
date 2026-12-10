@@ -7,18 +7,18 @@
   "name": "First Person Boxing",
   "creatorName": "Can You Box?",
   "creatorType": "Group",
-  "playing": 18,
-  "visits": 9230483,
+  "playing": 13,
+  "visits": 9230503,
   "favorites": 45191,
   "likes": 51505,
   "dislikes": 5629,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-6106fd0b3784603167108fe11037c6ff/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/132956556682909",
-  "fetchedAtUtc": "2026-12-10 11:44:14",
+  "fetchedAtUtc": "2026-12-10 11:54:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 11:44:14",
-    "updatedAtTs": 1796903054,
+    "updatedAt": "2026-12-10 11:54:13",
+    "updatedAtTs": 1796903653,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796903054,
-        18
+        1796903653,
+        13
       ],
       "peak7d": [
         1796505536,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796298555,
-          26
-        ],
         [
           1796301857,
           27
@@ -711,6 +707,10 @@
         [
           1796903054,
           18
+        ],
+        [
+          1796903653,
+          13
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "[💵] Printer Incremental",
   "creatorName": "Entertainment In Progress",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 902523,
+  "playing": 0,
+  "visits": 902524,
   "favorites": 6747,
   "likes": 3462,
   "dislikes": 789,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f0a7f6ef51938fea8332892d48f5951c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/121374996485422",
-  "fetchedAtUtc": "2026-12-10 11:44:14",
+  "fetchedAtUtc": "2026-12-10 11:54:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 11:44:14",
-    "updatedAtTs": 1796903054,
+    "updatedAt": "2026-12-10 11:54:13",
+    "updatedAtTs": 1796903653,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796903054,
-        1
+        1796903653,
+        0
       ],
       "peak7d": [
         1796435929,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796298555,
-          1
-        ],
         [
           1796301857,
           1
@@ -711,6 +707,10 @@
         [
           1796903054,
           1
+        ],
+        [
+          1796903653,
+          0
         ]
       ]
     }
