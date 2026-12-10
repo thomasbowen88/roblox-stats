@@ -7,18 +7,18 @@
   "name": "Case World",
   "creatorName": "Volatile Industries",
   "creatorType": "Group",
-  "playing": 6,
-  "visits": 2937159,
+  "playing": 4,
+  "visits": 2937301,
   "favorites": 3145,
   "likes": 3619,
   "dislikes": 677,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-4901962e0af70c60ec5e4a1aeeb90797/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/87634018924518",
-  "fetchedAtUtc": "2026-12-10 11:54:13",
+  "fetchedAtUtc": "2026-12-10 13:39:28",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10 11:54:13",
-    "updatedAtTs": 1796903653,
+    "updatedAt": "2026-12-10 13:39:28",
+    "updatedAtTs": 1796909968,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796903653,
-        6
+        1796909968,
+        4
       ],
       "peak7d": [
         1796505536,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796301857,
-          16
-        ],
-        [
-          1796302762,
-          19
-        ],
         [
           1796312645,
           27
@@ -711,6 +703,10 @@
         [
           1796903653,
           6
+        ],
+        [
+          1796909968,
+          4
         ]
       ]
     }
