@@ -7,18 +7,18 @@
   "name": "[OPE V2] Fruit Battlegrounds",
   "creatorName": "P O P O",
   "creatorType": "Group",
-  "playing": 3458,
-  "visits": 1084953597,
-  "favorites": 1018113,
-  "likes": 1145078,
-  "dislikes": 130760,
+  "playing": 3137,
+  "visits": 1084976871,
+  "favorites": 1018128,
+  "likes": 1145096,
+  "dislikes": 130761,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-5b331270d0a5c1096a3acc6cf62b0414/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/9224601490",
-  "fetchedAtUtc": "2026-12-11 03:14:04",
+  "fetchedAtUtc": "2026-12-11 05:38:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11 03:14:04",
-    "updatedAtTs": 1796958844,
+    "updatedAt": "2026-12-11 05:38:59",
+    "updatedAtTs": 1796967539,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796958844,
-        3458
+        1796967539,
+        3137
       ],
       "peak7d": [
         1796579951,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796359751,
-          3462
-        ],
-        [
-          1796362159,
-          3325
-        ],
         [
           1796368155,
           3048
@@ -731,6 +723,10 @@
         [
           1796958844,
           3458
+        ],
+        [
+          1796967539,
+          3137
         ]
       ]
     }

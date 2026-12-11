@@ -7,18 +7,18 @@
   "name": "Backseat Rally",
   "creatorName": "No crash plez",
   "creatorType": "Group",
-  "playing": 1769,
-  "visits": 94893099,
-  "favorites": 311826,
-  "likes": 69318,
-  "dislikes": 7033,
+  "playing": 1625,
+  "visits": 94920854,
+  "favorites": 311899,
+  "likes": 69334,
+  "dislikes": 7036,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-769e8d2e245d78ec64afa858db8ac9b7/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/94278659624110",
-  "fetchedAtUtc": "2026-12-11 03:14:04",
+  "fetchedAtUtc": "2026-12-11 05:38:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11 03:14:04",
-    "updatedAtTs": 1796958844,
+    "updatedAt": "2026-12-11 05:38:59",
+    "updatedAtTs": 1796967539,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1796958844,
-        1769
+        1796967539,
+        1625
       ],
       "peak7d": [
         1796480041,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796359751,
-          1549
-        ],
-        [
-          1796362159,
-          1642
-        ],
         [
           1796368155,
           1672
@@ -731,6 +723,10 @@
         [
           1796958844,
           1769
+        ],
+        [
+          1796967539,
+          1625
         ]
       ]
     }
