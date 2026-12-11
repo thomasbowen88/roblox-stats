@@ -7,18 +7,18 @@
   "name": "The Portal [MMORPG]",
   "creatorName": "The Box of Trolls Studio",
   "creatorType": "Group",
-  "playing": 999,
-  "visits": 3076711,
-  "favorites": 105603,
-  "likes": 15447,
-  "dislikes": 2391,
+  "playing": 1031,
+  "visits": 3077462,
+  "favorites": 105630,
+  "likes": 15449,
+  "dislikes": 2393,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e8e1675b275fb7393172bcc425130db5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122003435349029",
-  "fetchedAtUtc": "2026-12-11 09:54:05",
+  "fetchedAtUtc": "2026-12-11 10:09:03",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11 09:54:05",
-    "updatedAtTs": 1796982845,
+    "updatedAt": "2026-12-11 10:09:03",
+    "updatedAtTs": 1796983743,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1796982845,
-        999
+        1796983743,
+        1031
       ],
       "peak7d": [
-        1796955856,
-        1029
+        1796983743,
+        1031
       ]
     },
     "series": {
@@ -719,6 +719,10 @@
         [
           1796982845,
           999
+        ],
+        [
+          1796983743,
+          1031
         ]
       ]
     }
