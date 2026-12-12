@@ -4,21 +4,21 @@
   "placeId": "84556640895285",
   "rootPlaceId": "84556640895285",
   "universeId": "10057403337",
-  "name": "[6H] Deagle Arena",
+  "name": "[3H] Deagle Arena",
   "creatorName": "Deagle Arena",
   "creatorType": "Group",
-  "playing": 10679,
-  "visits": 367557424,
-  "favorites": 11389092,
-  "likes": 126809,
-  "dislikes": 17989,
-  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0b12065cd4345c130e756fa9485a15cb/512/512/Image/Png/noFilter",
+  "playing": 11465,
+  "visits": 367662666,
+  "favorites": 11390969,
+  "likes": 126839,
+  "dislikes": 17993,
+  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8f0d9c2e7ce4647090c2259909dfd8fa/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/84556640895285",
-  "fetchedAtUtc": "2026-12-12 10:59:26",
+  "fetchedAtUtc": "2026-12-12 12:14:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 10:59:26",
-    "updatedAtTs": 1797073166,
+    "updatedAt": "2026-12-12 12:14:12",
+    "updatedAtTs": 1797077652,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797073166,
-        10679
+        1797077652,
+        11465
       ],
       "peak7d": [
         1796567338,
@@ -36,18 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796470150,
-          10625
-        ],
-        [
-          1796471051,
-          10948
-        ],
-        [
-          1796471951,
-          10977
-        ],
         [
           1796477048,
           11765
@@ -715,6 +703,10 @@
         [
           1797073166,
           10679
+        ],
+        [
+          1797077652,
+          11465
         ]
       ]
     }
