@@ -7,18 +7,18 @@
   "name": "My Shiny Teeth",
   "creatorName": "Simple and Fiya Games",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 4508425,
-  "favorites": 140951,
+  "playing": 0,
+  "visits": 4508430,
+  "favorites": 140950,
   "likes": 22066,
   "dislikes": 919,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bc540fb121ca8bcc21207ba0729c2f6e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/103376279822921",
-  "fetchedAtUtc": "2026-12-12 01:39:22",
+  "fetchedAtUtc": "2026-12-12 01:59:06",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 01:39:22",
-    "updatedAtTs": 1797039562,
+    "updatedAt": "2026-12-12 01:59:06",
+    "updatedAtTs": 1797040746,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797039562,
-        1
+        1797040746,
+        0
       ],
       "peak7d": [
         1796700856,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796435929,
-          0
-        ],
         [
           1796436538,
           2
@@ -711,6 +707,10 @@
         [
           1797039562,
           1
+        ],
+        [
+          1797040746,
+          0
         ]
       ]
     }
