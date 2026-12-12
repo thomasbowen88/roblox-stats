@@ -7,18 +7,18 @@
   "name": "[EVOLUTIONS] Beyond Nen",
   "creatorName": "Beyond Nen",
   "creatorType": "Group",
-  "playing": 580,
-  "visits": 7570090,
+  "playing": 581,
+  "visits": 7570202,
   "favorites": 167516,
-  "likes": 98898,
+  "likes": 98901,
   "dislikes": 6394,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7d2dfbaa608b290d2b4cdabcc13d506c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/6016716328",
-  "fetchedAtUtc": "2026-12-12 06:54:12",
+  "fetchedAtUtc": "2026-12-12 06:58:55",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 06:54:12",
-    "updatedAtTs": 1797058452,
+    "updatedAt": "2026-12-12 06:58:55",
+    "updatedAtTs": 1797058735,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797058452,
-        580
+        1797058735,
+        581
       ],
       "peak7d": [
         1796520852,
@@ -703,6 +703,10 @@
         [
           1797058452,
           580
+        ],
+        [
+          1797058735,
+          581
         ]
       ]
     }
