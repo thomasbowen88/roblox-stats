@@ -7,18 +7,18 @@
   "name": "Life Incremental",
   "creatorName": "Legominigoblin",
   "creatorType": "User",
-  "playing": 16,
-  "visits": 6141425,
+  "playing": 21,
+  "visits": 6141429,
   "favorites": 42513,
   "likes": 16130,
   "dislikes": 4986,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bddf317b7d66b30cac9f8fd588a55dda/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/119437567282001",
-  "fetchedAtUtc": "2026-12-12 01:59:06",
+  "fetchedAtUtc": "2026-12-12 02:19:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 01:59:06",
-    "updatedAtTs": 1797040746,
+    "updatedAt": "2026-12-12 02:19:08",
+    "updatedAtTs": 1797041948,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797040746,
-        16
+        1797041948,
+        21
       ],
       "peak7d": [
         1796482741,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796436538,
-          11
-        ],
         [
           1796437731,
           10
@@ -711,6 +707,10 @@
         [
           1797040746,
           16
+        ],
+        [
+          1797041948,
+          21
         ]
       ]
     }
