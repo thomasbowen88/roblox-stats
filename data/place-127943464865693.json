@@ -7,18 +7,18 @@
   "name": "[HALLWAY ENTITIES] Bloxrooms ",
   "creatorName": "Bloxrooms Corporation",
   "creatorType": "Group",
-  "playing": 39,
-  "visits": 3790562,
-  "favorites": 84469,
+  "playing": 43,
+  "visits": 3790614,
+  "favorites": 84467,
   "likes": 16388,
   "dislikes": 3787,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8efe56e00a601abeb7f2364cc96cd601/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/127943464865693",
-  "fetchedAtUtc": "2026-12-12 22:59:15",
+  "fetchedAtUtc": "2026-12-12 23:09:03",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 22:59:15",
-    "updatedAtTs": 1797116355,
+    "updatedAt": "2026-12-12 23:09:03",
+    "updatedAtTs": 1797116943,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797116355,
-        39
+        1797116943,
+        43
       ],
       "peak7d": [
         1796680747,
@@ -691,6 +691,10 @@
         [
           1797116355,
           39
+        ],
+        [
+          1797116943,
+          43
         ]
       ]
     }
