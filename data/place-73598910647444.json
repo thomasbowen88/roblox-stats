@@ -7,18 +7,18 @@
   "name": "[REWORK] Fishing Tower Defense",
   "creatorName": "supreme stu",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 2860043,
+  "playing": 0,
+  "visits": 2860045,
   "favorites": 49022,
   "likes": 8935,
   "dislikes": 859,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ae882380138771d38c78ed891c286d48/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/73598910647444",
-  "fetchedAtUtc": "2026-12-12 02:39:19",
+  "fetchedAtUtc": "2026-12-12 02:54:10",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 02:39:19",
-    "updatedAtTs": 1797043159,
+    "updatedAt": "2026-12-12 02:54:10",
+    "updatedAtTs": 1797044050,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1797043159,
-        1
+        1797044050,
+        0
       ],
       "peak7d": [
-        1796439236,
-        3
+        1796465356,
+        2
       ]
     },
     "series": {
       "players": [
-        [
-          1796439236,
-          3
-        ],
         [
           1796440158,
           0
@@ -711,6 +707,10 @@
         [
           1797043159,
           1
+        ],
+        [
+          1797044050,
+          0
         ]
       ]
     }
