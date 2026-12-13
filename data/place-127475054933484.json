@@ -7,18 +7,18 @@
   "name": "⚡Power a City",
   "creatorName": "Vivat's Workers",
   "creatorType": "Group",
-  "playing": 60,
-  "visits": 11824211,
-  "favorites": 37594,
+  "playing": 66,
+  "visits": 11824411,
+  "favorites": 37595,
   "likes": 48471,
   "dislikes": 2585,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c265f3244cfeb483022aaae7e3200c43/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/127475054933484",
-  "fetchedAtUtc": "2026-12-12 23:24:05",
+  "fetchedAtUtc": "2026-12-12 23:59:24",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 23:24:05",
-    "updatedAtTs": 1797117845,
+    "updatedAt": "2026-12-12 23:59:24",
+    "updatedAtTs": 1797119964,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797117845,
-        60
+        1797119964,
+        66
       ],
       "peak7d": [
         1797086351,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796514853,
-          76
-        ],
-        [
-          1796515131,
-          76
-        ],
         [
           1796518749,
           68
@@ -699,6 +691,10 @@
         [
           1797117845,
           60
+        ],
+        [
+          1797119964,
+          66
         ]
       ]
     }

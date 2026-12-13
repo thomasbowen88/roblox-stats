@@ -7,18 +7,18 @@
   "name": "Clean The Bank!",
   "creatorName": "NightSync Studio",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 2033120,
+  "playing": 1,
+  "visits": 2033123,
   "favorites": 157604,
   "likes": 8598,
   "dislikes": 961,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d373c1d96ba662e147544760219921de/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/75202778474171",
-  "fetchedAtUtc": "2026-12-12 23:24:05",
+  "fetchedAtUtc": "2026-12-12 23:59:24",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 23:24:05",
-    "updatedAtTs": 1797117845,
+    "updatedAt": "2026-12-12 23:59:24",
+    "updatedAtTs": 1797119964,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797117845,
-        0
+        1797119964,
+        1
       ],
       "peak7d": [
         1797086351,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796514853,
-          2
-        ],
-        [
-          1796515131,
-          2
-        ],
         [
           1796518749,
           2
@@ -699,6 +691,10 @@
         [
           1797117845,
           0
+        ],
+        [
+          1797119964,
+          1
         ]
       ]
     }

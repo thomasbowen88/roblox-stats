@@ -7,18 +7,18 @@
   "name": "Mafia Clash",
   "creatorName": "Mafia Clash Community",
   "creatorType": "Group",
-  "playing": 8,
-  "visits": 3124228,
-  "favorites": 32852,
-  "likes": 8205,
-  "dislikes": 2097,
+  "playing": 6,
+  "visits": 3124264,
+  "favorites": 32853,
+  "likes": 8206,
+  "dislikes": 2098,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-30db657ecd7c7d218401566ebdf154a5/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/75203399886990",
-  "fetchedAtUtc": "2026-12-12 23:24:05",
+  "fetchedAtUtc": "2026-12-12 23:59:24",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12 23:24:05",
-    "updatedAtTs": 1797117845,
+    "updatedAt": "2026-12-12 23:59:24",
+    "updatedAtTs": 1797119964,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797117845,
-        8
+        1797119964,
+        6
       ],
       "peak7d": [
         1796910543,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796514853,
-          16
-        ],
-        [
-          1796515131,
-          18
-        ],
         [
           1796518749,
           10
@@ -699,6 +691,10 @@
         [
           1797117845,
           8
+        ],
+        [
+          1797119964,
+          6
         ]
       ]
     }
