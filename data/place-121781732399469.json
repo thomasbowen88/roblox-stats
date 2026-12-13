@@ -7,18 +7,18 @@
   "name": "[HOLIDAY + 2X] Anomaly Cafe ",
   "creatorName": "Anomaly Cafe",
   "creatorType": "Group",
-  "playing": 933,
-  "visits": 32564737,
-  "favorites": 290135,
-  "likes": 65170,
+  "playing": 1026,
+  "visits": 32567164,
+  "favorites": 290138,
+  "likes": 65172,
   "dislikes": 3686,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d26c650fc68b8382db9dde28dabb8439/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/121781732399469",
-  "fetchedAtUtc": "2026-12-13 11:23:59",
+  "fetchedAtUtc": "2026-12-13 11:59:03",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13 11:23:59",
-    "updatedAtTs": 1797161039,
+    "updatedAt": "2026-12-13 11:59:03",
+    "updatedAtTs": 1797163143,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797161039,
-        933
+        1797163143,
+        1026
       ],
       "peak7d": [
         1796579951,
@@ -683,6 +683,10 @@
         [
           1797161039,
           933
+        ],
+        [
+          1797163143,
+          1026
         ]
       ]
     }
