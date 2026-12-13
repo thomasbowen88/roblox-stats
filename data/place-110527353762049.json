@@ -4,21 +4,21 @@
   "placeId": "110527353762049",
   "rootPlaceId": "110527353762049",
   "universeId": "10495391267",
-  "name": "[ Content Deleted ]",
+  "name": "Stock Exchange 2",
   "creatorName": "Summit Productions Development",
   "creatorType": "Group",
-  "playing": 44,
-  "visits": 10779267,
-  "favorites": 94371,
+  "playing": 60,
+  "visits": 10779369,
+  "favorites": 94372,
   "likes": 19404,
   "dislikes": 1543,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f0ff192fe6995d5134c4db067edbe838/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/110527353762049",
-  "fetchedAtUtc": "2026-12-13 09:14:12",
+  "fetchedAtUtc": "2026-12-13 11:23:59",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13 09:14:12",
-    "updatedAtTs": 1797153252,
+    "updatedAt": "2026-12-13 11:23:59",
+    "updatedAtTs": 1797161039,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797153252,
-        44
+        1797161039,
+        60
       ],
       "peak7d": [
         1797110945,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796550551,
-          260
-        ],
         [
           1796560742,
           276
@@ -683,6 +679,10 @@
         [
           1797153252,
           44
+        ],
+        [
+          1797161039,
+          60
         ]
       ]
     }
