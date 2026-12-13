@@ -7,18 +7,18 @@
   "name": "DUELIST: PvP",
   "creatorName": "only three devs",
   "creatorType": "Group",
-  "playing": 46,
-  "visits": 16824976,
-  "favorites": 24610,
+  "playing": 42,
+  "visits": 16825035,
+  "favorites": 24611,
   "likes": 21044,
   "dislikes": 1542,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-dca2358dc409375c3a8545c75a935d13/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122310270867133",
-  "fetchedAtUtc": "2026-12-13 02:19:05",
+  "fetchedAtUtc": "2026-12-13 02:29:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13 02:19:05",
-    "updatedAtTs": 1797128345,
+    "updatedAt": "2026-12-13 02:29:08",
+    "updatedAtTs": 1797128948,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797128345,
-        46
+        1797128948,
+        42
       ],
       "peak7d": [
         1796591953,
@@ -683,6 +683,10 @@
         [
           1797128345,
           46
+        ],
+        [
+          1797128948,
+          42
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "Build a base RNG",
   "creatorName": "Slungpy Games",
   "creatorType": "Group",
-  "playing": 256,
-  "visits": 69388866,
+  "playing": 266,
+  "visits": 69389002,
   "favorites": 658881,
-  "likes": 280566,
+  "likes": 280567,
   "dislikes": 4371,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-97c3a29cbc4bb73419c3f9d72f1958dc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/99108783264633",
-  "fetchedAtUtc": "2026-12-13 02:19:05",
+  "fetchedAtUtc": "2026-12-13 02:29:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13 02:19:05",
-    "updatedAtTs": 1797128345,
+    "updatedAt": "2026-12-13 02:29:08",
+    "updatedAtTs": 1797128948,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797128345,
-        256
+        1797128948,
+        266
       ],
       "peak7d": [
         1796560742,
@@ -683,6 +683,10 @@
         [
           1797128345,
           256
+        ],
+        [
+          1797128948,
+          266
         ]
       ]
     }
