@@ -7,18 +7,18 @@
   "name": "[⚠️OLD] Clicker Simulator",
   "creatorName": "MORE CLICK CLICK",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 5517128,
-  "favorites": 695016,
+  "playing": 1,
+  "visits": 5517132,
+  "favorites": 695015,
   "likes": 48149,
   "dislikes": 1043,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e30710a5da03926214af206b1e68cdb2/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/138408007583179",
-  "fetchedAtUtc": "2026-12-13 22:54:07",
+  "fetchedAtUtc": "2026-12-13 23:34:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13 22:54:07",
-    "updatedAtTs": 1797202447,
+    "updatedAt": "2026-12-13 23:34:11",
+    "updatedAtTs": 1797204851,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797202447,
-        0
+        1797204851,
+        1
       ],
       "peak7d": [
         1796600337,
@@ -655,6 +655,10 @@
         [
           1797202447,
           0
+        ],
+        [
+          1797204851,
+          1
         ]
       ]
     }
