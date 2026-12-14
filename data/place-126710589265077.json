@@ -7,18 +7,18 @@
   "name": "2 Player Raid Tycoon",
   "creatorName": "STRAY FRAME",
   "creatorType": "Group",
-  "playing": 280,
-  "visits": 14155229,
-  "favorites": 55990,
+  "playing": 223,
+  "visits": 14155854,
+  "favorites": 55993,
   "likes": 15677,
   "dislikes": 2079,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-9c3531120609562743b0ef06f8f3430b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/126710589265077",
-  "fetchedAtUtc": "2026-12-14 04:59:01",
+  "fetchedAtUtc": "2026-12-14 05:59:00",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14 04:59:01",
-    "updatedAtTs": 1797224341,
+    "updatedAt": "2026-12-14 05:59:00",
+    "updatedAtTs": 1797227940,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797224341,
-        280
+        1797227940,
+        223
       ],
       "peak7d": [
         1797194950,
@@ -647,6 +647,10 @@
         [
           1797224341,
           280
+        ],
+        [
+          1797227940,
+          223
         ]
       ]
     }
