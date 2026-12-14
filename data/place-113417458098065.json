@@ -7,18 +7,18 @@
   "name": "[REVAMP] Driving School Taipei",
   "creatorName": "PzVIII",
   "creatorType": "User",
-  "playing": 614,
-  "visits": 26827447,
-  "favorites": 64207,
+  "playing": 573,
+  "visits": 26829274,
+  "favorites": 64208,
   "likes": 8292,
   "dislikes": 2305,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-4e59c954766ceba75b01c253115f3899/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/113417458098065",
-  "fetchedAtUtc": "2026-12-14 04:29:17",
+  "fetchedAtUtc": "2026-12-14 04:59:01",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14 04:29:17",
-    "updatedAtTs": 1797222557,
+    "updatedAt": "2026-12-14 04:59:01",
+    "updatedAtTs": 1797224341,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797222557,
-        614
+        1797224341,
+        573
       ],
       "peak7d": [
         1797163143,
@@ -643,6 +643,10 @@
         [
           1797222557,
           614
+        ],
+        [
+          1797224341,
+          573
         ]
       ]
     }
