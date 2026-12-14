@@ -7,18 +7,18 @@
   "name": "[MINIGAMES] Charisma Hospital: Medical Simulator",
   "creatorName": "Charisma Digital",
   "creatorType": "Group",
-  "playing": 64,
-  "visits": 52883920,
-  "favorites": 329304,
-  "likes": 100327,
+  "playing": 43,
+  "visits": 52884870,
+  "favorites": 329303,
+  "likes": 100328,
   "dislikes": 6925,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-b656fe432e0e8dbc3e6bb3caa15ddf8f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/105340575513873",
-  "fetchedAtUtc": "2026-12-14 17:29:12",
+  "fetchedAtUtc": "2026-12-14 20:49:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14 17:29:12",
-    "updatedAtTs": 1797269352,
+    "updatedAt": "2026-12-14 20:49:11",
+    "updatedAtTs": 1797281351,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797269352,
-        64
+        1797281351,
+        43
       ],
       "peak7d": [
         1797128345,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796666052,
-          53
-        ],
-        [
-          1796670932,
-          47
-        ],
         [
           1796676847,
           48
@@ -639,6 +631,10 @@
         [
           1797269352,
           64
+        ],
+        [
+          1797281351,
+          43
         ]
       ]
     }
