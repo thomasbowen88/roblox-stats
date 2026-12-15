@@ -7,18 +7,18 @@
   "name": "BloxNote",
   "creatorName": "Official Bloxnote Beta",
   "creatorType": "Group",
-  "playing": 16,
-  "visits": 2997953,
-  "favorites": 30309,
+  "playing": 17,
+  "visits": 2997956,
+  "favorites": 30308,
   "likes": 11569,
   "dislikes": 949,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8b17bcaff3911b8d840e1cf1cb24140c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/113832557150558",
-  "fetchedAtUtc": "2026-12-15 01:44:18",
+  "fetchedAtUtc": "2026-12-15 01:49:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15 01:44:18",
-    "updatedAtTs": 1797299058,
+    "updatedAt": "2026-12-15 01:49:13",
+    "updatedAtTs": 1797299353,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797299058,
-        16
+        1797299353,
+        17
       ],
       "peak7d": [
         1797175748,
@@ -631,6 +631,10 @@
         [
           1797299058,
           16
+        ],
+        [
+          1797299353,
+          17
         ]
       ]
     }
