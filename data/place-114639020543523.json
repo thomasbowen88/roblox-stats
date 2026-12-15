@@ -7,18 +7,18 @@
   "name": "[BETA]  Hotel Tycoon 2",
   "creatorName": "Lycke",
   "creatorType": "Group",
-  "playing": 12,
-  "visits": 5150717,
-  "favorites": 87743,
+  "playing": 10,
+  "visits": 5150743,
+  "favorites": 87741,
   "likes": 9591,
   "dislikes": 2783,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e0f1654e05e6f463895047d15b564ddf/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/114639020543523",
-  "fetchedAtUtc": "2026-12-15 19:44:22",
+  "fetchedAtUtc": "2026-12-15 20:09:10",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15 19:44:22",
-    "updatedAtTs": 1797363862,
+    "updatedAt": "2026-12-15 20:09:10",
+    "updatedAtTs": 1797365350,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797363862,
-        12
+        1797365350,
+        10
       ],
       "peak7d": [
         1797086351,
@@ -627,6 +627,10 @@
         [
           1797363862,
           12
+        ],
+        [
+          1797365350,
+          10
         ]
       ]
     }

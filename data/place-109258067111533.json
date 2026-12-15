@@ -7,18 +7,18 @@
   "name": "TOUCHLINE",
   "creatorName": "TOUCHLINE",
   "creatorType": "Group",
-  "playing": 1204,
-  "visits": 52652210,
+  "playing": 1164,
+  "visits": 52654131,
   "favorites": 34920,
-  "likes": 21981,
-  "dislikes": 4226,
+  "likes": 21982,
+  "dislikes": 4225,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-35274cf84b0410ce01e6017069b3231a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/109258067111533",
-  "fetchedAtUtc": "2026-12-15 19:44:22",
+  "fetchedAtUtc": "2026-12-15 20:09:10",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15 19:44:22",
-    "updatedAtTs": 1797363862,
+    "updatedAt": "2026-12-15 20:09:10",
+    "updatedAtTs": 1797365350,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797363862,
-        1204
+        1797365350,
+        1164
       ],
       "peak7d": [
         1797025757,
@@ -627,6 +627,10 @@
         [
           1797363862,
           1204
+        ],
+        [
+          1797365350,
+          1164
         ]
       ]
     }
