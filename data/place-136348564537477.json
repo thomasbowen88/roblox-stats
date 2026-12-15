@@ -7,18 +7,18 @@
   "name": "My University Tycoon 🎓",
   "creatorName": "Seanita Studios",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 1376840,
+  "playing": 0,
+  "visits": 1376851,
   "favorites": 32612,
   "likes": 3972,
   "dislikes": 1111,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-9ed9b4774fbcc4a6e4ca3654a907de0c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/136348564537477",
-  "fetchedAtUtc": "2026-12-15 01:09:06",
+  "fetchedAtUtc": "2026-12-15 01:44:18",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15 01:09:06",
-    "updatedAtTs": 1797296946,
+    "updatedAt": "2026-12-15 01:44:18",
+    "updatedAtTs": 1797299058,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797296946,
-        1
+        1797299058,
+        0
       ],
       "peak7d": [
         1796867359,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796693946,
-          4
-        ],
         [
           1796699334,
           2
@@ -631,6 +627,10 @@
         [
           1797296946,
           1
+        ],
+        [
+          1797299058,
+          0
         ]
       ]
     }
