@@ -7,18 +7,18 @@
   "name": "Trade Up",
   "creatorName": "Kitten Paw Studios",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 1858481,
-  "favorites": 5060,
+  "playing": 1,
+  "visits": 1858489,
+  "favorites": 5059,
   "likes": 4542,
   "dislikes": 1577,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a25f7973d87ffdebbf730aa0b37ff18f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122584270448462",
-  "fetchedAtUtc": "2026-12-15 08:59:20",
+  "fetchedAtUtc": "2026-12-15 10:49:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15 08:59:20",
-    "updatedAtTs": 1797325160,
+    "updatedAt": "2026-12-15 10:49:23",
+    "updatedAtTs": 1797331763,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797325160,
-        0
+        1797331763,
+        1
       ],
       "peak7d": [
         1796936957,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796722171,
-          1
-        ],
-        [
-          1796723937,
-          0
-        ],
         [
           1796732934,
           4
@@ -635,6 +627,10 @@
         [
           1797325160,
           0
+        ],
+        [
+          1797331763,
+          1
         ]
       ]
     }

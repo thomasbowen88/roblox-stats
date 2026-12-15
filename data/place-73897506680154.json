@@ -7,18 +7,18 @@
   "name": "Idle Mafia Game",
   "creatorName": "Stacks of Cash",
   "creatorType": "Group",
-  "playing": 1551,
-  "visits": 22422292,
-  "favorites": 77472,
-  "likes": 30763,
-  "dislikes": 4466,
+  "playing": 1581,
+  "visits": 22427745,
+  "favorites": 77479,
+  "likes": 30765,
+  "dislikes": 4467,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-60c02f4fd7308e6baf1a40eaeee9a7e1/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/73897506680154",
-  "fetchedAtUtc": "2026-12-15 08:59:20",
+  "fetchedAtUtc": "2026-12-15 10:49:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15 08:59:20",
-    "updatedAtTs": 1797325160,
+    "updatedAt": "2026-12-15 10:49:23",
+    "updatedAtTs": 1797331763,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797325160,
-        1551
+        1797331763,
+        1581
       ],
       "peak7d": [
         1796791761,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796722171,
-          1822
-        ],
-        [
-          1796723937,
-          1864
-        ],
         [
           1796732934,
           1896
@@ -635,6 +627,10 @@
         [
           1797325160,
           1551
+        ],
+        [
+          1797331763,
+          1581
         ]
       ]
     }
