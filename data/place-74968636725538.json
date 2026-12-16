@@ -8,17 +8,17 @@
   "creatorName": "30 dollar games",
   "creatorType": "Group",
   "playing": 42,
-  "visits": 5211892,
-  "favorites": 225597,
+  "visits": 5211912,
+  "favorites": 225599,
   "likes": 54083,
   "dislikes": 1196,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-b1b3e190e04c74fcc1a6b6f349758476/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/74968636725538",
-  "fetchedAtUtc": "2026-12-16 01:59:46",
+  "fetchedAtUtc": "2026-12-16 02:09:17",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 01:59:46",
-    "updatedAtTs": 1797386386,
+    "updatedAt": "2026-12-16 02:09:17",
+    "updatedAtTs": 1797386957,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1797386386,
+        1797386957,
         42
       ],
       "peak7d": [
@@ -622,6 +622,10 @@
         ],
         [
           1797386386,
+          42
+        ],
+        [
+          1797386957,
           42
         ]
       ]
