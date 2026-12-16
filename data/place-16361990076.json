@@ -7,18 +7,18 @@
   "name": "[In Dev] Grand Alfheim",
   "creatorName": "Grand Alfheim",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 1672883,
+  "playing": 0,
+  "visits": 1672885,
   "favorites": 59752,
   "likes": 7323,
   "dislikes": 993,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-33f7042a0e87be73728b7931e683015f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/16361990076",
-  "fetchedAtUtc": "2026-12-16 07:29:11",
+  "fetchedAtUtc": "2026-12-16 07:49:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 07:29:11",
-    "updatedAtTs": 1797406151,
+    "updatedAt": "2026-12-16 07:49:15",
+    "updatedAtTs": 1797407355,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797406151,
-        1
+        1797407355,
+        0
       ],
       "peak7d": [
         1797061145,
@@ -631,6 +631,10 @@
         [
           1797406151,
           1
+        ],
+        [
+          1797407355,
+          0
         ]
       ]
     }

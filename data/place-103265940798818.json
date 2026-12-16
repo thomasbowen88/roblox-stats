@@ -7,18 +7,18 @@
   "name": "[UPDATE] Cast a Magnet",
   "creatorName": "Sweg Magnets",
   "creatorType": "Group",
-  "playing": 55,
-  "visits": 4437050,
+  "playing": 50,
+  "visits": 4437122,
   "favorites": 17909,
-  "likes": 6155,
+  "likes": 6156,
   "dislikes": 862,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-71e2fa89159be47f2c9b1fb67dfde0c2/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/103265940798818",
-  "fetchedAtUtc": "2026-12-16 07:29:11",
+  "fetchedAtUtc": "2026-12-16 07:49:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 07:29:11",
-    "updatedAtTs": 1797406151,
+    "updatedAt": "2026-12-16 07:49:15",
+    "updatedAtTs": 1797407355,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797406151,
-        55
+        1797407355,
+        50
       ],
       "peak7d": [
         1797178144,
@@ -631,6 +631,10 @@
         [
           1797406151,
           55
+        ],
+        [
+          1797407355,
+          50
         ]
       ]
     }

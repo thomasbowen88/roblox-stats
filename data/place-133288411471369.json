@@ -7,18 +7,18 @@
   "name": "Where Seasons Pass [BETA]",
   "creatorName": "Where Seasons Pass",
   "creatorType": "Group",
-  "playing": 11,
-  "visits": 2692293,
-  "favorites": 96729,
+  "playing": 15,
+  "visits": 2692310,
+  "favorites": 96731,
   "likes": 24838,
   "dislikes": 943,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7b99050711f4e0f06607e55acb0e00f7/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/133288411471369",
-  "fetchedAtUtc": "2026-12-16 07:29:11",
+  "fetchedAtUtc": "2026-12-16 07:49:15",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 07:29:11",
-    "updatedAtTs": 1797406151,
+    "updatedAt": "2026-12-16 07:49:15",
+    "updatedAtTs": 1797407355,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797406151,
-        11
+        1797407355,
+        15
       ],
       "peak7d": [
         1796914161,
@@ -631,6 +631,10 @@
         [
           1797406151,
           11
+        ],
+        [
+          1797407355,
+          15
         ]
       ]
     }
