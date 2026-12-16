@@ -7,18 +7,18 @@
   "name": "[REVAMP] Charisma Hospital: Medical Simulator",
   "creatorName": "Charisma Digital",
   "creatorType": "Group",
-  "playing": 45,
-  "visits": 52895547,
-  "favorites": 329294,
-  "likes": 100341,
+  "playing": 42,
+  "visits": 52895880,
+  "favorites": 329292,
+  "likes": 100342,
   "dislikes": 6925,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-fe7d4e0f8421b3736ac88f07ff690aba/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/105340575513873",
-  "fetchedAtUtc": "2026-12-16 05:29:25",
+  "fetchedAtUtc": "2026-12-16 07:09:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 05:29:25",
-    "updatedAtTs": 1797398965,
+    "updatedAt": "2026-12-16 07:09:19",
+    "updatedAtTs": 1797404959,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797398965,
-        45
+        1797404959,
+        42
       ],
       "peak7d": [
         1797305346,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1796794747,
-          26
-        ],
         [
           1796811839,
           18
@@ -627,6 +623,10 @@
         [
           1797398965,
           45
+        ],
+        [
+          1797404959,
+          42
         ]
       ]
     }
