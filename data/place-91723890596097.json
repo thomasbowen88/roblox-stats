@@ -7,18 +7,18 @@
   "name": "Fish a Slime",
   "creatorName": "FISHY FISHIE",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 10008688,
+  "playing": 2,
+  "visits": 10008700,
   "favorites": 26984,
   "likes": 37765,
   "dislikes": 911,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-77ed61dad1359c1be305f63f505676f3/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/91723890596097",
-  "fetchedAtUtc": "2026-12-16 02:39:11",
+  "fetchedAtUtc": "2026-12-16 03:39:02",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 02:39:11",
-    "updatedAtTs": 1797388751,
+    "updatedAt": "2026-12-16 03:39:02",
+    "updatedAtTs": 1797392342,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,24 +26,16 @@
     },
     "summary": {
       "current": [
-        1797388751,
-        0
+        1797392342,
+        2
       ],
       "peak7d": [
-        1796784242,
-        5
+        1796867359,
+        4
       ]
     },
     "series": {
       "players": [
-        [
-          1796783956,
-          4
-        ],
-        [
-          1796784242,
-          5
-        ],
         [
           1796791761,
           1
@@ -631,6 +623,10 @@
         [
           1797388751,
           0
+        ],
+        [
+          1797392342,
+          2
         ]
       ]
     }
