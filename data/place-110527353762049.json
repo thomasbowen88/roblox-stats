@@ -7,18 +7,18 @@
   "name": "Stock Exchange 2",
   "creatorName": "Summit Productions Development",
   "creatorType": "Group",
-  "playing": 202,
-  "visits": 10855737,
+  "playing": 179,
+  "visits": 10856118,
   "favorites": 94708,
-  "likes": 19505,
+  "likes": 19504,
   "dislikes": 1548,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f0ff192fe6995d5134c4db067edbe838/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/110527353762049",
-  "fetchedAtUtc": "2026-12-16 19:54:07",
+  "fetchedAtUtc": "2026-12-16 20:09:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16 19:54:07",
-    "updatedAtTs": 1797450847,
+    "updatedAt": "2026-12-16 20:09:12",
+    "updatedAtTs": 1797451752,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797450847,
-        202
+        1797451752,
+        179
       ],
       "peak7d": [
         1797110945,
@@ -655,6 +655,10 @@
         [
           1797450847,
           202
+        ],
+        [
+          1797451752,
+          179
         ]
       ]
     }
