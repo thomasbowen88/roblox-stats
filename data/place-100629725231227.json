@@ -7,18 +7,18 @@
   "name": "Mog and Gym",
   "creatorName": "Mog Gurus",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 3002723,
+  "playing": 1,
+  "visits": 3002724,
   "favorites": 16263,
   "likes": 22520,
   "dislikes": 2217,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d6ce00948c7ee3a7d4887f269d624025/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/100629725231227",
-  "fetchedAtUtc": "2026-12-17 02:09:13",
+  "fetchedAtUtc": "2026-12-17 03:14:10",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17 02:09:13",
-    "updatedAtTs": 1797473353,
+    "updatedAt": "2026-12-17 03:14:10",
+    "updatedAtTs": 1797477250,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797473353,
-        0
+        1797477250,
+        1
       ],
       "peak7d": [
-        1797473353,
-        0
+        1797477250,
+        1
       ]
     },
     "series": {
@@ -39,6 +39,10 @@
         [
           1797473353,
           0
+        ],
+        [
+          1797477250,
+          1
         ]
       ]
     }
