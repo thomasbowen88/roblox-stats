@@ -7,18 +7,18 @@
   "name": "Lucky Block Rush",
   "creatorName": "xFrozen x Dudes",
   "creatorType": "Group",
-  "playing": 70,
-  "visits": 73683535,
-  "favorites": 484458,
+  "playing": 95,
+  "visits": 73684520,
+  "favorites": 484473,
   "likes": 87281,
   "dislikes": 2966,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-45e9d795ebbd95d6fa098f9c07e2803d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/84575720768520",
-  "fetchedAtUtc": "2026-12-18 02:09:20",
+  "fetchedAtUtc": "2026-12-18 04:24:03",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18 02:09:20",
-    "updatedAtTs": 1797559760,
+    "updatedAt": "2026-12-18 04:24:03",
+    "updatedAtTs": 1797567843,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797559760,
-        70
+        1797567843,
+        95
       ],
       "peak7d": [
-        1797552557,
-        87
+        1797567843,
+        95
       ]
     },
     "series": {
@@ -127,6 +127,10 @@
         [
           1797559760,
           70
+        ],
+        [
+          1797567843,
+          95
         ]
       ]
     }
