@@ -7,18 +7,18 @@
   "name": "Squishy Dumpling Duel",
   "creatorName": "CrashSmash",
   "creatorType": "Group",
-  "playing": 16,
-  "visits": 44660911,
-  "favorites": 2423898,
+  "playing": 32,
+  "visits": 44661429,
+  "favorites": 2423914,
   "likes": 10429,
   "dislikes": 2704,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ef2efff82f4f9a642416efa5e7bc816d/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/75555951777956",
-  "fetchedAtUtc": "2026-12-19 13:59:37",
+  "fetchedAtUtc": "2026-12-19 15:54:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19 13:59:37",
-    "updatedAtTs": 1797688777,
+    "updatedAt": "2026-12-19 15:54:11",
+    "updatedAtTs": 1797695651,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797688777,
-        16
+        1797695651,
+        32
       ],
       "peak7d": [
-        1797515960,
-        23
+        1797695651,
+        32
       ]
     },
     "series": {
@@ -243,6 +243,10 @@
         [
           1797688777,
           16
+        ],
+        [
+          1797695651,
+          32
         ]
       ]
     }
