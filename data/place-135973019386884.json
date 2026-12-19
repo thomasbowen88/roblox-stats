@@ -7,18 +7,18 @@
   "name": "[🌮 TACO] 🐧Launch a Penguin!",
   "creatorName": "Cart Curt Games",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 6191731,
-  "favorites": 192574,
+  "playing": 3,
+  "visits": 6191732,
+  "favorites": 192575,
   "likes": 10665,
   "dislikes": 921,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-af71c5897cb6a5726a770ad028039e2f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/135973019386884",
-  "fetchedAtUtc": "2026-12-19 13:44:20",
+  "fetchedAtUtc": "2026-12-19 13:59:37",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19 13:44:20",
-    "updatedAtTs": 1797687860,
+    "updatedAt": "2026-12-19 13:59:37",
+    "updatedAtTs": 1797688777,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797687860,
-        0
+        1797688777,
+        3
       ],
       "peak7d": [
-        1797485050,
-        2
+        1797688777,
+        3
       ]
     },
     "series": {
@@ -239,6 +239,10 @@
         [
           1797687860,
           0
+        ],
+        [
+          1797688777,
+          3
         ]
       ]
     }
