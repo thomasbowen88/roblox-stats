@@ -7,18 +7,18 @@
   "name": "[🦕NEW DINO] Dino World 🦖",
   "creatorName": "Dino Dast",
   "creatorType": "Group",
-  "playing": 0,
+  "playing": 1,
   "visits": 5874647,
   "favorites": 28706,
   "likes": 14072,
   "dislikes": 1112,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-afe1bd7609742fb1e767742a3ae62d46/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/88437492288640",
-  "fetchedAtUtc": "2026-12-19 15:54:11",
+  "fetchedAtUtc": "2026-12-19 16:19:07",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19 15:54:11",
-    "updatedAtTs": 1797695651,
+    "updatedAt": "2026-12-19 16:19:07",
+    "updatedAtTs": 1797697147,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797695651,
-        0
+        1797697147,
+        1
       ],
       "peak7d": [
-        1797473353,
-        0
+        1797697147,
+        1
       ]
     },
     "series": {
@@ -247,6 +247,10 @@
         [
           1797695651,
           0
+        ],
+        [
+          1797697147,
+          1
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "HOLLOW",
   "creatorName": "Hollow//",
   "creatorType": "Group",
-  "playing": 60,
-  "visits": 1508932,
-  "favorites": 56585,
-  "likes": 9303,
+  "playing": 58,
+  "visits": 1509052,
+  "favorites": 56600,
+  "likes": 9304,
   "dislikes": 954,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-273ab4c133705d551f04f9f4bbb56285/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/106620288949518",
-  "fetchedAtUtc": "2026-12-19 15:54:11",
+  "fetchedAtUtc": "2026-12-19 16:19:07",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19 15:54:11",
-    "updatedAtTs": 1797695651,
+    "updatedAt": "2026-12-19 16:19:07",
+    "updatedAtTs": 1797697147,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797695651,
-        60
+        1797697147,
+        58
       ],
       "peak7d": [
         1797559760,
@@ -247,6 +247,10 @@
         [
           1797695651,
           60
+        ],
+        [
+          1797697147,
+          58
         ]
       ]
     }
