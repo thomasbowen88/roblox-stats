@@ -8,17 +8,17 @@
   "creatorName": "Bugmon",
   "creatorType": "Group",
   "playing": 42,
-  "visits": 2558332,
-  "favorites": 140385,
+  "visits": 2558353,
+  "favorites": 140386,
   "likes": 53948,
   "dislikes": 1990,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-047b12c3245c90cb4765d68c70aaaadc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/137257954174128",
-  "fetchedAtUtc": "2026-12-20 13:54:05",
+  "fetchedAtUtc": "2026-12-20 13:59:10",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-20 13:54:05",
-    "updatedAtTs": 1797774845,
+    "updatedAt": "2026-12-20 13:59:10",
+    "updatedAtTs": 1797775150,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1797774845,
+        1797775150,
         42
       ],
       "peak7d": [
@@ -318,6 +318,10 @@
         ],
         [
           1797774845,
+          42
+        ],
+        [
+          1797775150,
           42
         ]
       ]
