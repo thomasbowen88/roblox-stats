@@ -7,18 +7,18 @@
   "name": "100 Waves Later",
   "creatorName": "banjo boiler room",
   "creatorType": "Group",
-  "playing": 128,
-  "visits": 60483281,
-  "favorites": 263587,
+  "playing": 151,
+  "visits": 60483564,
+  "favorites": 263590,
   "likes": 636678,
   "dislikes": 11239,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bd05ed57fc0af36b198e9cb068e47ac8/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/92371631484540",
-  "fetchedAtUtc": "2026-12-20 14:09:19",
+  "fetchedAtUtc": "2026-12-20 14:39:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-20 14:09:19",
-    "updatedAtTs": 1797775759,
+    "updatedAt": "2026-12-20 14:39:08",
+    "updatedAtTs": 1797777548,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797775759,
-        128
+        1797777548,
+        151
       ],
       "peak7d": [
-        1797604755,
-        132
+        1797777548,
+        151
       ]
     },
     "series": {
@@ -327,6 +327,10 @@
         [
           1797775759,
           128
+        ],
+        [
+          1797777548,
+          151
         ]
       ]
     }
