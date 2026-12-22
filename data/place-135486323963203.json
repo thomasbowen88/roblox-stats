@@ -7,18 +7,18 @@
   "name": "Duck Duck (Tag) 🦆",
   "creatorName": "Quack Quack Co.",
   "creatorType": "Group",
-  "playing": 69,
-  "visits": 40086448,
-  "favorites": 203603,
+  "playing": 59,
+  "visits": 40086679,
+  "favorites": 203604,
   "likes": 64528,
   "dislikes": 9197,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-fbff933fcccbfa6dbd59fc7fa743c730/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/135486323963203",
-  "fetchedAtUtc": "2026-12-22 13:29:25",
+  "fetchedAtUtc": "2026-12-22 13:59:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22 13:29:25",
-    "updatedAtTs": 1797946165,
+    "updatedAt": "2026-12-22 13:59:23",
+    "updatedAtTs": 1797947963,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1797946165,
-        69
+        1797947963,
+        59
       ],
       "peak7d": [
         1797877755,
@@ -123,6 +123,10 @@
         [
           1797946165,
           69
+        ],
+        [
+          1797947963,
+          59
         ]
       ]
     }
