@@ -7,18 +7,18 @@
   "name": "[UPD 4] Coin Flip",
   "creatorName": "Fauna Studio",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 5077545,
-  "favorites": 19281,
+  "playing": 4,
+  "visits": 5077560,
+  "favorites": 19278,
   "likes": 38295,
   "dislikes": 1564,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-059dfb2d78028d99b38312c23f25f1cc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/99416896791343",
-  "fetchedAtUtc": "2026-12-22 01:19:12",
+  "fetchedAtUtc": "2026-12-22 03:29:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22 01:19:12",
-    "updatedAtTs": 1797902352,
+    "updatedAt": "2026-12-22 03:29:13",
+    "updatedAtTs": 1797910153,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1797902352,
-        0
+        1797910153,
+        4
       ],
       "peak7d": [
-        1797859749,
-        2
+        1797910153,
+        4
       ]
     },
     "series": {
@@ -95,6 +95,10 @@
         [
           1797902352,
           0
+        ],
+        [
+          1797910153,
+          4
         ]
       ]
     }
