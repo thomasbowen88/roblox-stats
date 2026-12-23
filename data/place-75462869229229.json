@@ -7,18 +7,18 @@
   "name": "[⭐ QOL] Soccer: Zero ",
   "creatorName": "Current.",
   "creatorType": "Group",
-  "playing": 50,
-  "visits": 31082720,
-  "favorites": 99765,
+  "playing": 48,
+  "visits": 31082862,
+  "favorites": 99764,
   "likes": 249344,
   "dislikes": 13260,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-5e60ddffd1aba1efb2f028a415df4488/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/75462869229229",
-  "fetchedAtUtc": "2026-12-23 19:29:28",
+  "fetchedAtUtc": "2026-12-23 19:59:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23 19:29:28",
-    "updatedAtTs": 1798054168,
+    "updatedAt": "2026-12-23 19:59:25",
+    "updatedAtTs": 1798055965,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798054168,
-        50
+        1798055965,
+        48
       ],
       "peak7d": [
         1797986360,
@@ -219,6 +219,10 @@
         [
           1798054168,
           50
+        ],
+        [
+          1798055965,
+          48
         ]
       ]
     }
