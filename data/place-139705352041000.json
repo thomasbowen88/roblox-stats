@@ -7,18 +7,18 @@
   "name": "[🧠] Catdoku",
   "creatorName": "Chiidoku",
   "creatorType": "Group",
-  "playing": 512,
-  "visits": 11840785,
-  "favorites": 151643,
-  "likes": 26873,
-  "dislikes": 3849,
+  "playing": 384,
+  "visits": 11843659,
+  "favorites": 151661,
+  "likes": 26876,
+  "dislikes": 3851,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-c863cc2d27a29e788b6c4989e8e82784/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/139705352041000",
-  "fetchedAtUtc": "2026-12-23 06:29:30",
+  "fetchedAtUtc": "2026-12-23 07:59:16",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23 06:29:30",
-    "updatedAtTs": 1798007370,
+    "updatedAt": "2026-12-23 07:59:16",
+    "updatedAtTs": 1798012756,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798007370,
-        512
+        1798012756,
+        384
       ],
       "peak7d": [
         1797994161,
@@ -179,6 +179,10 @@
         [
           1798007370,
           512
+        ],
+        [
+          1798012756,
+          384
         ]
       ]
     }
