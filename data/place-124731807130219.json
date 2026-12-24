@@ -7,18 +7,18 @@
   "name": "[W10] +1 Bite Per Click",
   "creatorName": "No Stop Games",
   "creatorType": "Group",
-  "playing": 60,
-  "visits": 16851034,
-  "favorites": 350451,
+  "playing": 74,
+  "visits": 16851363,
+  "favorites": 350452,
   "likes": 9969,
   "dislikes": 1082,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-23a5cc7fea0221179dc678cdbe3501f0/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/124731807130219",
-  "fetchedAtUtc": "2026-12-24 21:59:19",
+  "fetchedAtUtc": "2026-12-24 23:14:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24 21:59:19",
-    "updatedAtTs": 1798149559,
+    "updatedAt": "2026-12-24 23:14:19",
+    "updatedAtTs": 1798154059,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798149559,
-        60
+        1798154059,
+        74
       ],
       "peak7d": [
         1797877755,
@@ -307,6 +307,10 @@
         [
           1798149559,
           60
+        ],
+        [
+          1798154059,
+          74
         ]
       ]
     }
