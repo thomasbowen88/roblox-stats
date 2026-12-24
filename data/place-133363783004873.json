@@ -7,18 +7,18 @@
   "name": "[✨] Collect 1 Million Items",
   "creatorName": "Rsix Studio",
   "creatorType": "Group",
-  "playing": 55,
-  "visits": 10408336,
-  "favorites": 204160,
+  "playing": 42,
+  "visits": 10408744,
+  "favorites": 204163,
   "likes": 80256,
   "dislikes": 1770,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-208f41df04da9bc68dd94f5f95cdd39f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/133363783004873",
-  "fetchedAtUtc": "2026-12-24 20:19:14",
+  "fetchedAtUtc": "2026-12-24 21:59:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24 20:19:14",
-    "updatedAtTs": 1798143554,
+    "updatedAt": "2026-12-24 21:59:19",
+    "updatedAtTs": 1798149559,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798143554,
-        55
+        1798149559,
+        42
       ],
       "peak7d": [
         1798034366,
@@ -303,6 +303,10 @@
         [
           1798143554,
           55
+        ],
+        [
+          1798149559,
+          42
         ]
       ]
     }
