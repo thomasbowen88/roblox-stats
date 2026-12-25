@@ -7,18 +7,18 @@
   "name": "My Toll Farm!",
   "creatorName": "JOFO Games",
   "creatorType": "Group",
-  "playing": 110,
-  "visits": 15334326,
+  "playing": 142,
+  "visits": 15334677,
   "favorites": 390897,
-  "likes": 270098,
-  "dislikes": 4688,
+  "likes": 270100,
+  "dislikes": 4689,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-65065220855ff54fe33acf3d183621d6/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/96425088123775",
-  "fetchedAtUtc": "2026-12-25 19:49:05",
+  "fetchedAtUtc": "2026-12-25 20:49:14",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25 19:49:05",
-    "updatedAtTs": 1798228145,
+    "updatedAt": "2026-12-25 20:49:14",
+    "updatedAtTs": 1798231754,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1798228145,
-        110
+        1798231754,
+        142
       ],
       "peak7d": [
-        1798070963,
-        137
+        1798231754,
+        142
       ]
     },
     "series": {
@@ -383,6 +383,10 @@
         [
           1798228145,
           110
+        ],
+        [
+          1798231754,
+          142
         ]
       ]
     }
