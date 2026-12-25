@@ -7,18 +7,18 @@
   "name": "Be a Director 🎥✨",
   "creatorName": "Abyssal Interactive",
   "creatorType": "Group",
-  "playing": 2,
-  "visits": 4317504,
+  "playing": 6,
+  "visits": 4317514,
   "favorites": 34311,
   "likes": 49271,
   "dislikes": 1663,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7395952238cddbfdb589ea1accf3274c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/98107380383657",
-  "fetchedAtUtc": "2026-12-25 10:24:07",
+  "fetchedAtUtc": "2026-12-25 10:59:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25 10:24:07",
-    "updatedAtTs": 1798194247,
+    "updatedAt": "2026-12-25 10:59:23",
+    "updatedAtTs": 1798196363,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1798194247,
-        2
+        1798196363,
+        6
       ],
       "peak7d": [
-        1797947963,
-        5
+        1798196363,
+        6
       ]
     },
     "series": {
@@ -343,6 +343,10 @@
         [
           1798194247,
           2
+        ],
+        [
+          1798196363,
+          6
         ]
       ]
     }
