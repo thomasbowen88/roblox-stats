@@ -7,18 +7,18 @@
   "name": "The Everything Factory",
   "creatorName": "Ghosdeeri Digital",
   "creatorType": "Group",
-  "playing": 4,
-  "visits": 5077750,
+  "playing": 5,
+  "visits": 5077751,
   "favorites": 47680,
   "likes": 24565,
   "dislikes": 1965,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f5d59403cecac88bf1ed7c6ae1e62608/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/96033111684913",
-  "fetchedAtUtc": "2026-12-25 15:39:20",
+  "fetchedAtUtc": "2026-12-25 15:44:24",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25 15:39:20",
-    "updatedAtTs": 1798213160,
+    "updatedAt": "2026-12-25 15:44:24",
+    "updatedAtTs": 1798213464,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1798213160,
-        4
+        1798213464,
+        5
       ],
       "peak7d": [
-        1798054168,
-        4
+        1798213464,
+        5
       ]
     },
     "series": {
@@ -363,6 +363,10 @@
         [
           1798213160,
           4
+        ],
+        [
+          1798213464,
+          5
         ]
       ]
     }
