@@ -7,18 +7,18 @@
   "name": "[🎅] Bloxrooms",
   "creatorName": "Bloxrooms Corporation",
   "creatorType": "Group",
-  "playing": 20,
-  "visits": 3849591,
-  "favorites": 84554,
+  "playing": 30,
+  "visits": 3849638,
+  "favorites": 84555,
   "likes": 16523,
   "dislikes": 3834,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-87ad5449b434383a1dabe040cafdade4/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/127943464865693",
-  "fetchedAtUtc": "2026-12-26 20:39:10",
+  "fetchedAtUtc": "2026-12-26 20:59:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26 20:39:10",
-    "updatedAtTs": 1798317550,
+    "updatedAt": "2026-12-26 20:59:19",
+    "updatedAtTs": 1798318759,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798317550,
-        20
+        1798318759,
+        30
       ],
       "peak7d": [
         1797896960,
@@ -443,6 +443,10 @@
         [
           1798317550,
           20
+        ],
+        [
+          1798318759,
+          30
         ]
       ]
     }
