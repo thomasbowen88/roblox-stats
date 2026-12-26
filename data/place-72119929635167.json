@@ -7,18 +7,18 @@
   "name": "Chess Incremental ♟️",
   "creatorName": "3Face",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 3736646,
-  "favorites": 31623,
+  "playing": 0,
+  "visits": 3736672,
+  "favorites": 31621,
   "likes": 8682,
   "dislikes": 1635,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-29eb0a5e559025d3cbb151b5b7d83bad/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/72119929635167",
-  "fetchedAtUtc": "2026-12-26 01:59:33",
+  "fetchedAtUtc": "2026-12-26 04:19:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26 01:59:33",
-    "updatedAtTs": 1798250373,
+    "updatedAt": "2026-12-26 04:19:09",
+    "updatedAtTs": 1798258749,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798250373,
-        1
+        1798258749,
+        0
       ],
       "peak7d": [
         1797946165,
@@ -407,6 +407,10 @@
         [
           1798250373,
           1
+        ],
+        [
+          1798258749,
+          0
         ]
       ]
     }
