@@ -7,18 +7,18 @@
   "name": "Build a Keyboard",
   "creatorName": "BAKGAME",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 9522273,
-  "favorites": 39404,
+  "playing": 5,
+  "visits": 9522285,
+  "favorites": 39403,
   "likes": 92154,
   "dislikes": 1781,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-93c9b39ba45180a8d6a1ce83c2e8f481/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/91679585668032",
-  "fetchedAtUtc": "2026-12-27 13:29:27",
+  "fetchedAtUtc": "2026-12-27 13:59:05",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27 13:29:27",
-    "updatedAtTs": 1798378167,
+    "updatedAt": "2026-12-27 13:59:05",
+    "updatedAtTs": 1798379945,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798378167,
-        1
+        1798379945,
+        5
       ],
       "peak7d": [
         1797877755,
@@ -491,6 +491,10 @@
         [
           1798378167,
           1
+        ],
+        [
+          1798379945,
+          5
         ]
       ]
     }
