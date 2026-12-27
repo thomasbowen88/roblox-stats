@@ -7,18 +7,18 @@
   "name": "Anime Realms X",
   "creatorName": "SlowBlox Studios",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 1477200,
-  "favorites": 76759,
+  "playing": 1,
+  "visits": 1477203,
+  "favorites": 76760,
   "likes": 12366,
   "dislikes": 498,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ff336253ba4e96691fa5069c3cf1da8e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/138955891227695",
-  "fetchedAtUtc": "2026-12-26 22:59:10",
+  "fetchedAtUtc": "2026-12-26 23:59:06",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26 22:59:10",
-    "updatedAtTs": 1798325950,
+    "updatedAt": "2026-12-26 23:59:06",
+    "updatedAtTs": 1798329546,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798325950,
-        0
+        1798329546,
+        1
       ],
       "peak7d": [
         1798259349,
@@ -459,6 +459,10 @@
         [
           1798325950,
           0
+        ],
+        [
+          1798329546,
+          1
         ]
       ]
     }
