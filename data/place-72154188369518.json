@@ -7,18 +7,18 @@
   "name": "Portal Keeper",
   "creatorName": "Place Library",
   "creatorType": "Group",
-  "playing": 3,
-  "visits": 1491895,
-  "favorites": 14485,
+  "playing": 0,
+  "visits": 1491901,
+  "favorites": 14484,
   "likes": 12687,
   "dislikes": 667,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-db5aab5eb48bc32f17e7b08834a4a8de/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/72154188369518",
-  "fetchedAtUtc": "2026-12-27 19:39:24",
+  "fetchedAtUtc": "2026-12-27 20:59:30",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27 19:39:24",
-    "updatedAtTs": 1798400364,
+    "updatedAt": "2026-12-27 20:59:30",
+    "updatedAtTs": 1798405170,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798400364,
-        3
+        1798405170,
+        0
       ],
       "peak7d": [
         1797991170,
@@ -511,6 +511,10 @@
         [
           1798400364,
           3
+        ],
+        [
+          1798405170,
+          0
         ]
       ]
     }
