@@ -7,18 +7,18 @@
   "name": "[TIER 10] Accelerator Incremental",
   "creatorName": "KayD",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 3594544,
-  "favorites": 28030,
+  "playing": 5,
+  "visits": 3594595,
+  "favorites": 28029,
   "likes": 6189,
   "dislikes": 1930,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-e68b14213ffbe9a598afce5f5d380a20/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/86847139832769",
-  "fetchedAtUtc": "2026-12-27 02:44:27",
+  "fetchedAtUtc": "2026-12-27 04:59:26",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27 02:44:27",
-    "updatedAtTs": 1798339467,
+    "updatedAt": "2026-12-27 04:59:26",
+    "updatedAtTs": 1798347566,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798339467,
-        1
+        1798347566,
+        5
       ],
       "peak7d": [
         1798061367,
@@ -471,6 +471,10 @@
         [
           1798339467,
           1
+        ],
+        [
+          1798347566,
+          5
         ]
       ]
     }
