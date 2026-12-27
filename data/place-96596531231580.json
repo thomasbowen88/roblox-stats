@@ -7,18 +7,18 @@
   "name": "Parkour Spiral 2",
   "creatorName": "Hielke Studios",
   "creatorType": "Group",
-  "playing": 119,
-  "visits": 8720749,
-  "favorites": 130945,
+  "playing": 130,
+  "visits": 8720896,
+  "favorites": 130949,
   "likes": 4518,
   "dislikes": 1016,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-cdec376ba860c21fd7b4d8cc773f2f9a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/96596531231580",
-  "fetchedAtUtc": "2026-12-27 19:29:10",
+  "fetchedAtUtc": "2026-12-27 19:39:24",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27 19:29:10",
-    "updatedAtTs": 1798399750,
+    "updatedAt": "2026-12-27 19:39:24",
+    "updatedAtTs": 1798400364,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798399750,
-        119
+        1798400364,
+        130
       ],
       "peak7d": [
         1798048764,
@@ -507,6 +507,10 @@
         [
           1798399750,
           119
+        ],
+        [
+          1798400364,
+          130
         ]
       ]
     }
