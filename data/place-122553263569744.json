@@ -7,18 +7,18 @@
   "name": "Anime Stars",
   "creatorName": "AlphaXStars",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 6680815,
-  "favorites": 64815,
-  "likes": 10216,
+  "playing": 1,
+  "visits": 6680819,
+  "favorites": 64814,
+  "likes": 10215,
   "dislikes": 537,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a7d5ff13b4639a6fa5efdff28bec5b42/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122553263569744",
-  "fetchedAtUtc": "2026-12-27 20:59:30",
+  "fetchedAtUtc": "2026-12-27 21:59:09",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27 20:59:30",
-    "updatedAtTs": 1798405170,
+    "updatedAt": "2026-12-27 21:59:09",
+    "updatedAtTs": 1798408749,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798405170,
-        0
+        1798408749,
+        1
       ],
       "peak7d": [
         1798087155,
@@ -515,6 +515,10 @@
         [
           1798405170,
           0
+        ],
+        [
+          1798408749,
+          1
         ]
       ]
     }
