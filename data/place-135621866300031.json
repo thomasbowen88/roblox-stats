@@ -4,21 +4,21 @@
   "placeId": "135621866300031",
   "rootPlaceId": "135621866300031",
   "universeId": "10004675953",
-  "name": "Bizarre(ALPHA RELEASE)",
+  "name": "Bizarre Playground (Public Test)",
   "creatorName": "Bizarre Dudez",
   "creatorType": "Group",
-  "playing": 6,
-  "visits": 2322933,
-  "favorites": 18447,
-  "likes": 22704,
+  "playing": 97,
+  "visits": 2323338,
+  "favorites": 18453,
+  "likes": 22707,
   "dislikes": 5561,
-  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-98cb25fe155a87cc4baf82eb9daedf48/512/512/Image/Png/noFilter",
+  "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a4d29845d93327f056e4d8c0eea13173/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/135621866300031",
-  "fetchedAtUtc": "2026-12-27 23:29:11",
+  "fetchedAtUtc": "2026-12-28 00:49:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27 23:29:11",
-    "updatedAtTs": 1798414151,
+    "updatedAt": "2026-12-28 00:49:23",
+    "updatedAtTs": 1798418963,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1798414151,
-        6
+        1798418963,
+        97
       ],
       "peak7d": [
-        1797868157,
-        18
+        1798418963,
+        97
       ]
     },
     "series": {
@@ -527,6 +527,10 @@
         [
           1798414151,
           6
+        ],
+        [
+          1798418963,
+          97
         ]
       ]
     }
