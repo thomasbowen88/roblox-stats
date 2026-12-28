@@ -7,18 +7,18 @@
   "name": "[⚽] Steal A Soccer Player",
   "creatorName": "Steal Soccer",
   "creatorType": "Group",
-  "playing": 196,
-  "visits": 14112408,
-  "favorites": 55424,
+  "playing": 205,
+  "visits": 14112934,
+  "favorites": 55426,
   "likes": 25303,
   "dislikes": 658,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d8c3161cbf14d2334751938fd2e8f1b0/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/103719179160331",
-  "fetchedAtUtc": "2026-12-28 20:29:22",
+  "fetchedAtUtc": "2026-12-28 20:59:26",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28 20:29:22",
-    "updatedAtTs": 1798489762,
+    "updatedAt": "2026-12-28 20:59:26",
+    "updatedAtTs": 1798491566,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798489762,
-        196
+        1798491566,
+        205
       ],
       "peak7d": [
         1798283955,
@@ -527,6 +527,10 @@
         [
           1798489762,
           196
+        ],
+        [
+          1798491566,
+          205
         ]
       ]
     }
