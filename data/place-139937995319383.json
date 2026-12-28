@@ -7,18 +7,18 @@
   "name": "[UPD] Librarian: Tidy Up Roblox Library",
   "creatorName": "Librarian Puzzles",
   "creatorType": "Group",
-  "playing": 50,
-  "visits": 17955593,
-  "favorites": 179715,
+  "playing": 45,
+  "visits": 17955784,
+  "favorites": 179711,
   "likes": 55606,
   "dislikes": 11617,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ccaa26b91c17f251f6475a825c6910c4/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/139937995319383",
-  "fetchedAtUtc": "2026-12-28 18:29:13",
+  "fetchedAtUtc": "2026-12-28 20:29:22",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28 18:29:13",
-    "updatedAtTs": 1798482553,
+    "updatedAt": "2026-12-28 20:29:22",
+    "updatedAtTs": 1798489762,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798482553,
-        50
+        1798489762,
+        45
       ],
       "peak7d": [
         1797910153,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1797877755,
-          55
-        ],
-        [
-          1797882558,
-          53
-        ],
         [
           1797894555,
           47
@@ -531,6 +523,10 @@
         [
           1798482553,
           50
+        ],
+        [
+          1798489762,
+          45
         ]
       ]
     }
