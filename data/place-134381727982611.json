@@ -7,18 +7,18 @@
   "name": "Evomon[🎄S5 MerryMon]",
   "creatorName": "Evomon Devs",
   "creatorType": "Group",
-  "playing": 1390,
-  "visits": 166376808,
-  "favorites": 390255,
-  "likes": 317606,
+  "playing": 1176,
+  "visits": 166385006,
+  "favorites": 390270,
+  "likes": 317608,
   "dislikes": 9457,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8437ae4df17396163791ce20a202ce87/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/134381727982611",
-  "fetchedAtUtc": "2026-12-28 15:59:29",
+  "fetchedAtUtc": "2026-12-28 18:29:13",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28 15:59:29",
-    "updatedAtTs": 1798473569,
+    "updatedAt": "2026-12-28 18:29:13",
+    "updatedAtTs": 1798482553,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798473569,
-        1390
+        1798482553,
+        1176
       ],
       "peak7d": [
         1797947963,
@@ -36,18 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1797870258,
-          2030
-        ],
-        [
-          1797870549,
-          2016
-        ],
-        [
-          1797875058,
-          1744
-        ],
         [
           1797877755,
           1565
@@ -539,6 +527,10 @@
         [
           1798473569,
           1390
+        ],
+        [
+          1798482553,
+          1176
         ]
       ]
     }
