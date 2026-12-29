@@ -7,18 +7,18 @@
   "name": "Fatal Apes",
   "creatorName": "gub_dev",
   "creatorType": "User",
-  "playing": 1530,
-  "visits": 463170579,
-  "favorites": 410982,
-  "likes": 100665,
+  "playing": 1267,
+  "visits": 463193425,
+  "favorites": 411037,
+  "likes": 100686,
   "dislikes": 13241,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ca7d05f270a0cd866b41b95b11a28322/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/15318113891",
-  "fetchedAtUtc": "2026-12-29 13:59:30",
+  "fetchedAtUtc": "2026-12-29 16:59:39",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29 13:59:30",
-    "updatedAtTs": 1798552770,
+    "updatedAt": "2026-12-29 16:59:39",
+    "updatedAtTs": 1798563579,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798552770,
-        1530
+        1798563579,
+        1267
       ],
       "peak7d": [
         1798339467,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1797949163,
-          1581
-        ],
         [
           1797969572,
           1133
@@ -523,6 +519,10 @@
         [
           1798552770,
           1530
+        ],
+        [
+          1798563579,
+          1267
         ]
       ]
     }
