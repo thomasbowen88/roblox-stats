@@ -7,18 +7,18 @@
   "name": "Clean The Golf Yard",
   "creatorName": "AverageGuyStudios",
   "creatorType": "Group",
-  "playing": 3,
-  "visits": 9083850,
-  "favorites": 181061,
+  "playing": 0,
+  "visits": 9083852,
+  "favorites": 181058,
   "likes": 50775,
   "dislikes": 1783,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-fd3e3a2e141513512753a7909c576dd2/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/102541290326733",
-  "fetchedAtUtc": "2026-12-29 09:00:34",
+  "fetchedAtUtc": "2026-12-29 10:39:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29 09:00:34",
-    "updatedAtTs": 1798534834,
+    "updatedAt": "2026-12-29 10:39:11",
+    "updatedAtTs": 1798540751,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798534834,
-        3
+        1798540751,
+        0
       ],
       "peak7d": [
         1798317550,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1797930555,
-          0
-        ],
         [
           1797946165,
           2
@@ -519,6 +515,10 @@
         [
           1798534834,
           3
+        ],
+        [
+          1798540751,
+          0
         ]
       ]
     }
