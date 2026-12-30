@@ -7,18 +7,18 @@
   "name": "[UPD7] Saiyan Incremental",
   "creatorName": "Build&Blocks",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 1167819,
-  "favorites": 41478,
+  "playing": 0,
+  "visits": 1167835,
+  "favorites": 41477,
   "likes": 10086,
   "dislikes": 1224,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0f09f10c294f7191a86e91ec8222af30/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/138510453268642",
-  "fetchedAtUtc": "2026-12-30 04:44:12",
+  "fetchedAtUtc": "2026-12-30 07:14:22",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30 04:44:12",
-    "updatedAtTs": 1798605852,
+    "updatedAt": "2026-12-30 07:14:22",
+    "updatedAtTs": 1798614862,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798605852,
-        1
+        1798614862,
+        0
       ],
       "peak7d": [
         1798072758,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798002547,
-          2
-        ],
-        [
-          1798007370,
-          0
-        ],
         [
           1798012756,
           2
@@ -527,6 +519,10 @@
         [
           1798605852,
           1
+        ],
+        [
+          1798614862,
+          0
         ]
       ]
     }
