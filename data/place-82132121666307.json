@@ -7,18 +7,18 @@
   "name": "[❄️] Drop a Fruit",
   "creatorName": "Together Studios",
   "creatorType": "Group",
-  "playing": 30,
-  "visits": 5213550,
-  "favorites": 85540,
+  "playing": 25,
+  "visits": 5213597,
+  "favorites": 85541,
   "likes": 21112,
   "dislikes": 1189,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-519fa67318cbda3d4a73c4f7dcd3770a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/82132121666307",
-  "fetchedAtUtc": "2026-12-30 11:39:25",
+  "fetchedAtUtc": "2026-12-30 11:59:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30 11:39:25",
-    "updatedAtTs": 1798630765,
+    "updatedAt": "2026-12-30 11:59:19",
+    "updatedAtTs": 1798631959,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798630765,
-        30
+        1798631959,
+        25
       ],
       "peak7d": [
         1798054168,
@@ -515,6 +515,10 @@
         [
           1798630765,
           30
+        ],
+        [
+          1798631959,
+          25
         ]
       ]
     }
