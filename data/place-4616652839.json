@@ -7,18 +7,18 @@
   "name": "Shindo Life [252]",
   "creatorName": "RELL World",
   "creatorType": "Group",
-  "playing": 1910,
-  "visits": 2744118972,
-  "favorites": 3090324,
-  "likes": 2252437,
-  "dislikes": 146302,
+  "playing": 1796,
+  "visits": 2744129134,
+  "favorites": 3090326,
+  "likes": 2252440,
+  "dislikes": 146303,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-27a9fd834f7e94186ca1ea1f2f16e66a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/4616652839",
-  "fetchedAtUtc": "2026-12-30 21:19:21",
+  "fetchedAtUtc": "2026-12-30 23:24:18",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30 21:19:21",
-    "updatedAtTs": 1798665561,
+    "updatedAt": "2026-12-30 23:24:18",
+    "updatedAtTs": 1798673058,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,24 +26,16 @@
     },
     "summary": {
       "current": [
-        1798665561,
-        1910
+        1798673058,
+        1796
       ],
       "peak7d": [
-        1798061367,
-        2849
+        1798070963,
+        2582
       ]
     },
     "series": {
       "players": [
-        [
-          1798061367,
-          2849
-        ],
-        [
-          1798064354,
-          2839
-        ],
         [
           1798070963,
           2582
@@ -535,6 +527,10 @@
         [
           1798665561,
           1910
+        ],
+        [
+          1798673058,
+          1796
         ]
       ]
     }
