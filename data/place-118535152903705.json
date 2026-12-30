@@ -7,18 +7,18 @@
   "name": "CAT DEFENSE [Alpha]",
   "creatorName": "Company Inc. Incorporated Co.",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 974553,
+  "playing": 1,
+  "visits": 974561,
   "favorites": 21475,
   "likes": 4990,
   "dislikes": 879,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0ebd37adee2cb188aed16216a0333605/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/118535152903705",
-  "fetchedAtUtc": "2026-12-30 12:59:20",
+  "fetchedAtUtc": "2026-12-30 14:09:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30 12:59:20",
-    "updatedAtTs": 1798635560,
+    "updatedAt": "2026-12-30 14:09:11",
+    "updatedAtTs": 1798639751,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798635560,
-        0
+        1798639751,
+        1
       ],
       "peak7d": [
         1798325950,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798034366,
-          4
-        ],
         [
           1798037981,
           5
@@ -527,6 +523,10 @@
         [
           1798635560,
           0
+        ],
+        [
+          1798639751,
+          1
         ]
       ]
     }
