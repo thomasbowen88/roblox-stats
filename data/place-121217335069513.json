@@ -7,18 +7,18 @@
   "name": "Monkey Soccer",
   "creatorName": "CRAZAY FOODS",
   "creatorType": "Group",
-  "playing": 8,
-  "visits": 14620353,
-  "favorites": 24478,
+  "playing": 19,
+  "visits": 14620384,
+  "favorites": 24479,
   "likes": 29535,
   "dislikes": 3277,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-168aa60cd0a1309e847a4e461ada124e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/121217335069513",
-  "fetchedAtUtc": "2026-12-30 14:59:33",
+  "fetchedAtUtc": "2026-12-30 15:29:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30 14:59:33",
-    "updatedAtTs": 1798642773,
+    "updatedAt": "2026-12-30 15:29:25",
+    "updatedAtTs": 1798644565,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798642773,
-        8
+        1798644565,
+        19
       ],
       "peak7d": [
         1798597155,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798037981,
-          6
-        ],
         [
           1798045184,
           10
@@ -531,6 +527,10 @@
         [
           1798642773,
           8
+        ],
+        [
+          1798644565,
+          19
         ]
       ]
     }

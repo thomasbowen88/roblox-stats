@@ -7,18 +7,18 @@
   "name": "[LOKI + HUGO] Pixel Blue Lock ",
   "creatorName": "Pixel Blue Lock",
   "creatorType": "Group",
-  "playing": 1332,
-  "visits": 8590212,
-  "favorites": 33868,
-  "likes": 12066,
+  "playing": 1405,
+  "visits": 8594159,
+  "favorites": 33879,
+  "likes": 12075,
   "dislikes": 917,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-81e459f576abdf8c113d725b8f3528f9/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/99094629015575",
-  "fetchedAtUtc": "2026-12-30 14:59:33",
+  "fetchedAtUtc": "2026-12-30 15:29:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30 14:59:33",
-    "updatedAtTs": 1798642773,
+    "updatedAt": "2026-12-30 15:29:25",
+    "updatedAtTs": 1798644565,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798642773,
-        1332
+        1798644565,
+        1405
       ],
       "peak7d": [
         1798227856,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798037981,
-          783
-        ],
         [
           1798045184,
           940
@@ -531,6 +527,10 @@
         [
           1798642773,
           1332
+        ],
+        [
+          1798644565,
+          1405
         ]
       ]
     }
