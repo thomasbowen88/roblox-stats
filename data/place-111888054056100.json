@@ -7,18 +7,18 @@
   "name": "[🎄] Junkyard Simulator",
   "creatorName": "Kabarkada",
   "creatorType": "Group",
-  "playing": 32,
-  "visits": 3490775,
-  "favorites": 52087,
+  "playing": 23,
+  "visits": 3490836,
+  "favorites": 52090,
   "likes": 6788,
   "dislikes": 580,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-fd418e60b34610ad3bcb060403da65bc/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/111888054056100",
-  "fetchedAtUtc": "2026-12-31 15:14:24",
+  "fetchedAtUtc": "2026-12-31 15:29:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 15:14:24",
-    "updatedAtTs": 1798730064,
+    "updatedAt": "2026-12-31 15:29:25",
+    "updatedAtTs": 1798730965,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798730064,
-        32
+        1798730965,
+        23
       ],
       "peak7d": [
         1798635560,
@@ -531,6 +531,10 @@
         [
           1798730064,
           32
+        ],
+        [
+          1798730965,
+          23
         ]
       ]
     }

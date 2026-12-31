@@ -7,18 +7,18 @@
   "name": "Shuffle an Egg",
   "creatorName": "xFrozen x Cube",
   "creatorType": "Group",
-  "playing": 20,
-  "visits": 11401437,
-  "favorites": 97257,
+  "playing": 15,
+  "visits": 11401456,
+  "favorites": 97259,
   "likes": 8100,
   "dislikes": 1614,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ee7a4a60ca87d184bde809485ec7829e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/79226825467411",
-  "fetchedAtUtc": "2026-12-31 15:14:24",
+  "fetchedAtUtc": "2026-12-31 15:29:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 15:14:24",
-    "updatedAtTs": 1798730064,
+    "updatedAt": "2026-12-31 15:29:25",
+    "updatedAtTs": 1798730965,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798730064,
-        20
+        1798730965,
+        15
       ],
       "peak7d": [
         1798196363,
@@ -531,6 +531,10 @@
         [
           1798730064,
           20
+        ],
+        [
+          1798730965,
+          15
         ]
       ]
     }
