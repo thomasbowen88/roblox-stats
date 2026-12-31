@@ -7,18 +7,18 @@
   "name": "[🪎RELIC GEAR] Pet Dice",
   "creatorName": "RAC Studio",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 1037219,
+  "playing": 1,
+  "visits": 1037220,
   "favorites": 3382,
   "likes": 3788,
   "dislikes": 297,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bf8cc159b7375e3500f60e1c6e45a4d6/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/139815684286865",
-  "fetchedAtUtc": "2026-12-31 05:39:21",
+  "fetchedAtUtc": "2026-12-31 06:39:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 05:39:21",
-    "updatedAtTs": 1798695561,
+    "updatedAt": "2026-12-31 06:39:25",
+    "updatedAtTs": 1798699165,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798695561,
-        0
+        1798699165,
+        1
       ],
       "peak7d": [
         1798180155,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798091959,
-          1
-        ],
         [
           1798103668,
           0
@@ -523,6 +519,10 @@
         [
           1798695561,
           0
+        ],
+        [
+          1798699165,
+          1
         ]
       ]
     }
