@@ -14,11 +14,11 @@
   "dislikes": 1112,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-afe1bd7609742fb1e767742a3ae62d46/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/88437492288640",
-  "fetchedAtUtc": "2027-01-01 09:59:35",
+  "fetchedAtUtc": "2027-01-01 10:59:23",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 09:59:35",
-    "updatedAtTs": 1798797575,
+    "updatedAt": "2027-01-01 10:59:23",
+    "updatedAtTs": 1798801163,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1798797575,
+        1798801163,
         0
       ],
       "peak7d": [
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798194247,
-          0
-        ],
         [
           1798196363,
           0
@@ -502,6 +498,10 @@
         ],
         [
           1798797575,
+          0
+        ],
+        [
+          1798801163,
           0
         ]
       ]
