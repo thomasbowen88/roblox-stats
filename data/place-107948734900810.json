@@ -7,18 +7,18 @@
   "name": "Fallen Lineage",
   "creatorName": "odanos",
   "creatorType": "Group",
-  "playing": 7,
-  "visits": 4980561,
-  "favorites": 31613,
+  "playing": 10,
+  "visits": 4980666,
+  "favorites": 31611,
   "likes": 18375,
-  "dislikes": 1627,
+  "dislikes": 1629,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-1ed5b8157f1bbc5d7e93fd2175221880/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/107948734900810",
-  "fetchedAtUtc": "2026-12-31 23:59:11",
+  "fetchedAtUtc": "2027-01-01 02:59:07",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 23:59:11",
-    "updatedAtTs": 1798761551,
+    "updatedAt": "2027-01-01 02:59:07",
+    "updatedAtTs": 1798772347,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798761551,
-        7
+        1798772347,
+        10
       ],
       "peak7d": [
         1798333150,
@@ -36,14 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798157667,
-          20
-        ],
-        [
-          1798159763,
-          12
-        ],
         [
           1798171179,
           11
@@ -515,6 +507,10 @@
         [
           1798761551,
           7
+        ],
+        [
+          1798772347,
+          10
         ]
       ]
     }
