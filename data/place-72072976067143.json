@@ -7,18 +7,18 @@
   "name": "[ARENA PVP] Zone STALKER [Pre Alpha] ",
   "creatorName": "ZONE OF DECAY",
   "creatorType": "Group",
-  "playing": 99,
-  "visits": 4103657,
-  "favorites": 51604,
+  "playing": 93,
+  "visits": 4104039,
+  "favorites": 51605,
   "likes": 13785,
   "dislikes": 2045,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-85846a9da3861b4625a4e43ca84afd78/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/72072976067143",
-  "fetchedAtUtc": "2026-12-31 22:54:14",
+  "fetchedAtUtc": "2026-12-31 23:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 22:54:14",
-    "updatedAtTs": 1798757654,
+    "updatedAt": "2026-12-31 23:59:11",
+    "updatedAtTs": 1798761551,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798757654,
-        99
+        1798761551,
+        93
       ],
       "peak7d": [
         1798391958,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798154059,
-          83
-        ],
         [
           1798157667,
           81
@@ -515,6 +511,10 @@
         [
           1798757654,
           99
+        ],
+        [
+          1798761551,
+          93
         ]
       ]
     }

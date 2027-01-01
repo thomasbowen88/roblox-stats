@@ -7,18 +7,18 @@
   "name": "[❄️] THRESHOLD",
   "creatorName": "Reskioat",
   "creatorType": "User",
-  "playing": 1134,
-  "visits": 52060941,
-  "favorites": 401038,
-  "likes": 323788,
-  "dislikes": 12458,
+  "playing": 1081,
+  "visits": 52068241,
+  "favorites": 401070,
+  "likes": 323795,
+  "dislikes": 12461,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-1942bff2bd98b75021bcd2125bf6b84e/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/78453398695059",
-  "fetchedAtUtc": "2026-12-31 22:54:14",
+  "fetchedAtUtc": "2026-12-31 23:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 22:54:14",
-    "updatedAtTs": 1798757654,
+    "updatedAt": "2026-12-31 23:59:11",
+    "updatedAtTs": 1798761551,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798757654,
-        1134
+        1798761551,
+        1081
       ],
       "peak7d": [
         1798227856,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798154059,
-          2957
-        ],
         [
           1798157667,
           2785
@@ -515,6 +511,10 @@
         [
           1798757654,
           1134
+        ],
+        [
+          1798761551,
+          1081
         ]
       ]
     }

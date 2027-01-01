@@ -7,18 +7,18 @@
   "name": "FISH.OS",
   "creatorName": "ORCO",
   "creatorType": "Group",
-  "playing": 5,
-  "visits": 2029594,
+  "playing": 3,
+  "visits": 2029602,
   "favorites": 54516,
   "likes": 44612,
   "dislikes": 1444,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f74ad0a18449bc54cbd4a1c5ae8ea64f/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/123368132872113",
-  "fetchedAtUtc": "2026-12-31 22:54:14",
+  "fetchedAtUtc": "2026-12-31 23:59:11",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31 22:54:14",
-    "updatedAtTs": 1798757654,
+    "updatedAt": "2026-12-31 23:59:11",
+    "updatedAtTs": 1798761551,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798757654,
-        5
+        1798761551,
+        3
       ],
       "peak7d": [
         1798350852,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798154059,
-          1
-        ],
         [
           1798157667,
           2
@@ -515,6 +511,10 @@
         [
           1798757654,
           5
+        ],
+        [
+          1798761551,
+          3
         ]
       ]
     }
