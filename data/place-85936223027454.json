@@ -7,18 +7,18 @@
   "name": "[💣UPD] TNT Rampage",
   "creatorName": "TNT Universes",
   "creatorType": "Group",
-  "playing": 68,
-  "visits": 9858656,
-  "favorites": 26655,
+  "playing": 50,
+  "visits": 9858979,
+  "favorites": 26657,
   "likes": 2832,
   "dislikes": 486,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-339f8dbfc50087ce557295ce32e9240c/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/85936223027454",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        68
+        1798847952,
+        50
       ],
       "peak7d": [
         1798312450,
@@ -479,6 +479,10 @@
         [
           1798845552,
           68
+        ],
+        [
+          1798847952,
+          50
         ]
       ]
     }

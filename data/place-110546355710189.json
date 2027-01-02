@@ -7,18 +7,18 @@
   "name": "8-Bit Tower Defense!",
   "creatorName": "Pixel TD",
   "creatorType": "Group",
-  "playing": 30,
-  "visits": 1082668,
+  "playing": 42,
+  "visits": 1082696,
   "favorites": 13546,
   "likes": 3716,
   "dislikes": 312,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-d5afb67a6d5f165cebac5cceea571ab7/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/110546355710189",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        30
+        1798847952,
+        42
       ],
       "peak7d": [
         1798339467,
@@ -479,6 +479,10 @@
         [
           1798845552,
           30
+        ],
+        [
+          1798847952,
+          42
         ]
       ]
     }

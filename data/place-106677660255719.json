@@ -7,18 +7,18 @@
   "name": "Escape Police to STEAL a Car!",
   "creatorName": "Azure Gem",
   "creatorType": "Group",
-  "playing": 5,
-  "visits": 11760305,
-  "favorites": 403462,
+  "playing": 6,
+  "visits": 11760350,
+  "favorites": 403464,
   "likes": 302737,
   "dislikes": 5679,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a72b16181a3be3a53a54254f3eb2d513/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/106677660255719",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        5
+        1798847952,
+        6
       ],
       "peak7d": [
         1798310359,
@@ -479,6 +479,10 @@
         [
           1798845552,
           5
+        ],
+        [
+          1798847952,
+          6
         ]
       ]
     }

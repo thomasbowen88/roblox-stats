@@ -7,18 +7,18 @@
   "name": "Drag Racing",
   "creatorName": "Gomex Studios",
   "creatorType": "Group",
-  "playing": 941,
-  "visits": 20744730,
-  "favorites": 54588,
-  "likes": 31714,
+  "playing": 1035,
+  "visits": 20747964,
+  "favorites": 54601,
+  "likes": 31719,
   "dislikes": 2511,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0eb9ebf21203da1335594abcee0e886b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/116944243652778",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,12 +26,12 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        941
+        1798847952,
+        1035
       ],
       "peak7d": [
-        1798649977,
-        974
+        1798847952,
+        1035
       ]
     },
     "series": {
@@ -479,6 +479,10 @@
         [
           1798845552,
           941
+        ],
+        [
+          1798847952,
+          1035
         ]
       ]
     }

@@ -8,17 +8,17 @@
   "creatorName": "Silly Farming Co.",
   "creatorType": "Group",
   "playing": 10,
-  "visits": 5835181,
+  "visits": 5835201,
   "favorites": 172135,
   "likes": 6854,
   "dislikes": 389,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-4602187fb07e7ed0f77061864c893015/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/108479378357844",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,7 +26,7 @@
     },
     "summary": {
       "current": [
-        1798845552,
+        1798847952,
         10
       ],
       "peak7d": [
@@ -478,6 +478,10 @@
         ],
         [
           1798845552,
+          10
+        ],
+        [
+          1798847952,
           10
         ]
       ]

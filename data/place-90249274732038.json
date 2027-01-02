@@ -7,18 +7,18 @@
   "name": "[D + CAPRI] Survive a Psycho",
   "creatorName": "riding the edge",
   "creatorType": "Group",
-  "playing": 230,
-  "visits": 7585413,
+  "playing": 226,
+  "visits": 7585841,
   "favorites": 480047,
-  "likes": 44740,
+  "likes": 44743,
   "dislikes": 4415,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-072117e5487151ab9307afb9220f9ac1/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/90249274732038",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        230
+        1798847952,
+        226
       ],
       "peak7d": [
         1798339467,
@@ -479,6 +479,10 @@
         [
           1798845552,
           230
+        ],
+        [
+          1798847952,
+          226
         ]
       ]
     }

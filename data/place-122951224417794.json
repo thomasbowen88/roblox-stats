@@ -7,18 +7,18 @@
   "name": "Unscathed RNG",
   "creatorName": "Happy Goof Games!",
   "creatorType": "Group",
-  "playing": 17,
-  "visits": 14892010,
-  "favorites": 49901,
+  "playing": 13,
+  "visits": 14892047,
+  "favorites": 49900,
   "likes": 23083,
   "dislikes": 2291,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f1e73176d654ceca014f27f387ed4eda/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/122951224417794",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        17
+        1798847952,
+        13
       ],
       "peak7d": [
         1798379945,
@@ -479,6 +479,10 @@
         [
           1798845552,
           17
+        ],
+        [
+          1798847952,
+          13
         ]
       ]
     }

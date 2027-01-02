@@ -7,18 +7,18 @@
   "name": "[UPD] HUSH [Zombie Extraction]",
   "creatorName": "Blue Code Studios",
   "creatorType": "Group",
-  "playing": 238,
-  "visits": 15504015,
-  "favorites": 141332,
+  "playing": 232,
+  "visits": 15504526,
+  "favorites": 141334,
   "likes": 29175,
   "dislikes": 3054,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bde7efb7fe885c29c719896041ed7848/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/91445552037955",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        238
+        1798847952,
+        232
       ],
       "peak7d": [
         1798644565,
@@ -479,6 +479,10 @@
         [
           1798845552,
           238
+        ],
+        [
+          1798847952,
+          232
         ]
       ]
     }

@@ -7,18 +7,18 @@
   "name": "Freeze for UGC 🧊",
   "creatorName": "AFK FOR UGC",
   "creatorType": "Group",
-  "playing": 1135,
-  "visits": 40075252,
-  "favorites": 290961,
-  "likes": 168244,
-  "dislikes": 39796,
+  "playing": 939,
+  "visits": 40077692,
+  "favorites": 290975,
+  "likes": 168263,
+  "dislikes": 39797,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-634f58889d3f5b81429dde5b75deedd3/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/18138682962",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        1135
+        1798847952,
+        939
       ],
       "peak7d": [
         1798809258,
@@ -479,6 +479,10 @@
         [
           1798845552,
           1135
+        ],
+        [
+          1798847952,
+          939
         ]
       ]
     }

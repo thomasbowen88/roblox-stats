@@ -7,18 +7,18 @@
   "name": "[💾] Forest Bound",
   "creatorName": "Axefall",
   "creatorType": "Group",
-  "playing": 0,
-  "visits": 2008029,
-  "favorites": 26833,
+  "playing": 2,
+  "visits": 2008037,
+  "favorites": 26834,
   "likes": 14507,
   "dislikes": 1081,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-8d24007613b397ab9b10123245ceaf72/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/101733209601208",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        0
+        1798847952,
+        2
       ],
       "peak7d": [
         1798603165,
@@ -479,6 +479,10 @@
         [
           1798845552,
           0
+        ],
+        [
+          1798847952,
+          2
         ]
       ]
     }

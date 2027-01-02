@@ -7,18 +7,18 @@
   "name": "feed the pit",
   "creatorName": "Feed it studio",
   "creatorType": "Group",
-  "playing": 5,
-  "visits": 1730187,
-  "favorites": 64240,
+  "playing": 6,
+  "visits": 1730198,
+  "favorites": 64239,
   "likes": 10517,
   "dislikes": 1504,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-2375420f9632db2bcabd3b1f1fb63eae/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/131535700826907",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        5
+        1798847952,
+        6
       ],
       "peak7d": [
         1798399750,
@@ -479,6 +479,10 @@
         [
           1798845552,
           5
+        ],
+        [
+          1798847952,
+          6
         ]
       ]
     }

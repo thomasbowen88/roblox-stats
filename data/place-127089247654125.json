@@ -7,18 +7,18 @@
   "name": "TR Legacy",
   "creatorName": "exrgarage",
   "creatorType": "Group",
-  "playing": 1021,
-  "visits": 83133180,
-  "favorites": 209354,
+  "playing": 1178,
+  "visits": 83137387,
+  "favorites": 209365,
   "likes": 129801,
   "dislikes": 5609,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-a0aefaf6e5d7bf689ea42ea8011a3568/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/127089247654125",
-  "fetchedAtUtc": "2027-01-01 23:19:12",
+  "fetchedAtUtc": "2027-01-01 23:59:12",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:19:12",
-    "updatedAtTs": 1798845552,
+    "updatedAt": "2027-01-01 23:59:12",
+    "updatedAtTs": 1798847952,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798845552,
-        1021
+        1798847952,
+        1178
       ],
       "peak7d": [
         1798466968,
@@ -479,6 +479,10 @@
         [
           1798845552,
           1021
+        ],
+        [
+          1798847952,
+          1178
         ]
       ]
     }
