@@ -7,18 +7,18 @@
   "name": "+1 Backflip Obby Escape",
   "creatorName": "Jump = Backflip",
   "creatorType": "Group",
-  "playing": 199,
-  "visits": 145958457,
-  "favorites": 9368701,
+  "playing": 175,
+  "visits": 145960543,
+  "favorites": 9368792,
   "likes": 78182,
-  "dislikes": 9239,
+  "dislikes": 9240,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0215045bcf236127cf9dcec19abe76f6/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/86378115369061",
-  "fetchedAtUtc": "2027-01-02 12:39:12",
+  "fetchedAtUtc": "2027-01-02 14:09:19",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 12:39:12",
-    "updatedAtTs": 1798893552,
+    "updatedAt": "2027-01-02 14:09:19",
+    "updatedAtTs": 1798898959,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798893552,
-        199
+        1798898959,
+        175
       ],
       "peak7d": [
         1798892948,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798291768,
-          140
-        ],
         [
           1798310359,
           96
@@ -495,6 +491,10 @@
         [
           1798893552,
           199
+        ],
+        [
+          1798898959,
+          175
         ]
       ]
     }
