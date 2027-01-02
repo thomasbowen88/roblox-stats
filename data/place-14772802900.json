@@ -7,18 +7,18 @@
   "name": "[EVENT] Jailbird",
   "creatorName": "Jailbird Official",
   "creatorType": "Group",
-  "playing": 1226,
-  "visits": 115053518,
-  "favorites": 347523,
+  "playing": 1177,
+  "visits": 115055410,
+  "favorites": 347524,
   "likes": 118349,
   "dislikes": 13485,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7b8747610103042628f09995a779259b/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/14772802900",
-  "fetchedAtUtc": "2027-01-02 09:59:27",
+  "fetchedAtUtc": "2027-01-02 10:14:25",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 09:59:27",
-    "updatedAtTs": 1798883967,
+    "updatedAt": "2027-01-02 10:14:25",
+    "updatedAtTs": 1798884865,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798883967,
-        1226
+        1798884865,
+        1177
       ],
       "peak7d": [
         1798506861,
@@ -483,6 +483,10 @@
         [
           1798883967,
           1226
+        ],
+        [
+          1798884865,
+          1177
         ]
       ]
     }
