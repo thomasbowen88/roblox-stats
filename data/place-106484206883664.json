@@ -7,18 +7,18 @@
   "name": "[ZERO] Dungeon Lootr",
   "creatorName": "ClickBytes",
   "creatorType": "Group",
-  "playing": 50,
-  "visits": 33745332,
-  "favorites": 118545,
+  "playing": 55,
+  "visits": 33747445,
+  "favorites": 118557,
   "likes": 64988,
-  "dislikes": 3649,
+  "dislikes": 3652,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-b99ec9592ceba79f95874b4b495b4e3a/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/106484206883664",
-  "fetchedAtUtc": "2027-01-02 04:59:03",
+  "fetchedAtUtc": "2027-01-02 09:59:27",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 04:59:03",
-    "updatedAtTs": 1798865943,
+    "updatedAt": "2027-01-02 09:59:27",
+    "updatedAtTs": 1798883967,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798865943,
-        50
+        1798883967,
+        55
       ],
       "peak7d": [
         1798433951,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798277355,
-          36
-        ],
         [
           1798283955,
           25
@@ -483,6 +479,10 @@
         [
           1798865943,
           50
+        ],
+        [
+          1798883967,
+          55
         ]
       ]
     }

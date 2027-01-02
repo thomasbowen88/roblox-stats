@@ -7,18 +7,18 @@
   "name": "[UPD] 50 Player BINGO!",
   "creatorName": "Turret Sims",
   "creatorType": "Group",
-  "playing": 5608,
-  "visits": 86853399,
-  "favorites": 168716,
-  "likes": 83562,
-  "dislikes": 19617,
+  "playing": 3225,
+  "visits": 86931103,
+  "favorites": 168882,
+  "likes": 83591,
+  "dislikes": 19627,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-0c80d592e6d9762554f99784ce7777f2/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/131479356121251",
-  "fetchedAtUtc": "2027-01-02 04:59:03",
+  "fetchedAtUtc": "2027-01-02 09:59:27",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 04:59:03",
-    "updatedAtTs": 1798865943,
+    "updatedAt": "2027-01-02 09:59:27",
+    "updatedAtTs": 1798883967,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798865943,
-        5608
+        1798883967,
+        3225
       ],
       "peak7d": [
         1798644565,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798277355,
-          3039
-        ],
         [
           1798283955,
           3563
@@ -483,6 +479,10 @@
         [
           1798865943,
           5608
+        ],
+        [
+          1798883967,
+          3225
         ]
       ]
     }
