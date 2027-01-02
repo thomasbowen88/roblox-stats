@@ -7,18 +7,18 @@
   "name": "Ragdoll Boxing [BALANCING  🔨]",
   "creatorName": "Project Ragdoll",
   "creatorType": "Group",
-  "playing": 6,
-  "visits": 9628820,
+  "playing": 0,
+  "visits": 9628905,
   "favorites": 33480,
-  "likes": 6972,
+  "likes": 6973,
   "dislikes": 3885,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-ac55a36572a2e94957287b59e47d0538/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/86194123321646",
-  "fetchedAtUtc": "2027-01-01 23:59:12",
+  "fetchedAtUtc": "2027-01-02 03:09:01",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01 23:59:12",
-    "updatedAtTs": 1798847952,
+    "updatedAt": "2027-01-02 03:09:01",
+    "updatedAtTs": 1798859341,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,20 +26,16 @@
     },
     "summary": {
       "current": [
-        1798847952,
-        6
+        1798859341,
+        0
       ],
       "peak7d": [
-        1798250373,
+        1798577657,
         28
       ]
     },
     "series": {
       "players": [
-        [
-          1798250373,
-          28
-        ],
         [
           1798258749,
           17
@@ -483,6 +479,10 @@
         [
           1798847952,
           6
+        ],
+        [
+          1798859341,
+          0
         ]
       ]
     }
