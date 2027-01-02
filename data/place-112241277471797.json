@@ -7,18 +7,18 @@
   "name": "[🎄]Trading Tycoon",
   "creatorName": "Mentole Studios",
   "creatorType": "Group",
-  "playing": 999,
-  "visits": 17300525,
-  "favorites": 74440,
-  "likes": 14488,
+  "playing": 1055,
+  "visits": 17308928,
+  "favorites": 74476,
+  "likes": 14490,
   "dislikes": 999,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-7fa4c0dec2531caf34f7d4443a04d166/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/112241277471797",
-  "fetchedAtUtc": "2027-01-02 10:29:30",
+  "fetchedAtUtc": "2027-01-02 12:29:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 10:29:30",
-    "updatedAtTs": 1798885770,
+    "updatedAt": "2027-01-02 12:29:08",
+    "updatedAtTs": 1798892948,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798885770,
-        999
+        1798892948,
+        1055
       ],
       "peak7d": [
         1798310359,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798283955,
-          1193
-        ],
         [
           1798291768,
           1441
@@ -491,6 +487,10 @@
         [
           1798885770,
           999
+        ],
+        [
+          1798892948,
+          1055
         ]
       ]
     }

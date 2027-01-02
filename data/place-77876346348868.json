@@ -7,18 +7,18 @@
   "name": "Roll a Sorcerer 🎲",
   "creatorName": "CalamIty Grade",
   "creatorType": "Group",
-  "playing": 5,
-  "visits": 2608281,
+  "playing": 0,
+  "visits": 2608330,
   "favorites": 9748,
   "likes": 14761,
   "dislikes": 518,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-bcf5fedf4cb6c31ab1f4e1a6f81229b8/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/77876346348868",
-  "fetchedAtUtc": "2027-01-02 10:29:30",
+  "fetchedAtUtc": "2027-01-02 12:29:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 10:29:30",
-    "updatedAtTs": 1798885770,
+    "updatedAt": "2027-01-02 12:29:08",
+    "updatedAtTs": 1798892948,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798885770,
-        5
+        1798892948,
+        0
       ],
       "peak7d": [
         1798505443,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798283955,
-          1
-        ],
         [
           1798291768,
           3
@@ -491,6 +487,10 @@
         [
           1798885770,
           5
+        ],
+        [
+          1798892948,
+          0
         ]
       ]
     }

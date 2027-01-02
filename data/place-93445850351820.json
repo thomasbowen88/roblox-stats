@@ -7,18 +7,18 @@
   "name": "[🔥]Ore Incremental",
   "creatorName": "Let's Increment",
   "creatorType": "Group",
-  "playing": 1,
-  "visits": 2301854,
+  "playing": 0,
+  "visits": 2301857,
   "favorites": 28791,
   "likes": 14685,
   "dislikes": 1163,
   "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-9ddabd692eb04a899e1d99c5237352a4/512/512/Image/Png/noFilter",
   "robloxUrl": "https://www.roblox.com/games/93445850351820",
-  "fetchedAtUtc": "2027-01-02 10:29:30",
+  "fetchedAtUtc": "2027-01-02 12:29:08",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02 10:29:30",
-    "updatedAtTs": 1798885770,
+    "updatedAt": "2027-01-02 12:29:08",
+    "updatedAtTs": 1798892948,
     "source": "roblox",
     "sourceIntervalSeconds": null,
     "retention": {
@@ -26,8 +26,8 @@
     },
     "summary": {
       "current": [
-        1798885770,
-        1
+        1798892948,
+        0
       ],
       "peak7d": [
         1798421945,
@@ -36,10 +36,6 @@
     },
     "series": {
       "players": [
-        [
-          1798283955,
-          0
-        ],
         [
           1798291768,
           0
@@ -491,6 +487,10 @@
         [
           1798885770,
           1
+        ],
+        [
+          1798892948,
+          0
         ]
       ]
     }
